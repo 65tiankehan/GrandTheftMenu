@@ -2,7 +2,7 @@
 
 # 💻 GrandTheftMenu for PC
 
-The GrandTheftMenu mod menu on Windows, for the **Xbox Series build of GTA VI (1.0.2.1)** running under **LarpCity**.
+The GrandTheftMenu mod menu on Windows, for the **Xbox Series build of GTA VI (1.0.2.1)** running under **LarpCity** or **Wodka**. Both have been tested and work.
 
 [⬅️ Back to overview](../README.md) &nbsp;·&nbsp; [All features](FEATURES.md) &nbsp;·&nbsp; [Changelog](../CHANGELOG.md) &nbsp;·&nbsp; [Credits](../CREDITS.md)
 
@@ -11,7 +11,7 @@ The GrandTheftMenu mod menu on Windows, for the **Xbox Series build of GTA VI (1
 ---
 
 > [!IMPORTANT]
-> **There is no GTA VI PC release from Rockstar.** The PC version of GrandTheftMenu runs on the **Xbox Series executable (`game_scarlett_master.exe`, version 1.0.2.1)**, which **LarpCity** runs on Windows. You need your own legal copy of the game.
+> **There is no GTA VI PC release from Rockstar.** The PC version of GrandTheftMenu runs on the **Xbox Series executable (`game_scarlett_master.exe`, version 1.0.2.1)**, which **LarpCity** and **Wodka** run on Windows. You need your own legal copy of the game.
 > **Story mode only. Stay offline.** Use it at your own risk and back up your save games first.
 
 ## ✅ Requirements
@@ -19,7 +19,7 @@ The GrandTheftMenu mod menu on Windows, for the **Xbox Series build of GTA VI (1
 | | |
 |---|---|
 | 💿 **Game** | GTA VI **Xbox Series build 1.0.2.1** (`game_scarlett_master.exe`, build stamp `1794606036`) |
-| 🧩 **Compatibility layer** | **[LarpCity](https://github.com/larpcity/larp/releases)** – tested with **v1.3.1-rc.4** (Windows, NVIDIA) |
+| 🧩 **Compatibility layer** | **[LarpCity](https://github.com/larpcity/larp/releases)** – tested with **v1.3.1-rc.4** (Windows, NVIDIA) — and **Wodka** (PC port), also tested and working |
 | 🪝 **Script hook** | **[ScriptHook VI](https://github.com/modpapi/scripthook-vi/releases)** by modpapi, the *runner* package `scripthook-vi-<version>-runner.zip` (v0.2.0 or newer) |
 | 🖥️ **System** | Windows 10 or 11, 64-bit, DirectX 12 |
 | ⌨️ **Input** | Keyboard |
@@ -28,6 +28,8 @@ The GrandTheftMenu mod menu on Windows, for the **Xbox Series build of GTA VI (1
 > GrandTheftMenu for PC is a **plugin for ScriptHook VI** (`GTM_PC.asi`). ScriptHook VI is a separate GPL-licensed project. The installer downloads its official runner and installs a patched core from our PC release; the corresponding source is provided with that release.
 
 ---
+
+The installation paths and launcher examples below refer to **LarpCity**.
 
 ## ⚡ Automatic install (recommended)
 

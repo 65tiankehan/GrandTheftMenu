@@ -4,7 +4,7 @@
 
 How to get **GrandTheftMenu** onto your PS5 and how to use it.
 
-💻 Playing on **PC** (Xbox Series build under LarpCity)? See **[PC.md](PC.md)**.
+💻 Playing on **PC** (Xbox Series build under LarpCity or Wodka)? See **[PC.md](PC.md)**.
 
 [⬅️ Back to overview](../README.md) &nbsp;·&nbsp; [All features](FEATURES.md) &nbsp;·&nbsp; [Changelog](../CHANGELOG.md)
 
@@ -16,13 +16,26 @@ How to get **GrandTheftMenu** onto your PS5 and how to use it.
 
 | | |
 |---|---|
-| 🎮 **Console** | PS5 or PS5 Pro with a jailbreak |
-| 📦 **ELF loader** | A running ELF loader that accepts payloads on **port `9021`** (e.g. the one in etaHEN or `elfldr` from the ps5-payload-dev project) |
+| 🎮 **Console** | PS5 or PS5 Pro with a [jailbreak](#jailbreak-guides) — [Y2JB Autoloader](https://github.com/itsPLK/ps5-y2jb-autoloader) or [WebKit Autoloader](https://github.com/itsPLK/ps5-webkit-autoloader) |
+| 📦 **Payload loader** | **Payload Manager** for launching from a USB stick, or a running **ELF loader** on **port `9021`** for network loading (e.g. the one in etaHEN or `elfldr` from the ps5-payload-dev project) |
 | 💿 **Game** | **GTA VI, version 01.002.001**, title ID **`PPSA38500`** |
-| 💻 **PC / phone** | A tool that sends a file to the PS5 (e.g. a payload sender, `netcat` or PS5Upload) |
-| 🌐 **Network** | PS5 and PC on the same network. You find the PS5's IP address under *Settings → Network → Connection Status* |
+| 💾 **USB / sender** | A **USB stick** with the payload, or a PC / phone with **PS5Upload** or another payload sender |
+| 🌐 **Network (network loading only)** | PS5 and sender on the same network. You find the PS5's IP address under *Settings → Network → Connection Status* |
 
 > ⚠️ Other game versions are **not** supported. The menu will not find what it needs and may fail to start or crash the game.
+
+---
+
+<a id="jailbreak-guides"></a>
+
+### Jailbreak guides
+
+Choose a method supported by your PS5 firmware; check the project's requirements first.
+
+| Method | Project | Video tutorial by MODDED WARFARE |
+|---|---|---|
+| **Y2JB** (YouTube app) | [Y2JB Autoloader](https://github.com/itsPLK/ps5-y2jb-autoloader) | [Using Y2JB to Jailbreak the PS5 for Improved Stability](https://www.youtube.com/watch?v=VbxdlHFNbqc) |
+| **WebKit** (browser) | [WebKit Autoloader](https://github.com/itsPLK/ps5-webkit-autoloader) | [PS5 13.60 Relapse Autoloader — Overview & Setup](https://www.youtube.com/watch?v=lWZ9B9vcVfw) |
 
 ---
 
@@ -44,11 +57,19 @@ Only ever send **one** of these files.
 
 ---
 
-## 📤 2. Send it to the PS5
+## 📤 2. Load it on the PS5
+
+### Option A: USB stick + Payload Manager
+
+1. Copy **`GTM_Loader.elf`** to a **USB stick** and plug it into your PS5.
+2. Start the **jailbreak** and open **Payload Manager**. GTA VI must **not** be running yet.
+3. Select **`GTM_Loader.elf`** on the USB stick in Payload Manager and launch it.
+
+### Option B: PS5Upload or another network loader
 
 1. Turn on the PS5 and start the **jailbreak** and the **ELF loader**.
 2. Stay on the **home screen**. GTA VI must **not** be running yet.
-3. Send `GTM_Loader.elf` to **`<your-PS5-IP>:9021`**.
+3. Use **PS5Upload** or another payload sender to send `GTM_Loader.elf` to **`<your-PS5-IP>:9021`**.
 
 <details>
 <summary>Example with netcat (Linux / macOS / WSL)</summary>
@@ -82,7 +103,7 @@ $s.Write($b, 0, $b.Length); $s.Close(); $c.Close()
 3. About **2 seconds** after loading, the menu starts by itself.
 4. Open it with **L3 + R3 + L1 + R1** (press all four together).
 
-The menu also starts on its own every later time you start GTA VI, as long as the PS5 has not been restarted or put into rest mode. After that, just send `GTM_Loader.elf` again.
+The menu also starts on its own every later time you start GTA VI, as long as the PS5 has not been restarted or put into rest mode. After that, just launch `GTM_Loader.elf` again through Payload Manager or send it over the network.
 
 ---
 
