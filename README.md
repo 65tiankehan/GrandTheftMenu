@@ -1,5 +1,8 @@
 <div align="center">
 
+[![Donate](https://img.shields.io/badge/Donate-PayPal-FFD700?style=for-the-badge&logo=paypal&logoColor=003087)](https://www.paypal.com/paypalme/MauriceKertscher)
+
+
 <img src="assets/logo.png" alt="GrandTheftMenu VI" width="360">
 
 # GrandTheftMenu
