@@ -10,7 +10,53 @@ Every change to **GrandTheftMenu**, newest version first.
 
 **Legend:** ✨ New · 🔧 Changed · 🐛 Fixed · ⚠️ Known
 
-Every release contains the PS5 files (`GTM_Loader.elf`, `GTM.elf`) and the PC files (`GTM_PC_Installer.bat`, `GTM_PC.asi`). Entries marked 💻 PC are about the PC version.
+Since v0.8.0 every release contains one package for PS5 (`GTM_v…_PS5.zip`) and one for PC (`GTM_v…_PC-XBOX.zip`, with installer). Older entries marked 💻 PC are about the PC version.
+
+---
+
+## 🏷️ v0.8.0 — 2026-12-12
+
+**PS5 and PC together: own camera, bodyguards that fight, PC without ScriptHook**
+
+From now on PS5 and PC share one version number and come in one release: **`GTM_v0.8.0_PS5.zip`** and **`GTM_v0.8.0_PC-XBOX.zip`**.
+
+### 🎮💻 PS5 and PC
+
+- ✨ **Follow camera** (Model Changer): the game's camera is far too far away for many animals and characters. After a model change you now pick the distance yourself: **100 → 60 → 35 → 20 %** and back to the game's camera. **R3** twice on PS5; **V**, **R3** or **RS** twice on PC. It follows your movement, the right stick looks around freely, and birds steer by what you see. A hint at the bottom right shows the button.
+- ✨ **Bodyguards defend you** (*Defend me*, on by default): they go for whoever attacks you or whom you attack. Fists against fists, guns as soon as the other one draws.
+- ✨ **Can attack bodyguards**: you can attack your own bodyguards. Turn *Invincible* off to hurt them. While they fight for you or you sit in a vehicle, they stay protected.
+- ✨ **Police on duty** (Model Changer): off = as a police model you can attack the police. On = they are your colleagues.
+- 🔧 **New bodyguards replace the old ones**: the old ones are removed when you spawn again.
+- 🐛 **Bodyguards** no longer run away from a fight. If one still flees, he is called back.
+- 🐛 **Bodyguard weapons** sometimes never arrived. The menu now checks, hands them over again if needed and puts them in their hands.
+
+### 🎮 PS5
+
+- ✨ **Real animal voices**: the *Sound button* now plays the animal's own calls, for example orca songs, instead of a scream.
+- ✨ **New notifications** in the look of the camera hint: the GTM logo when the menu is loaded, a green tick for on, a red X for off.
+- 🐛 **Cash**: adding cash in hand could crash the game. Fixed.
+- 🐛 **As another person** you had no weapons and could hardly punch. *Become now* now gives the new body your character's weapons and moves.
+
+### 💻 PC
+
+- ✨ **No ScriptHook VI any more**: the menu brings its own small loader, **GTM Host**, which LarpCity and Vodka load from their `mods` folder.
+- ✨ **Vodka** is supported as well as LarpCity.
+- ✨ **New installer** (`GTM_PC_Installer.bat`): works offline from the ZIP or downloads the newest package by itself, checks every file, saves replaced files and undoes everything if something goes wrong. An old ScriptHook VI installation from our previous installer is recognized and moved to a backup.
+- ✨ **Controller**: Xbox pad, DualSense and DualShock 4 (USB and Bluetooth). **L3 + R3 + L1 + R1** opens the menu; the button symbols switch with what you use.
+- ✨ **Animals**: *Animal jump* (normal, over fences, very high), dive with **L1 / LB / Q** and rise with **R1 / RB / E**, unlimited air under water and a choice of *Underwater vision*.
+- ✨ **Super jump** goes up to **130 m** (15 levels).
+- 🐛 **Animal attacks** work now: the attack animations were never loaded.
+- 🐛 **Weapons "refused by the game"** was the carry limit. Giving a weapon now switches on *Carry every gun* first.
+- 🐛 **Cash** after a model change goes to your own character. A character without a wallet (Lucia at the start) gets it on the bank account.
+- 🐛 **Teleport** with another model no longer drops you at the wrong place.
+- 🐛 After a very high jump your character could stay on the ground. He gets up by himself now.
+
+### ⚠️ Known
+
+- *Police on duty*, *Can attack bodyguards*, weapons as another person and the cash fix on PS5 are brand new. They passed our automated tests but have not been fully tested in the game yet. Please [report](https://github.com/APOTHEKKER/GrandTheftMenu/issues) anything odd.
+- PC: some runner key settings also put the game's map on **V**. Then change `View` in the runner's `bindings.ini` to another key, for example `M`.
+- PC: the real animal voices and the weapons for another person are PS5 only for now.
+- PC: the old installer still installs v0.7.1. Please download the new one.
 
 ---
 

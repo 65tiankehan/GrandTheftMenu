@@ -2,7 +2,7 @@
 
 # 💻 GrandTheftMenu for PC
 
-The GrandTheftMenu mod menu on Windows, for the **Xbox Series build of GTA VI (1.0.2.1)** running under **LarpCity** or **Wodka**. Both have been tested and work.
+The GrandTheftMenu mod menu on Windows, for the **Xbox Series build of GTA VI (1.0.2.1)** running under **LarpCity** or **Vodka**. Both have been tested and work.
 
 [⬅️ Back to overview](../README.md) &nbsp;·&nbsp; [All features](FEATURES.md) &nbsp;·&nbsp; [Changelog](../CHANGELOG.md) &nbsp;·&nbsp; [Credits](../CREDITS.md)
 
@@ -11,7 +11,7 @@ The GrandTheftMenu mod menu on Windows, for the **Xbox Series build of GTA VI (1
 ---
 
 > [!IMPORTANT]
-> **There is no GTA VI PC release from Rockstar.** The PC version of GrandTheftMenu runs on the **Xbox Series executable (`game_scarlett_master.exe`, version 1.0.2.1)**, which **LarpCity** and **Wodka** run on Windows. You need your own legal copy of the game.
+> **There is no GTA VI PC release from Rockstar.** The PC version of GrandTheftMenu runs on the **Xbox Series executable (`game_scarlett_master.exe`, version 1.0.2.1)**, which **LarpCity** and **Vodka** run on Windows. You need your own legal copy of the game.
 > **Story mode only. Stay offline.** Use it at your own risk and back up your save games first.
 
 ## ✅ Requirements
@@ -19,110 +19,76 @@ The GrandTheftMenu mod menu on Windows, for the **Xbox Series build of GTA VI (1
 | | |
 |---|---|
 | 💿 **Game** | GTA VI **Xbox Series build 1.0.2.1** (`game_scarlett_master.exe`, build stamp `1794606036`) |
-| 🧩 **Compatibility layer** | **[LarpCity](https://github.com/larpcity/larp/releases)** – tested with **v1.3.1-rc.4** (Windows, NVIDIA) — and **Wodka** (PC port), also tested and working |
-| 🪝 **Script hook** | **[ScriptHook VI](https://github.com/modpapi/scripthook-vi/releases)** by modpapi, the *runner* package `scripthook-vi-<version>-runner.zip` (v0.2.0 or newer) |
+| 🧩 **Runner** | **[LarpCity](https://github.com/larpcity/larp/releases)** (tested with v1.3.1-rc.4) or its fork **Vodka** |
 | 🖥️ **System** | Windows 10 or 11, 64-bit, DirectX 12 |
-| ⌨️ **Input** | Keyboard |
+| 🕹️ **Input** | Keyboard, Xbox controller, DualSense or DualShock 4 |
 
 > [!NOTE]
-> GrandTheftMenu for PC is a **plugin for ScriptHook VI** (`GTM_PC.asi`). ScriptHook VI is a separate GPL-licensed project. The installer downloads its official runner and installs a patched core from our PC release; the corresponding source is provided with that release.
+> Since v0.8.0 **ScriptHook VI is no longer needed**. The menu (`GTM_PC.asi`) comes with its own loader, **GTM Host** (`GTM_Host.dll`), which the runner loads from its `mods` folder.
 
 ---
 
-The installation paths and launcher examples below refer to **LarpCity**.
+## ⚡ 1. Install or update
 
-## ⚡ Automatic install (recommended)
-
-**[`GTM_PC_Installer.bat`](https://github.com/APOTHEKKER/GrandTheftMenu/releases/latest)** does steps 1 – 3 below for you:
-
-1. Download **`GTM_PC_Installer.bat`** from the **latest release** (or from [`installer/`](../installer/GTM_PC_Installer.bat)).
-2. Close the game and double-click the file.
-3. Enter your **LarpCity folder** (the one with `series-x.cmd` and `bin`). You can drag the folder into the window, or press `Enter` to pick it in a dialog.
+1. Download **`GTM_v…_PC-XBOX.zip`** from the **[latest release](https://github.com/APOTHEKKER/GrandTheftMenu/releases/latest)** and unpack **all** of it into a folder.
+2. Close the game and double-click **`GTM_PC_Installer.bat`**.
+3. Select your **LarpCity folder** (the one with `series-x.cmd` and `bin`) or your **Vodka folder** (the one with `vodka.exe`). You can also drag the folder onto the installer.
 
 The installer then
 
-- downloads the compatible **ScriptHook VI v0.2.0** runner package from the official repository ([modpapi/scripthook-vi](https://github.com/modpapi/scripthook-vi/releases)), checks its SHA-256 and installs it into `Larp\bin\`,
-- installs the release’s patched ScriptHook VI core, which keeps the swap-chain creation hooks active if allocation of the optional ExecuteCommandLists hook fails,
-- puts the **full native table** in place and leaves out / removes the ScriptHook VI sample plugins,
-- downloads the **newest `GTM_PC.asi`** from this repository, checks its SHA-256 and copies it into `Larp\bin\shvi\plugins\`.
+- checks every file with SHA-256,
+- puts `GTM_Host.dll` into the runner's `mods` folder and `GTM_PC.asi` into `mods\GTM\plugins`,
+- moves an old **ScriptHook VI** installation made by our previous installer out of the way,
+- saves everything it replaces under **`GTM-backups`** in the runner folder and restores it if something goes wrong.
 
-Run it again to install the latest compatible GrandTheftMenu PC release and its matched ScriptHook VI core. Then go on with **[4. Start the game](#-4-start-the-game)**.
+Run it again for every update. **Only the installer file?** `GTM_PC_Installer.bat` also works without the ZIP: it downloads the newest package from this repository by itself.
 
 > [!NOTE]
 > Windows may show *"Windows protected your PC"* for a downloaded `.bat` file. Click **More info → Run anyway**. The installer is a plain text file: open it in Notepad to see everything it does.
 
-Prefer to do it by hand? Follow steps 1 – 3.
+<details>
+<summary>Install by hand</summary>
 
----
-
-## ⬇️ 1. Download
-
-| File | Where |
-|---|---|
-| **`GTM_PC.asi`** (and `GTM_PC_Installer.bat`) | **[Latest release](https://github.com/APOTHEKKER/GrandTheftMenu/releases/latest)** – every release contains the PS5 and the PC files |
-| **`scripthook-vi-0.2.0-runner.zip`** | **[ScriptHook VI releases](https://github.com/modpapi/scripthook-vi/releases)** |
-
----
-
-## 📦 2. Install ScriptHook VI
-
-Skip this step if ScriptHook VI already runs in your LarpCity folder.
-
-1. Unpack `scripthook-vi-0.2.0-runner.zip`.
-2. Copy everything **inside** its `runner\` folder into **`Larp\bin\`**, next to `larp.exe`. You get:
-   ```
-   Larp\bin\xinput1_4.dll
-   Larp\bin\shvi\ScriptHookVI.dll
-   Larp\bin\shvi\shvi_crash.exe
-   Larp\bin\shvi\natives\1794606036.json
-   Larp\bin\shvi\plugins\trainer.asi, menu_demo.asi, hello_engine.asi
-   ```
-3. **Use the full native table** (required). The default table only has a few dozen natives; GrandTheftMenu needs about 150 more. Copy the zip's **`extras\native_table_full.json`** over **`Larp\bin\shvi\natives\1794606036.json`** (replace the file, keep the name `1794606036.json`).
-4. **Remove the sample plugins** so they do not fight with the menu over keys and the screen: delete `trainer.asi`, `menu_demo.asi` and `hello_engine.asi` (and their `.pdb` files) from `Larp\bin\shvi\plugins\`.
-
----
-
-## 🧩 3. Install GrandTheftMenu
-
-Copy **`GTM_PC.asi`** into **`Larp\bin\shvi\plugins\`**.
-
-Your folder now looks like this:
+Copy the contents of the ZIP's **`payload`** folder into the runner's **`mods`** folder:
 
 ```
-Larp\
-├─ series-x.cmd / series-s.cmd
-└─ bin\
-   ├─ larp.exe
-   ├─ xinput1_4.dll               (ScriptHook VI loader)
-   └─ shvi\
-      ├─ ScriptHookVI.dll
-      ├─ natives\1794606036.json  (the FULL table)
-      └─ plugins\
-         └─ GTM_PC.asi            (GrandTheftMenu)
+LarpCity folder\                  Vodka folder\
+├─ bin\larp.exe                   ├─ vodka.exe
+└─ mods\                          └─ mods\
+   ├─ GTM_Host.dll                   ├─ GTM_Host.dll
+   └─ GTM\                           └─ GTM\
+      └─ plugins\                      └─ plugins\
+         └─ GTM_PC.asi                    └─ GTM_PC.asi
 ```
+
+If ScriptHook VI is still installed, remove it first: `bin\xinput1_4.dll` and the folder `bin\shvi`. Two loaders at once do not work.
+
+</details>
 
 ---
 
-## 🎮 4. Start the game
+## 🎮 2. Start the game
 
-1. Start the game with **`series-x.cmd`** (or `series-s.cmd`) as usual.
+1. Start the runner as usual.
 2. Load a **story mode** save.
-3. Press **`F5`** to open the menu.
+3. Press **`F5`**, or **L3 + R3 + L1 + R1** on the controller (Xbox: LS + RS + LB + RB), to open the menu.
 
-The first start after an install can take longer while LarpCity translates shaders.
+The first start after an install can take longer while the runner translates shaders.
 
 ---
 
 ## 🕹️ Controls
 
-| Key | Action |
-|---|---|
-| **`F5`** | Open / close the menu |
-| **`Q` / `E`** or **`Page ↑` / `Page ↓`** | Previous / next category (like L1 / R1 on PS5) |
-| **`↑` / `↓`** | Select a row |
-| **`←` / `→`** | Change a value (slider, choice) |
-| **`Enter`** | Confirm / toggle / open |
-| **`Esc`** or **`Backspace`** | Back; on a category page it closes the menu |
+| Keyboard | Controller | Action |
+|---|---|---|
+| **`F5`** | **L3 + R3 + L1 + R1** | Open / close the menu |
+| **`Q` / `E`** or **`Page ↑` / `Page ↓`** | **L1 / R1** | Previous / next category |
+| **`↑` / `↓`** | **D-pad ↑ / ↓** | Select a row |
+| **`←` / `→`** | **D-pad ← / →** | Change a value (slider, choice) |
+| **`Enter`** | **✕ / A** | Confirm / toggle / open |
+| **`Esc`** or **`Backspace`** | **◯ / B** | Back; on a category page it closes the menu |
+| **`V`** | **R3 / RS twice** | After a model change: next camera distance |
+| **`Q` / `E`** | **L1 / R1** | As an animal in the water: dive / rise |
 
 While the menu is open, these keys only go to the menu: the game does not open the pause menu or the phone. After you close the menu, keys you are still holding stay with the menu until you let go.
 
@@ -138,8 +104,8 @@ The PC version uses the **same menu, the same look and the same features** as th
 | 🔫 **Weapons** | ✅ 111 weapons in 12 categories with picture preview, 31 loadouts |
 | 💰 **Money** | ✅ Bank money · ⚠️ cash in hand, see [known issues](#%EF%B8%8F-known-issues) |
 | 🚗 **Vehicles** | ✅ **Vehicle Spawner with 287 vehicles** (Xbox build list, with preview card), quick spawns, repair, actions · 🧪 handling editor |
-| 🐾 **Model Changer** | ✅ 1,071 characters and animals, flying as a bird · 🧪 animal attacks |
-| 🛡️ **Bodyguards** | ✅ Up to 7 bodyguards with look and weapon of your choice |
+| 🐾 **Model Changer** | ✅ 1,071 characters and animals, flying as a bird, animal attacks, diving, own camera distance |
+| 🛡️ **Bodyguards** | ✅ Up to 7 bodyguards with look and weapon of your choice; they defend you |
 | 🌴 **World** | ✅ Weather, time, traffic, wanted level, police on the map, visual effects |
 | 🏁 **Missions** | 🧪 Mission replay – **experimental on PC**, back up your save first |
 | 🔧 Patches · ⚡ ViceTuner · 👁️ Info & Display · ⭐ Vice Extras | ❌ PS5 only (console patches, frame rate tools, display and language settings) |
@@ -154,8 +120,9 @@ The PC version uses the **same menu, the same look and the same features** as th
 
 | Issue | Details |
 |---|---|
-| **Cash in hand** | The game often refuses to add cash in hand. **Bank money works.** |
-| **Give all weapons** | The game refuses many weapons when they come all at once. Giving **single weapons** works. |
+| **Cash in hand** | A character without a wallet (Lucia at the start) gets the money on the bank account instead. Pick up cash in the game once and *Give cash* works too. |
+| **`V` opens the map** | Some runner key settings use `V` for the map as well. Change `View` in the runner's `bindings.ini` to another key, for example `M`. |
+| **Give all weapons** | The game may still refuse a few weapons when they come all at once. Giving them one by one works. |
 | **Vehicle Spawner** | The first spawn can take a second or two: the menu waits for a moment when the game allows creating vehicles. |
 | **Mission replay, handling editor** | Not tested on PC yet. Back up your save games before you replay a mission. |
 | **Settings** | Settings are not saved yet; every start begins with all mods off. |
@@ -168,17 +135,15 @@ The PC version uses the **same menu, the same look and the same features** as th
 
 | Problem | What to do |
 |---|---|
-| **`F5` does nothing** | Look in `Larp\bin\shvi\`. No `shvi.log` there: ScriptHook VI is not installed in `Larp\bin\` (step 2). `shvi.log` must start with a line ending in **`(runner start)`**. No `GTM-pc.log` next to it: `GTM_PC.asi` is not in `shvi\plugins\` (step 3). |
-| **Menu opens, but features do nothing** | You are using the **default native table**. Copy `extras\native_table_full.json` over `shvi\natives\1794606036.json` (step 2.3). |
-| **Two menus or wrong keys** | Remove the ScriptHook VI sample plugins (`trainer.asi`, `menu_demo.asi`, `hello_engine.asi`). |
-| **Something fails** | GrandTheftMenu writes **`Larp\bin\shvi\GTM-pc.log`** on every start. Please attach it, together with `shvi.log`, when you open an **[issue](https://github.com/APOTHEKKER/GrandTheftMenu/issues)**. |
+| **`F5` does nothing** | Look in `mods\GTM\`. No `GTM_host.log` there: the runner did not load `GTM_Host.dll`, so check that it is in the `mods` folder of the runner you start. No `GTM-pc.log`: `GTM_PC.asi` is not in `mods\GTM\plugins\`. Running the installer again fixes both. |
+| **Installer: conflicting mod** | Another loader (ScriptHook VI, ViceHook) is in `mods`. Move the named file out of the folder and start the installer again. |
+| **Something fails** | Please attach **`mods\GTM\GTM-pc.log`** and **`mods\GTM\GTM_host.log`** when you open an **[issue](https://github.com/APOTHEKKER/GrandTheftMenu/issues)**. |
 
 ---
 
 ## 🗑️ Removing it
 
-- **Only GrandTheftMenu:** delete `Larp\bin\shvi\plugins\GTM_PC.asi`.
-- **ScriptHook VI as well:** delete `Larp\bin\xinput1_4.dll` and the folder `Larp\bin\shvi\`.
+Delete `GTM_Host.dll` and the folder `GTM` from the runner's `mods` folder. Files from before the installation are in `GTM-backups` in the runner folder.
 
 ---
 

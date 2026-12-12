@@ -1,211 +1,266 @@
-<# : GrandTheftMenu PC installer (batch part: starts the PowerShell part below)
+<# : GrandTheftMenu PC-XBOX installer
 @echo off
-setlocal
-title GrandTheftMenu PC Installer
+setlocal DisableDelayedExpansion
+title GrandTheftMenu PC-XBOX Installer
 set "GTM_SELF=%~f0"
 set "GTM_ARG=%~1"
-powershell -NoLogo -NoProfile -STA -ExecutionPolicy Bypass -Command "$s=[IO.File]::ReadAllText($env:GTM_SELF); Invoke-Expression $s"
+powershell.exe -NoLogo -NoProfile -STA -ExecutionPolicy Bypass -Command "$s=[IO.File]::ReadAllText($env:GTM_SELF); & ([ScriptBlock]::Create($s))"
 set "RC=%ERRORLEVEL%"
 if not defined GTM_NO_PAUSE pause
 exit /b %RC%
 #>
 
-# ---------------------------------------------------------------------------
-# GrandTheftMenu PC installer
-#
-# 1. asks for your LarpCity folder
-# 2. downloads the compatible ScriptHook VI v0.2.0 runner package from the official
-#    repository (github.com/modpapi/scripthook-vi), checks its SHA-256 and
-#    installs it into Larp\bin (with the full native table, without the
-#    sample plugins)
-# 3. downloads GTM_PC.asi and the patched ScriptHook VI core from the latest
-#    compatible GrandTheftMenu release, verifies SHA-256 and installs them
-#
-# Usage: double-click, or  GTM_PC_Installer.bat "D:\Games\Larp"
-# ---------------------------------------------------------------------------
-
 $ErrorActionPreference = 'Stop'
 $ProgressPreference = 'SilentlyContinue'
 [Net.ServicePointManager]::SecurityProtocol = [Net.ServicePointManager]::SecurityProtocol -bor [Net.SecurityProtocolType]::Tls12
 
-$ShviRepo = 'modpapi/scripthook-vi'
-$ShviTag = 'v0.2.0' # The patched host is built from this exact version.
-$GtmRepo  = 'APOTHEKKER/GrandTheftMenu'
-$Headers  = @{ 'User-Agent' = 'GTM-PC-Installer'; 'Accept' = 'application/vnd.github+json' }
-$Samples  = 'trainer.asi', 'trainer.pdb', 'menu_demo.asi', 'menu_demo.pdb', 'hello_engine.asi', 'hello_engine.pdb'
-
-function Say([string]$text, [string]$color = 'Gray') { Write-Host $text -ForegroundColor $color }
+$repo = 'APOTHEKKER/GrandTheftMenu'
+$headers = @{ 'User-Agent' = 'GTM-PC-Installer'; 'Accept' = 'application/vnd.github+json' }
+$files = @('GTM\plugins\GTM_PC.asi', 'GTM\COPYING.txt', 'GTM\ImGui-LICENSE.txt', 'GTM\MinHook-LICENSE.txt', 'GTM_Host.dll')
+$knownProxy = 'D0DC566F7B29346BC190E65A1F2931B33A8E17753E24918E65D61D1B85BCAFCF'
 $script:stage = 0
-function Step([string]$text) {
+
+function Say([string]$message, [string]$color = 'Gray') {
+    Write-Host $message -ForegroundColor $color
+}
+
+function Step([string]$message) {
     $script:stage++
-    $filled = [Math]::Min($script:stage * 5, 15)
+    $filled = $script:stage * 5
     Write-Host ''
-    for ($i = [Math]::Max(0, $filled - 5); $i -le $filled; $i++) {
-        Write-Host ("`r  [" + ('#' * $i) + ('.' * (20 - $i)) + '] ' + $text + '   ') -NoNewline -ForegroundColor Cyan
+    for ($i = $filled - 5; $i -le $filled; $i++) {
+        Write-Host ("`r  [" + ('#' * $i) + ('.' * (20 - $i)) + '] ' + $message + '   ') -NoNewline -ForegroundColor Cyan
         Start-Sleep -Milliseconds 20
     }
     Write-Host ''
 }
-function Fail([string]$text) { Write-Host ''; Write-Host "ERROR: $text" -ForegroundColor Red; exit 1 }
 
-function Get-Json([string]$url) {
-    try { return Invoke-RestMethod -Uri $url -Headers $Headers -UseBasicParsing }
-    catch { Fail "Could not reach GitHub ($url): $($_.Exception.Message)" }
-}
-
-function Save-Asset($asset, [string]$dir) {
-    $out = Join-Path $dir $asset.name
-    Say "   downloading $($asset.name) ($([math]::Round($asset.size / 1MB, 1)) MB) ..."
-    try { Invoke-WebRequest -Uri $asset.browser_download_url -Headers @{ 'User-Agent' = 'GTM-PC-Installer' } -OutFile $out -UseBasicParsing }
-    catch { Fail "Download failed: $($asset.name): $($_.Exception.Message)" }
-    return $out
-}
-
-# SHA-256 and unzip with .NET only (works without the optional PowerShell modules)
-function Get-Sha256([string]$file) {
+function Get-Hash([string]$path) {
+    $stream = [IO.File]::OpenRead($path)
     $sha = [Security.Cryptography.SHA256]::Create()
-    $fs = [IO.File]::OpenRead($file)
-    try { return (($sha.ComputeHash($fs) | ForEach-Object { $_.ToString('x2') }) -join '') }
-    finally { $fs.Dispose(); $sha.Dispose() }
+    try { return [BitConverter]::ToString($sha.ComputeHash($stream)).Replace('-', '') }
+    finally { $sha.Dispose(); $stream.Dispose() }
 }
-function Expand-Zip([string]$zip, [string]$dir) {
+
+function Assert-Checksum([string]$file, [string]$entry, [string]$manifest) {
+    $pattern = '^([A-Fa-f0-9]{64})[ \t]+\*?' + [regex]::Escape($entry) + '$'
+    $matchesForFile = @(Select-String -LiteralPath $manifest -Pattern $pattern)
+    if ($matchesForFile.Count -ne 1 -or (Get-Hash $file) -ne $matchesForFile[0].Matches[0].Groups[1].Value) {
+        throw "SHA-256 verification failed for $entry."
+    }
+}
+
+function Save-Asset($asset, [string]$folder) {
+    $path = Join-Path $folder $asset.name
+    Say "   Downloading $($asset.name)"
+    Invoke-WebRequest -Uri $asset.browser_download_url -Headers $headers -OutFile $path -UseBasicParsing
+    return $path
+}
+
+function Get-ReleasePayload([string]$folder) {
+    $releases = Invoke-RestMethod -Uri "https://api.github.com/repos/$repo/releases?per_page=50" -Headers $headers
+    $release = $releases | Where-Object {
+        -not $_.draft -and -not $_.prerelease -and
+        ($_.assets.name -match '^GTM_v[0-9]+\.[0-9]+\.[0-9]+_PC-XBOX\.zip$') -and
+        ($_.assets.name -contains 'SHA256SUMS.txt')
+    } | Sort-Object { [datetime]$_.published_at } -Descending | Select-Object -First 1
+    if (!$release) { throw 'No stable GTM Host PC-XBOX release was found. To install offline, extract the full PC-XBOX release ZIP first.' }
+    $asset = $release.assets | Where-Object { $_.name -match '^GTM_v[0-9]+\.[0-9]+\.[0-9]+_PC-XBOX\.zip$' } |
+        Sort-Object { [version]($_.name -replace '^GTM_v|_PC-XBOX\.zip$','') } -Descending | Select-Object -First 1
+    $manifest = Save-Asset ($release.assets | Where-Object name -eq 'SHA256SUMS.txt' | Select-Object -First 1) $folder
+    $zip = Save-Asset $asset $folder
+    Assert-Checksum $zip $asset.name $manifest
+
     Add-Type -AssemblyName System.IO.Compression.FileSystem
-    [IO.Compression.ZipFile]::ExtractToDirectory($zip, $dir)
+    $archive = [IO.Compression.ZipFile]::OpenRead($zip)
+    $payload = Join-Path $folder 'payload'
+    try {
+        foreach ($relative in ($files + 'SHA256SUMS.txt')) {
+            $entryName = 'payload/' + $relative.Replace('\', '/')
+            $entries = @($archive.Entries | Where-Object { $_.FullName -ceq $entryName })
+            if ($entries.Count -ne 1) { throw "Invalid release archive entry: $entryName" }
+            $destination = Join-Path $payload $relative
+            [IO.Directory]::CreateDirectory((Split-Path -Parent $destination)) | Out-Null
+            [IO.Compression.ZipFileExtensions]::ExtractToFile($entries[0], $destination)
+        }
+    } finally { $archive.Dispose() }
+    return $payload
 }
 
-# Checks a file against a SHA256SUMS.txt asset of the same release (if the release has one).
-function Test-Sum($release, [string]$file, [string]$dir) {
-    $sums = $release.assets | Where-Object { $_.name -eq 'SHA256SUMS.txt' } | Select-Object -First 1
-    $name = Split-Path $file -Leaf
-    if (-not $sums) { Fail 'Release has no SHA256SUMS.txt.' }
-    $list = Get-Content -LiteralPath (Save-Asset $sums $dir)
-    $line = $list | Where-Object { $_ -match ('[\s\*]' + [regex]::Escape($name) + '\s*$') } | Select-Object -First 1
-    if (-not $line) { Fail "$name is not listed in SHA256SUMS.txt." }
-    $want = ($line -split '\s+')[0].ToLower()
-    $have = Get-Sha256 $file
-    if ($want -ne $have) { Fail "Checksum of $name does not match (expected $want, got $have). Nothing was installed from it." }
-    Say "   SHA-256 OK" 'Green'
-}
-
-Write-Host ''
-Write-Host '    ____ _____ __  __   ____   ____' -ForegroundColor Cyan
-Write-Host '   / ___|_   _|  \/  | |  _ \ / ___|' -ForegroundColor Cyan
-Write-Host '  | |  _  | | | |\/| | | |_) | |' -ForegroundColor Cyan
-Write-Host '  | |_| | | | | |  | | |  __/| |___' -ForegroundColor DarkCyan
-Write-Host '   \____| |_| |_|  |_| |_|    \____|' -ForegroundColor DarkCyan
-Write-Host '  GRAND THEFT MENU  /  PC INSTALLER' -ForegroundColor White
-Write-Host '  ---------------------------------------------' -ForegroundColor DarkGray
-Write-Host ''
-Say 'Story mode only. Stay offline. Use at your own risk.' 'Yellow'
-
-# --- 1. LarpCity folder ------------------------------------------------------
-$larp = $env:GTM_ARG
-if (-not $larp) {
-    Say ''
-    Say 'Choose your LarpCity folder:' 'Cyan'
-    Say '  [1] Browse for a folder'
-    Say '  [2] Enter or drag in a path'
-    $choice = Read-Host 'Choice [1/2]'
-    if ($choice -eq '1' -or -not $choice) {
-        try {
-            Add-Type -AssemblyName System.Windows.Forms
-            $dlg = New-Object System.Windows.Forms.FolderBrowserDialog
-            $dlg.Description = 'Select the LarpCity folder or its bin folder'
-            try { if ($dlg.ShowDialog() -eq [System.Windows.Forms.DialogResult]::OK) { $larp = $dlg.SelectedPath } }
-            finally { $dlg.Dispose() }
-        } catch { Say "Folder dialog unavailable: $($_.Exception.Message)" 'Yellow' }
+function Select-Runner {
+    $folder = $env:GTM_ARG
+    if (!$folder) {
+        Say '  [1] Browse for a folder' 'Cyan'
+        Say '  [2] Enter or drag in a path' 'Cyan'
+        $choice = Read-Host 'Choice [1/2]'
+        if ($choice -eq '1' -or !$choice) {
+            try {
+                Add-Type -AssemblyName System.Windows.Forms
+                $dialog = New-Object System.Windows.Forms.FolderBrowserDialog
+                $dialog.Description = 'Select your LarpCity or VODKA folder'
+                try {
+                    if ($dialog.ShowDialog() -eq [System.Windows.Forms.DialogResult]::OK) { $folder = $dialog.SelectedPath }
+                } finally { $dialog.Dispose() }
+            } catch { Say "   Folder picker unavailable. Enter the path below." 'Yellow' }
+        }
+        if (!$folder) { $folder = Read-Host 'Runner folder' }
     }
-    if (-not $larp) { $larp = Read-Host 'LarpCity path' }
+    $folder = "$folder".Trim().Trim('"').Trim()
+    if (!$folder -or !(Test-Path -LiteralPath $folder)) { throw "Folder or runner not found: $folder" }
+    $directory = (Get-Item -LiteralPath $folder -Force)
+    if (!$directory.PSIsContainer) {
+        if ($directory.Name -notin @('larp.exe','vodka.exe')) { throw 'Select the runner folder or its executable.' }
+        $directory = $directory.Directory
+    }
+    $choices = @()
+    foreach ($candidate in @('vodka.exe','larp.exe','bin\larp.exe','bin\vodka.exe')) {
+        $path = Join-Path $directory.FullName $candidate
+        if (Test-Path -LiteralPath $path -PathType Leaf) { $choices += $path }
+    }
+    if ($choices.Count -ne 1) { throw 'Select a folder containing a single LarpCity or VODKA runner.' }
+    $exe = Get-Item -LiteralPath $choices[0]
+    $root = $exe.Directory.FullName
+    if ($exe.Name -eq 'larp.exe' -and $exe.Directory.Name -eq 'bin') { $root = $exe.Directory.Parent.FullName }
+    return @{ Exe = $exe.FullName; Bin = $exe.Directory.FullName; Root = $root; Name = $exe.BaseName }
 }
-$larp = "$larp".Trim().Trim('"').Trim()
-if (-not $larp) { Fail 'No folder given.' }
-if (-not (Test-Path -LiteralPath $larp -PathType Container)) { Fail "Folder not found: $larp" }
 
-if (Test-Path -LiteralPath (Join-Path $larp 'bin\larp.exe')) { $bin = Join-Path $larp 'bin' }
-elseif (Test-Path -LiteralPath (Join-Path $larp 'larp.exe')) { $bin = $larp }
-else { Fail "No larp.exe in '$larp' or '$larp\bin'. Please give the LarpCity folder." }
-$bin = (Resolve-Path -LiteralPath $bin).Path
-Say "   LarpCity bin folder: $bin" 'Green'
+function Assert-RunnerClosed($runner) {
+    foreach ($process in @(Get-Process -Name $runner.Name -ErrorAction SilentlyContinue)) {
+        if (!$process.Path -or $process.Path -eq $runner.Exe) { throw "Close $($runner.Name).exe in the selected installation before continuing." }
+    }
+}
 
-if (Get-Process -Name 'larp' -ErrorAction SilentlyContinue) { Fail 'The game (larp.exe) is running. Close it and start the installer again.' }
+Write-Host ''
+Say '    ____ _____ __  __   ____   ____' 'Cyan'
+Say '   / ___|_   _|  \/  | |  _ \ / ___|' 'Cyan'
+Say '  | |  _  | | | |\/| | | |_) | |' 'Cyan'
+Say '  | |_| | | | | |  | | |  __/| |___' 'DarkCyan'
+Say '   \____| |_| |_|  |_| |_|    \____|' 'DarkCyan'
+Say '  GRAND THEFT MENU  /  PC-XBOX INSTALLER' 'White'
+Say '  ---------------------------------------------' 'DarkGray'
+Say '  Xbox Series build 1.0.2.1 / offline story mode' 'Yellow'
 
-$tmp = Join-Path $env:TEMP ('GTM-Installer-' + [guid]::NewGuid().ToString('N').Substring(0, 8))
-New-Item -ItemType Directory -Path $tmp -Force | Out-Null
-
+$temp = $null
+$lock = $null
+$save = $null
+$staged = [Collections.Generic.List[string]]::new()
+$created = [Collections.Generic.List[string]]::new()
+$moved = [Collections.Generic.List[object]]::new()
+$complete = $false
 try {
-    # Resolve and verify every download before modifying the game folder.
-    Step 'Checking GrandTheftMenu release'
-    $releases = Get-Json "https://api.github.com/repos/$GtmRepo/releases?per_page=50"
-    $gtm = $releases | Where-Object { -not $_.draft -and -not $_.prerelease -and ($_.assets | Where-Object { $_.name -eq 'GTM_PC.asi' }) -and ($_.assets | Where-Object { $_.name -eq 'ScriptHookVI-fixed.dll' }) } |
-           Sort-Object { [datetime]$_.published_at } -Descending | Select-Object -First 1
-    if (-not $gtm) { Fail 'No compatible release with the fixed host was found.' }
-    $asi = Save-Asset ($gtm.assets | Where-Object { $_.name -eq 'GTM_PC.asi' } | Select-Object -First 1) $tmp
-    Test-Sum $gtm $asi $tmp
-    $fixedHost = Save-Asset ($gtm.assets | Where-Object { $_.name -eq 'ScriptHookVI-fixed.dll' } | Select-Object -First 1) $tmp
-    Test-Sum $gtm $fixedHost $tmp
+    Step 'Select LarpCity or VODKA'
+    $runner = Select-Runner
+    Assert-RunnerClosed $runner
+    Say "   $($runner.Exe)" 'Green'
 
-    Step 'Downloading compatible ScriptHook VI runner'
-    $shvi = Get-Json "https://api.github.com/repos/$ShviRepo/releases/tags/$ShviTag"
-    $zipAsset = $shvi.assets | Where-Object { $_.name -like 'scripthook-vi-*-runner.zip' } | Select-Object -First 1
-    if (-not $zipAsset) { Fail "Release $($shvi.tag_name) of ScriptHook VI has no runner package." }
-    Say "   ScriptHook VI $($shvi.tag_name)" 'Green'
-    $zip = Save-Asset $zipAsset $tmp
-    Test-Sum $shvi $zip $tmp
-
-    $ex = Join-Path $tmp 'shvi'
-    Expand-Zip $zip $ex
-    $runner = Join-Path $ex 'runner'
-    if (-not (Test-Path -LiteralPath (Join-Path $runner 'xinput1_4.dll'))) { Fail 'The runner package does not have the expected layout (runner\xinput1_4.dll).' }
-
-    # Verify required files before making any changes to the installation.
-    $full = Join-Path $ex 'extras\native_table_full.json'
-    $table = Get-ChildItem -LiteralPath (Join-Path $runner 'shvi\natives') -Filter '*.json' -File | Select-Object -First 1
-    if (-not (Test-Path -LiteralPath $full) -or -not $table) { Fail 'The runner package has no full native table.' }
-    Step "Installing into $bin"
-    Get-ChildItem -LiteralPath $runner -Recurse -File | ForEach-Object {
-        $rel = $_.FullName.Substring($runner.Length + 1)
-        if ($rel -eq 'shvi\ScriptHookVI.pdb') { return } # PDB belongs to the unpatched core
-        if ($rel -like 'shvi\plugins\*' -and $Samples -contains $_.Name) { return }   # sample plugins: not installed
-        $dst = Join-Path $bin $rel
-        New-Item -ItemType Directory -Path (Split-Path $dst -Parent) -Force | Out-Null
-        Copy-Item -LiteralPath $_.FullName -Destination $dst -Force
-        Say "   $rel"
+    Step 'Checking GTM Host package'
+    $payload = Join-Path (Split-Path -Parent $env:GTM_SELF) 'payload'
+    if (!(Test-Path -LiteralPath $payload -PathType Container)) {
+        $temp = Join-Path $env:TEMP ('GTM-Installer-' + [guid]::NewGuid().ToString('N'))
+        [IO.Directory]::CreateDirectory($temp) | Out-Null
+        $payload = Get-ReleasePayload $temp
     }
-
-    # full native table over the default one (GrandTheftMenu needs it)
-    $natDir = Join-Path $bin 'shvi\natives'
-    Copy-Item -LiteralPath $full -Destination (Join-Path $natDir $table.Name) -Force
-    Say "   shvi\natives\$($table.Name)  <- full native table" 'Green'
-
-    # sample plugins from an earlier install
-    $plugins = Join-Path $bin 'shvi\plugins'
-    New-Item -ItemType Directory -Path $plugins -Force | Out-Null
-    foreach ($s in $Samples) {
-        $p = Join-Path $plugins $s
-        if (Test-Path -LiteralPath $p) { Remove-Item -LiteralPath $p -Force; Say "   removed sample plugin $s" }
+    $manifest = Join-Path $payload 'SHA256SUMS.txt'
+    foreach ($relative in $files) {
+        Assert-Checksum (Join-Path $payload $relative) ($relative.Replace('\','/')) $manifest
     }
+    Say '   SHA-256 OK' 'Green'
 
-    # Install the patched core from the matching GTM release.
-    Copy-Item -LiteralPath $fixedHost -Destination (Join-Path $bin 'shvi\ScriptHookVI.dll') -Force
-    Say '   shvi\ScriptHookVI.dll  <- fixed overlay host' 'Green'
-
-    Copy-Item -LiteralPath $asi -Destination (Join-Path $plugins 'GTM_PC.asi') -Force
-    Say "   shvi\plugins\GTM_PC.asi" 'Green'
+    Step 'Installing GTM Host'
+    $mods = Join-Path $runner.Root 'mods'
+    [IO.Directory]::CreateDirectory($mods) | Out-Null
+    $lockPath = Join-Path $mods 'GTM.install.lock'
+    $lock = [IO.FileStream]::new($lockPath, [IO.FileMode]::OpenOrCreate, [IO.FileAccess]::ReadWrite,
+        [IO.FileShare]::None, 1, [IO.FileOptions]::DeleteOnClose)
+    Assert-RunnerClosed $runner
+    $proxy = Join-Path $runner.Bin 'xinput1_4.dll'
+    $legacy = Join-Path $runner.Bin 'shvi'
+    $hasLegacy = (Test-Path -LiteralPath (Join-Path $legacy 'ScriptHookVI.dll') -PathType Leaf) -or
+                 (Test-Path -LiteralPath (Join-Path $legacy 'shvi_core.dll') -PathType Leaf)
+    $legacyItems = @()
+    if (Test-Path -LiteralPath $proxy -PathType Leaf) {
+        if ((Get-Hash $proxy) -ne $knownProxy) {
+            if ($hasLegacy) {
+                throw "The legacy loader in $proxy could not be identified. Move it out of the runner folder before installing."
+            }
+        } else {
+            $legacyItems += @{ Path = $proxy; Backup = 'legacy\xinput1_4.dll' }
+        }
+    }
+    if ($hasLegacy) {
+        $legacyItems += @{ Path = $legacy; Backup = 'legacy\shvi' }
+    }
+    foreach ($name in @('ScriptHookVI.dll','shvi_core.dll','ViceHook.dll','GTM_PC.asi')) {
+        if (Test-Path -LiteralPath (Join-Path $mods $name)) { throw "Conflicting mod in $mods\$name. Move it out of mods before installing." }
+    }
+    $changes = @()
+    $id = [guid]::NewGuid().ToString('N')
+    $save = Join-Path $runner.Root ('GTM-backups\' + (Get-Date -Format 'yyyyMMdd-HHmmss') + '-' + $id.Substring(0,8))
+    foreach ($relative in $files) {
+        $source = Join-Path $payload $relative
+        $target = Join-Path $mods $relative
+        if ((Test-Path -LiteralPath $target -PathType Leaf) -and (Get-Hash $target) -eq (Get-Hash $source)) { continue }
+        $incoming = "$target.$id.tmp"
+        $staged.Add($incoming)
+        [IO.Directory]::CreateDirectory((Split-Path -Parent $target)) | Out-Null
+        [IO.File]::Copy($source, $incoming)
+        Assert-Checksum $incoming ($relative.Replace('\','/')) $manifest
+        $changes += @{ Incoming = $incoming; Target = $target; Backup = "mods\$relative" }
+    }
+    Assert-RunnerClosed $runner
+    foreach ($item in $legacyItems) {
+        $backup = Join-Path $save $item.Backup
+        [IO.Directory]::CreateDirectory((Split-Path -Parent $backup)) | Out-Null
+        Move-Item -LiteralPath $item.Path -Destination $backup
+        $moved.Add(@{ Original = $item.Path; Backup = $backup })
+    }
+    foreach ($change in $changes) {
+        if (Test-Path -LiteralPath $change.Target) {
+            $backup = Join-Path $save $change.Backup
+            [IO.Directory]::CreateDirectory((Split-Path -Parent $backup)) | Out-Null
+            [IO.File]::Replace($change.Incoming, $change.Target, $backup)
+            $moved.Add(@{ Original = $change.Target; Backup = $backup })
+        } else {
+            [IO.File]::Move($change.Incoming, $change.Target)
+            $created.Add($change.Target)
+        }
+    }
+    foreach ($relative in $files) {
+        Assert-Checksum (Join-Path $mods $relative) ($relative.Replace('\','/')) $manifest
+    }
+    $complete = $true
+    Step 'Installation complete'
+    Say "   $mods" 'Green'
+    if ($moved.Count) { Say "   Previous files saved in $save" }
+    Say '   Start the runner normally, load story mode and press F5.'
+    Say '   Run this installer again to update GTM Host and the menu together.'
+} catch {
+    Say "ERROR: $($_.Exception.Message)" 'Red'
+    if (!$complete) {
+        foreach ($path in $created) {
+            try { [IO.File]::Delete($path) } catch { Say "Could not remove $path during rollback." 'Yellow' }
+        }
+        for ($i = $moved.Count - 1; $i -ge 0; $i--) {
+            $entry = $moved[$i]
+            try {
+                if ([IO.File]::Exists($entry.Original)) {
+                    $discard = "$($entry.Backup).rollback.tmp"
+                    [IO.File]::Replace($entry.Backup, $entry.Original, $discard)
+                    $staged.Add($discard)
+                } else {
+                    Move-Item -LiteralPath $entry.Backup -Destination $entry.Original
+                }
+            } catch { Say "Restore $($entry.Backup) to $($entry.Original)." 'Yellow' }
+        }
+    }
+} finally {
+    foreach ($path in $staged) {
+        try { [IO.File]::Delete($path) } catch { Say "Temporary file remains: $path" 'Yellow' }
+    }
+    if ($lock) { $lock.Dispose() }
+    if ($temp -and (Split-Path -Parent $temp) -eq $env:TEMP -and (Split-Path -Leaf $temp) -match '^GTM-Installer-[a-f0-9]{32}$') {
+        Remove-Item -LiteralPath $temp -Recurse -Force -ErrorAction SilentlyContinue
+    }
 }
-finally {
-    Remove-Item -LiteralPath $tmp -Recurse -Force -ErrorAction SilentlyContinue
-}
-
-Write-Host ''
-Write-Host '  [####################] Installation complete' -ForegroundColor Green
-Say "  ScriptHook VI $($shvi.tag_name) and GrandTheftMenu $($gtm.tag_name) are installed in:"
-Say "  $bin"
-Say ''
-Say '  1. Start the game with series-x.cmd (or series-s.cmd).'
-Say '  2. Load a story mode save.'
-Say '  3. Press F5 to open the menu.'
-Say ''
-Say '  Run this installer again at any time to update both.'
-Say '  Help: https://github.com/APOTHEKKER/GrandTheftMenu/blob/main/docs/PC.md'
-Write-Host ''
-exit 0
+if ($complete) { exit 0 }
+exit 1

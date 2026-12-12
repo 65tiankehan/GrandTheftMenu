@@ -2,15 +2,15 @@
 
 # 📋 All Menu Features
 
-Complete list of every entry in **GrandTheftMenu** (as of **v0.7.1**, 2026-12-11).
+Complete list of every entry in **GrandTheftMenu** (as of **v0.8.0**, 2026-12-12).
 
-**11** categories · **87** pages · **2,598** menu entries · **288** vehicles · **111** weapons · **1,071** characters & animals · **111** missions · **377** visual effects
+**11** categories · **87** pages · **2,601** menu entries · **288** vehicles · **111** weapons · **1,071** characters & animals · **111** missions · **377** visual effects
 
 [⬅️ Back to overview](../README.md) &nbsp;·&nbsp; [Installation](INSTALLATION.md) &nbsp;·&nbsp; [PC version](PC.md) &nbsp;·&nbsp; [Changelog](../CHANGELOG.md)
 
 </div>
 
-> 💻 **PC version:** Player, Weapons, Money, Vehicles, Model Changer, Bodyguards, World and Missions are the same on PC. Patches, Vice Extras and Info & Display are PS5 only. On PC the Vehicle Spawner lists the 287 vehicles of the Xbox build. Details: **[PC.md](PC.md)**
+> 💻 **PC version:** Player, Weapons, Money, Vehicles, Model Changer, Bodyguards, World and Missions are the same on PC. Patches, Vice Extras and Info & Display are PS5 only. On PC the Vehicle Spawner lists the 287 vehicles of the Xbox build, the super jump goes up to 130 m, and the Model Changer also has *Animal jump* and *Underwater vision*. Details: **[PC.md](PC.md)**
 
 ---
 
@@ -229,6 +229,7 @@ Complete list of every entry in **GrandTheftMenu** (as of **v0.7.1**, 2026-12-11
 | **Soft swap off** | ▶️ Action | Ends the soft swap. Load a save afterwards. |
 | **Animal control** | 🔘 Toggle | As an animal: attack, jump and fly. D-pad right shows the buttons. |
 | **Sound button** | 🔽 Choice | This button makes the sounds of your animal or person.<br>**Options:** Off \| D-pad left \| D-pad right \| D-pad down \| L3 |
+| **Police on duty** | 🔘 Toggle | As a police model: On = the police are your colleagues. Off = you can attack them. |
 | **Dogs** | 📂 Submenu | Dogs of all breeds. |
 | **Mammals** | 📂 Submenu | Wild and farm animals, cats and more. |
 | **Birds** | 📂 Submenu | Birds. Most of them can fly. |
@@ -252,7 +253,9 @@ Complete list of every entry in **GrandTheftMenu** (as of **v0.7.1**, 2026-12-11
 | **Model** | 🔽 Choice | Who your bodyguards are. *(with preview)*<br>**Options:** Armored SWAT \| Coast guard \| Coast guard tac \| Coast guard F \| Security \| Security F \| LPL security \| Priv security \| Bodyguard \| Penthouse sec \| Dirty cop \| Dirty cop 2 \| Dirty cop F \| Guardia \| Guardia F \| Cartel |
 | **Weapon** | 🔽 Choice | The weapon your bodyguards carry. *(with preview)*<br>**Options:** None \| Girardi ES9 \| AdB PD-90 \| Moreland 850 \| Duke 556 \| Kozlov KZ-59 \| AdB M350 |
 | **Invincible** | 🔘 Toggle | Your bodyguards cannot be hurt. |
-| **Spawn bodyguards (exp)** | ▶️ Action | Brings the bodyguards chosen above. Experimental. |
+| **Defend me** | 🔘 Toggle | They fight whoever attacks you or whom you attack: fists against fists, guns once he draws one. |
+| **Can attack bodyguards** | 🔘 Toggle | You can attack your own bodyguards. Turn Invincible off to hurt them. |
+| **Spawn bodyguards (exp)** | ▶️ Action | Brings the bodyguards chosen above. Old ones are removed. Experimental. |
 | **Follow me** | ▶️ Action | Your bodyguards follow you again. |
 | **Enter my vehicle** | ▶️ Action | Puts your bodyguards into your vehicle. |
 | **Delete all** | ▶️ Action | Removes all bodyguards. |

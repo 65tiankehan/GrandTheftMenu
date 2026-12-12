@@ -24,8 +24,9 @@ GrandTheftMenu would not exist without these projects and their developers. **Th
 
 | Project | By | Role |
 |---|---|---|
-| **[ScriptHook VI](https://github.com/modpapi/scripthook-vi)** | [modpapi](https://github.com/modpapi) and contributors | **Required, not included.** Loads `GTM_PC.asi` into the game and gives it natives, script calls, keyboard and the DirectX 12 overlay. GrandTheftMenu talks to it only through its plugin interface and contains none of its code. Its NativeDB names the game functions the menu calls. License: GPL-3.0-or-later (NativeDB data CC BY 4.0) |
-| **[LarpCity](https://github.com/larpcity/larp)** | the LarpCity developers | **Required, not included.** Runs the Xbox Series build of GTA VI on Windows. The PC version is tested with v1.3.1-rc.4 |
+| **[ScriptHook VI](https://github.com/modpapi/scripthook-vi)** | [modpapi](https://github.com/modpapi) and contributors | **Parts included** in `GTM_Host.dll` (since v0.8.0): support for the Xbox build, calling conventions, DirectX 12 overlay and native data, adapted for our own loader. `GTM_Host.dll` is therefore GPL-3.0-or-later; its source comes with every release. You no longer need to install ScriptHook VI. Its NativeDB names the game functions the menu calls (data CC BY 4.0) |
+| **[Dear ImGui](https://github.com/ocornut/imgui)** · **[MinHook](https://github.com/TsudaKageyu/minhook)** | Omar Cornut · Tsuda Kageyu | **Included** in `GTM_Host.dll`: drawing and hooks. Licenses: MIT · BSD-2-Clause |
+| **[LarpCity](https://github.com/larpcity/larp)** | the LarpCity developers | **Required, not included.** Runs the Xbox Series build of GTA VI on Windows. The PC version also supports its fork **Vodka** by skuza |
 | **Americas PC Menu** | the Americas developers | Reference for the Xbox build: memory layout of the inventory and money, entity and player addresses. Facts only, no code. License: GPL-3.0-or-later |
 | **[Kerosene](https://github.com/ACDevkit/Kerosene)** | ACDevkit and contributors | Reference for Xbox build addresses (entity lookup, map icons). License: MIT |
 | **gta6master** · **[vicehook](https://github.com/0x000NULL/vicehook)** · **[gta6-mod-sdk](https://github.com/KillianG/gta6-mod-sdk)** | gta6master contributors · Ethan Aldrich · [KillianG](https://github.com/KillianG) | Further references for the Xbox build. License: MIT |

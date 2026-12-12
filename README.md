@@ -8,7 +8,7 @@
 
 Player, weapons, vehicles, animals, missions, weather and more, right in the game with your controller.
 Native 4K interface, picture previews and a built-in **ViceTuner** for FPS, 120 Hz and frame generation.
-**New:** the [PC version](docs/PC.md) for the Xbox Series build under LarpCity and Vodka.
+**New in v0.8.0:** own follow camera, bodyguards that fight, and a [PC version](docs/PC.md) that no longer needs ScriptHook.
 
 [![Latest version](https://img.shields.io/github/v/release/APOTHEKKER/GrandTheftMenu?style=for-the-badge&label=Version&color=e4167a)](https://github.com/APOTHEKKER/GrandTheftMenu/releases/latest)
 [![Downloads](https://img.shields.io/github/downloads/APOTHEKKER/GrandTheftMenu/total?style=for-the-badge&label=Downloads&color=2ea44f)](https://github.com/APOTHEKKER/GrandTheftMenu/releases)
@@ -46,8 +46,8 @@ Native 4K interface, picture previews and a built-in **ViceTuner** for FPS, 120 
 | 🧍 **Player** | God mode, invisible, super jump, no clip, explosive bullets, teleport to waypoint / coordinates / 9 saved slots |
 | 🔫 **Weapons** | **111 weapons** in 12 categories with picture preview, 31 loadouts, carry every gun, infinite ammo, bullet types incl. **railgun** |
 | 🚗 **Vehicles** | Spawner with **288 vehicles** (cars, bikes, planes, boats) and a preview card with price and stats, repair, tuning, handling editor |
-| 🐾 **Model Changer** | Play as any of **1,071 characters or animals** – story swap included. As an animal: attack, leap and **fly** as a bird |
-| 🛡️ **Bodyguards** | Up to 7 bodyguards with the look and weapon of your choice |
+| 🐾 **Model Changer** | Play as any of **1,071 characters or animals** – story swap included. As an animal: attack, leap and **fly** as a bird. **Own camera distance** for every model |
+| 🛡️ **Bodyguards** | Up to 7 bodyguards with the look and weapon of your choice. They **defend you** and fight along |
 | 💰 **Money** | Top up cash and bank (up to the game's limits) |
 | 🌴 **World** | Weather (14 types), time, traffic, wanted level, **police on the map** like in GTA V, **377 visual effects** |
 | 🏁 **Missions** | Replay **111 story missions** – and restore your save state afterwards |
@@ -55,7 +55,7 @@ Native 4K interface, picture previews and a built-in **ViceTuner** for FPS, 120 
 | ⚡ **ViceTuner built in** | FPS unlock, 120 Hz, frame generation, FOV, ultrawide – via web page and in the game menu |
 | 🎨 **Interface** | Native 4K, glass design, picture previews, an explanation for every row, button help, FPS counter, English & German |
 
-➡️ **[Full list of all 2,598 menu entries](docs/FEATURES.md)**
+➡️ **[Full list of all 2,601 menu entries](docs/FEATURES.md)**
 
 ---
 
@@ -65,10 +65,12 @@ Get the files from **[Releases](https://github.com/APOTHEKKER/GrandTheftMenu/rel
 
 | File | What for |
 |---|---|
-| **`GTM_Loader.elf`** ⭐ | **Recommended.** Starts ViceTuner, then the menu on its own as soon as you are in story mode |
-| `GTM.elf` | The menu only, without ViceTuner. Send it once story mode has loaded |
-| 💻 **`GTM_PC_Installer.bat`** ⭐ | **PC, recommended.** Installs ScriptHook VI and the menu into your LarpCity folder – see [docs/PC.md](docs/PC.md) |
-| 💻 `GTM_PC.asi` | PC: the menu as a ScriptHook VI plugin, for installing by hand |
+| 🎮 **`GTM_v0.8.0_PS5.zip`** ⭐ | **PS5.** `GTM_Loader.elf` (recommended, with ViceTuner), `GTM.elf` (menu only) and a short guide |
+| 💻 **`GTM_v0.8.0_PC-XBOX.zip`** ⭐ | **PC.** The menu, GTM Host and the installer for LarpCity and Vodka – see [docs/PC.md](docs/PC.md) |
+| 🎮 `GTM_Loader.elf` · `GTM.elf` | The PS5 files on their own, ready to send |
+| 💻 `GTM_PC_Installer.bat` | The PC installer on its own: downloads the newest PC package by itself |
+| `GTM_v0.8.0_PC-XBOX-host-source.zip` | Source code of GTM Host (GPL-3.0). You do not need it to play |
+| `SHA256SUMS.txt` | Checksums of all files |
 
 ---
 
@@ -85,14 +87,14 @@ Get the files from **[Releases](https://github.com/APOTHEKKER/GrandTheftMenu/rel
 
 ## 💻 PC version
 
-GrandTheftMenu also runs on Windows: the **Xbox Series build of GTA VI (1.0.2.1)** under **[LarpCity](https://github.com/larpcity/larp/releases)** and **Wodka**, as a plugin for **[ScriptHook VI](https://github.com/modpapi/scripthook-vi)**. Same menu, same look, same preview card, played with the keyboard.
+GrandTheftMenu also runs on Windows: the **Xbox Series build of GTA VI (1.0.2.1)** under **[LarpCity](https://github.com/larpcity/larp/releases)** or its fork **Vodka**. Same menu, same look, same preview card, with keyboard or controller. **ScriptHook VI is no longer needed.**
 
 | | |
 |---|---|
-| ✅ **Tested with** | LarpCity **v1.3.1-rc.4** (Windows, NVIDIA) and **Wodka** (PC port) · Xbox Series build **1.0.2.1** |
-| 🧩 **Needs** | **ScriptHook VI** runner package (not included) with its **full native table** |
-| ⚡ **Install** | **`GTM_PC_Installer.bat`**: enter your LarpCity folder, it downloads and installs ScriptHook VI and the menu (or by hand: `GTM_PC.asi` → `Larp\bin\shvi\plugins\`) |
+| ✅ **Runs under** | LarpCity · Vodka · Xbox Series build **1.0.2.1** |
+| ⚡ **Install** | Unpack **`GTM_v0.8.0_PC-XBOX.zip`**, double-click **`GTM_PC_Installer.bat`** and select your LarpCity or Vodka folder |
 | ⌨️ **Open the menu** | **`F5`** · `Q` / `E` category · arrows · `Enter` · `Esc` back |
+| 🎮 **Controller** | **L3 + R3 + L1 + R1** (Xbox: LS + RS + LB + RB) |
 | 🧍 **Included** | Player, Weapons, Money, Vehicles (spawner with 287 vehicles), Model Changer, Bodyguards, World, Missions (experimental) |
 | ❌ **PS5 only** | Patches, ViceTuner, Info & Display, Vice Extras |
 
@@ -112,6 +114,7 @@ GrandTheftMenu also runs on Windows: the **Xbox Series build of GTA VI (1.0.2.1)
 | **D-pad ← / →** | Change a value (slider, choice) |
 | **D-pad →** on a feature | Shows the buttons of that feature |
 | **L2 / R2** | Next letter in long lists |
+| **R3 twice** | After a model change: change the camera distance |
 | **Hold D-pad ← for 1 s** | Turn all mods off at once |
 
 ---

@@ -4,7 +4,7 @@
 
 How to get **GrandTheftMenu** onto your PS5 and how to use it.
 
-💻 Playing on **PC** (Xbox Series build under LarpCity or Wodka)? See **[PC.md](PC.md)**.
+💻 Playing on **PC** (Xbox Series build under LarpCity or Vodka)? See **[PC.md](PC.md)**.
 
 [⬅️ Back to overview](../README.md) &nbsp;·&nbsp; [All features](FEATURES.md) &nbsp;·&nbsp; [Changelog](../CHANGELOG.md)
 
@@ -41,7 +41,7 @@ Choose a method supported by your PS5 firmware; check the project's requirements
 
 ## ⬇️ 1. Download
 
-Open **[Releases](https://github.com/APOTHEKKER/GrandTheftMenu/releases/latest)** and download **`GTM_Loader.elf`**.
+Open **[Releases](https://github.com/APOTHEKKER/GrandTheftMenu/releases/latest)** and download **`GTM_v…_PS5.zip`** and unpack it, or get **`GTM_Loader.elf`** directly.
 
 <details>
 <summary>Which file do I need?</summary>
@@ -119,6 +119,7 @@ The menu also starts on its own every later time you start GTA VI, as long as th
 | **D-pad ← / →** | Change values and choices |
 | **D-pad →** on a feature | Shows the buttons of that feature (e.g. no clip, freecam, animal control) |
 | **L2 / R2** | Jump to the next letter in long lists |
+| **R3 twice** (quickly) | After a model change: next camera distance (100 → 60 → 35 → 20 % → the game's camera) |
 | **Hold D-pad ← for 1 second** | Turn all mods off at once |
 
 **Good to know**
@@ -140,7 +141,7 @@ The menu also starts on its own every later time you start GTA VI, as long as th
 | **First person** | R3 + → switch view |
 | **Gyro aim** | Hold L2 and tilt the controller |
 | **No clothing** | ↓ + R3 clothes off / on |
-| **Animal control** | R2 attack · ◻ jump / take off · left stick steers in the air · hold ◻ = climb · hold ✕ = faster · ◯ land / stop the attack · L1 droppings (birds) |
+| **Animal control** | R2 attack · ◻ jump / take off · left stick steers in the air · hold ◻ = climb · hold ✕ = faster · ◯ land / stop the attack · L1 droppings (birds) · R3 twice = camera distance |
 
 </details>
 
