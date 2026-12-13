@@ -1,0 +1,53 @@
+.bug-button, .bug-actions, .bug-top { display: flex; align-items: center; gap: 8px; }
+.bug-button {
+  cursor: pointer; color: #ffacd7; font-weight: 750; font-size: 14px;
+  min-height: 40px; padding: 0 10px; white-space: nowrap; border-radius: 11px;
+}
+.bug-button:hover { color: white; background: #ff188b25; }
+.bug-dialog {
+  width: min(94vw, 540px);
+  max-height: 92dvh;
+  padding: 0;
+  margin: auto;
+  border-radius: 22px;
+  border: 1px solid #ff489581;
+  background: radial-gradient(ellipse at 0 0, #501437, transparent 52%), #100a19;
+  color: white;
+  box-shadow: 0 30px 110px #070416aa, 0 0 52px #ff188b18;
+  overscroll-behavior: contain;
+  color-scheme: dark;
+}
+.bug-dialog::backdrop { background: #080411bd; backdrop-filter: blur(9px); }
+html:has(.bug-dialog[open]) { overflow: hidden; }
+.bug-dialog form { display: grid; grid-template-columns: minmax(0, 1fr); padding: clamp(18px, 4vw, 30px); gap: 14px; }
+.bug-top { justify-content: space-between; }
+.bug-top button { padding: 6px; cursor: pointer; }
+.bug-dialog h2 { font: 850 40px/1 var(--font-display); text-transform: uppercase; }
+.bug-dialog label { display: grid; grid-template-columns: minmax(0, 1fr); gap: 5px; font-size: 14px; font-weight: 700; }
+.bug-dialog :is(input,textarea,select) {
+  resize: vertical;
+  min-width: 0; width: 100%;
+  background: #100b18;
+  border: 1px solid #ffe3f22b; border-radius: 10px;
+  font: 400 16px/1.35 var(--font-body, sans-serif); color: white; padding: 9px 12px;
+}
+.bug-dialog :is(input,textarea,select):focus { outline: 1px solid var(--color-accent); }
+.bug-dialog p { font-size: 14px; color: #cec3d6; }
+.bug-actions { justify-content: flex-end; flex-wrap: wrap; }
+@media (max-width: 540px) { .bug-actions .btn { flex: 1 1 100%; } }
+@media (prefers-reduced-motion:no-preference) {
+  .bug-dialog[open] { animation: bug-open .28s var(--ease-out-expo); }
+  @keyframes bug-open { from { opacity: 0; transform: translateY(14px) scale(.97); } }
+}
+
+@media (max-width: 430px) {
+  .bug-dialog form { gap: 9px; padding: 14px; }
+  .bug-dialog :is(input,textarea,select) { padding: 7px 10px; }
+  .bug-dialog textarea { height: 82px; }
+  .bug-dialog p { font-size: 13px; }
+  .bug-top .site-eyebrow { font-size: 11px; letter-spacing: .09em; gap: 7px; min-width: 0; }
+  .bug-top .site-eyebrow::before { display: none; }
+  .bug-dialog h2 { font-size: 32px; overflow-wrap: anywhere; }
+  .bug-dialog .btn { min-width: 0; white-space: normal; height: auto; min-height: 40px; padding-block: 8px; }
+}
+

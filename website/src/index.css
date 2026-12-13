@@ -1,0 +1,412 @@
+@import "tailwindcss";
+@import "./site/site.css";
+
+/* ---------------------------------------------------------------------------------------------
+   Fonts: the menu's own (menu/assets/fonts), SIL Open Font License -- see public/fonts/*-OFL.txt.
+   Nunito Sans is a variable font, so the weights the menu bakes (600, 650, 800) come from its axis.
+   --------------------------------------------------------------------------------------------- */
+@font-face {
+  font-family: "GTM Nunito";
+  src: url("/fonts/NunitoSans.ttf") format("truetype");
+  font-weight: 200 1000;
+  font-style: normal;
+  font-display: block;
+}
+@font-face {
+  font-family: "GTM Sofia";
+  src: url("/fonts/SofiaSansExtraCondensed.ttf") format("truetype");
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: block;
+}
+
+@layer base {
+  html,
+  body {
+    margin: 0;
+    background: #05030a;
+    color: #f2f1f7;
+    font-family: "GTM Nunito", system-ui, sans-serif;
+    text-rendering: geometricPrecision;
+    -webkit-font-smoothing: antialiased;
+  }
+  /* The full-screen replica (/#replica) fills the window and does not scroll. */
+  html.gtm-replica,
+  html.gtm-replica body,
+  html.gtm-replica #root {
+    height: 100%;
+    overflow: hidden;
+    user-select: none;
+  }
+  button {
+    font: inherit;
+    color: inherit;
+    background: none;
+    border: 0;
+  }
+}
+
+/* The game behind the menu. A stand-in for a real frame: put a picture in public/ and name it
+   here, and the glass will blur it the way the game's BlurEngine does. */
+.gtm-backdrop {
+  background:
+    radial-gradient(58% 42% at 78% 26%, rgba(255, 96, 172, 0.5), transparent 70%),
+    radial-gradient(38% 34% at 18% 14%, rgba(255, 150, 196, 0.32), transparent 72%),
+    radial-gradient(70% 50% at 50% 100%, rgba(12, 6, 20, 0.95), transparent 60%),
+    linear-gradient(180deg, #37124c 0%, #782a6c 30%, #c74a85 45%, #2c1030 64%, #0a0410 100%);
+}
+
+/* The glass: the renderer mixes its gradient over a blurred picture of what is behind it. */
+.gtm-glass {
+  backdrop-filter: blur(14px) saturate(118%);
+  -webkit-backdrop-filter: blur(14px) saturate(118%);
+}
+
+/* The list scrolls by itself; no scrollbar. */
+.gtm-noscroll {
+  scrollbar-width: none;
+}
+.gtm-noscroll::-webkit-scrollbar {
+  display: none;
+}
+
+/* The renderer puts a glyph at the top of its cell, so a text never wraps on its own. */
+.gtm-text {
+  white-space: nowrap;
+  font-kerning: normal;
+  font-variant-ligatures: none;
+}
+
+/* ---------------------------------------------------------------------------------------------
+   The lightning. The jagged path runs the whole way round; a dash pattern shows only a piece of
+   it, and moving the dash offset sends that piece travelling. All of it on the compositor.
+   --------------------------------------------------------------------------------------------- */
+@keyframes gtm-arc {
+  to {
+    stroke-dashoffset: calc(-1 * var(--gtm-arc-len, 1000px));
+  }
+}
+
+/* The flare that runs over the frame when a row is switched. */
+@keyframes gtm-surge {
+  0% {
+    opacity: 0.85;
+    box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.9), 0 0 36px rgba(255, 60, 160, 0.85);
+  }
+  100% {
+    opacity: 0;
+    box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0), 0 0 8px rgba(255, 60, 160, 0);
+  }
+}
+.gtm-surge {
+  opacity: 0;
+  animation: gtm-surge 0.55s cubic-bezier(0.2, 0.8, 0.2, 1);
+}
+
+@keyframes gtm-fade-in {
+  from {
+    opacity: 0;
+    transform: scale(1.04);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+.gtm-fade-in {
+  animation: gtm-fade-in 0.28s ease-out;
+}
+
+/* ---------------------------------------------------------------------------------------------
+   Rows: a light that follows the pointer, a shine that sweeps across, the icon and the label
+   leaning into the move.
+   --------------------------------------------------------------------------------------------- */
+.gtm-pill {
+  transition: background-color 0.25s ease, box-shadow 0.3s ease;
+}
+.gtm-pill::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  opacity: 0;
+  transition: opacity 0.22s ease;
+  background: radial-gradient(
+    150px 70px at var(--gtm-mx, 50%) 50%,
+    rgba(255, 24, 139, 0.38),
+    rgba(255, 24, 139, 0.08) 55%,
+    transparent 75%
+  );
+}
+.gtm-row:hover .gtm-pill {
+  background-color: rgba(255, 255, 255, 0.07) !important;
+  box-shadow: inset 0 0 0 1px rgba(255, 24, 139, 0.72), 0 0 16px rgba(255, 24, 139, 0.3) !important;
+}
+.gtm-row:hover .gtm-pill::after {
+  opacity: 1;
+}
+
+.gtm-shine {
+  overflow: hidden;
+  border-radius: 7px;
+}
+.gtm-shine::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: -60%;
+  width: 42%;
+  background: linear-gradient(104deg, transparent, rgba(255, 255, 255, 0.24), transparent);
+  transition: left 0.72s cubic-bezier(0.2, 0.7, 0.2, 1);
+}
+.gtm-row:hover .gtm-shine::after {
+  left: 120%;
+}
+
+.gtm-icon {
+  transition: transform 0.34s cubic-bezier(0.2, 1.6, 0.4, 1), filter 0.28s ease;
+}
+.gtm-row:hover .gtm-icon {
+  transform: scale(1.16) rotate(-5deg);
+  filter: drop-shadow(0 0 5px rgba(255, 24, 139, 0.95));
+}
+.gtm-label {
+  transition: transform 0.3s cubic-bezier(0.2, 0.9, 0.3, 1);
+}
+.gtm-row:hover .gtm-label {
+  transform: translateX(4px);
+}
+.gtm-row:active .gtm-label {
+  transform: translateX(2px) scale(0.99);
+}
+
+/* The selected row brightens a little under the pointer. The bar is not a sibling of the rows --
+   it moves on its own behind them -- so the list itself carries the hover. */
+.gtm-pill-selected {
+  transition: filter 0.28s ease;
+}
+.gtm-body:has(.gtm-row.is-selected:hover) .gtm-pill-selected {
+  filter: brightness(1.14);
+}
+
+/* The switch and the slider answer the pointer too. */
+.gtm-switch .gtm-knob,
+.gtm-slider .gtm-knob {
+  transition: box-shadow 0.25s ease, transform 0.2s ease;
+}
+.gtm-row:hover .gtm-switch .gtm-knob {
+  box-shadow: 0 0 11px rgba(255, 255, 255, 0.85);
+}
+.gtm-slider:hover .gtm-knob {
+  transform: scale(1.35);
+  box-shadow: 0 0 12px rgba(255, 255, 255, 0.9);
+}
+.gtm-step {
+  transition: transform 0.18s ease, filter 0.2s ease;
+}
+.gtm-step:hover {
+  transform: scale(1.35);
+  filter: drop-shadow(0 0 6px rgba(255, 24, 139, 1));
+}
+.gtm-step:hover svg path {
+  fill: #ff188b;
+}
+.gtm-step:active {
+  transform: scale(1.1);
+}
+
+/* ---------------------------------------------------------------------------------------------
+   Sidebar: the categories and the L1 / R1 keys.
+   --------------------------------------------------------------------------------------------- */
+.gtm-nav {
+  cursor: pointer;
+}
+.gtm-nav-hover {
+  position: absolute;
+  inset: 0;
+  border-radius: 6px;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.28s ease;
+  background: linear-gradient(90deg, rgba(255, 24, 139, 0.26), rgba(255, 24, 139, 0) 85%);
+  box-shadow: inset 0 0 0 1px rgba(255, 104, 148, 0.35);
+}
+.gtm-nav:hover .gtm-nav-hover {
+  opacity: 1;
+}
+.gtm-nav-bar {
+  position: absolute;
+  left: 0;
+  top: 4px;
+  bottom: 4px;
+  width: 3px;
+  border-radius: 2px;
+  pointer-events: none;
+  background: linear-gradient(to bottom, #ff6894, #ff188b);
+  box-shadow: 0 0 9px rgba(255, 24, 139, 0.95);
+  transform: scaleY(0);
+  transition: transform 0.34s cubic-bezier(0.2, 1.4, 0.4, 1);
+}
+.gtm-nav:hover .gtm-nav-bar {
+  transform: scaleY(1);
+}
+.gtm-nav-text {
+  transition: transform 0.3s cubic-bezier(0.2, 0.9, 0.3, 1);
+}
+.gtm-nav:hover .gtm-nav-text {
+  transform: translateX(5px);
+}
+.gtm-nav:hover .gtm-icon {
+  transform: scale(1.18);
+  filter: drop-shadow(0 0 5px rgba(255, 24, 139, 0.95));
+}
+
+/* L1 / R1 and L2 / R2 */
+.gtm-cap {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 5px;
+  background: rgba(255, 255, 255, 0.11);
+  cursor: pointer;
+  transition: background-color 0.2s ease, box-shadow 0.25s ease, transform 0.14s ease;
+}
+.gtm-cap:hover {
+  background: rgba(255, 24, 139, 0.5);
+  box-shadow: 0 0 15px rgba(255, 24, 139, 0.85), inset 0 0 0 1px rgba(255, 190, 220, 0.65);
+}
+.gtm-cap:active {
+  transform: scale(0.9);
+}
+
+/* The chevrons of the page counter and the back arrow. */
+.gtm-btn {
+  cursor: pointer;
+  transition: transform 0.2s ease, filter 0.22s ease;
+}
+.gtm-btn:hover {
+  transform: scale(1.22);
+  filter: drop-shadow(0 0 6px rgba(255, 24, 139, 1));
+}
+.gtm-btn:hover svg path {
+  fill: #ff188b;
+}
+.gtm-btn:active {
+  transform: scale(0.95);
+}
+.gtm-btn svg path,
+.gtm-step svg path {
+  transition: fill 0.2s ease;
+}
+
+/* The letters of the A-Z strip. */
+.gtm-letter {
+  cursor: pointer;
+  transition: color 0.18s ease, transform 0.18s ease, text-shadow 0.2s ease;
+}
+.gtm-letter:hover {
+  color: #ff5aa8 !important;
+  opacity: 1 !important;
+  transform: translateY(-1px);
+  text-shadow: 0 0 9px rgba(255, 24, 139, 0.9);
+}
+
+/* The logo and the picture of the info card. */
+.gtm-logo {
+  transition: filter 0.4s ease;
+}
+.gtm-logo:hover {
+  filter: drop-shadow(0 0 14px rgba(255, 24, 139, 0.55));
+}
+.gtm-preview-pic img {
+  transition: transform 0.45s cubic-bezier(0.2, 0.8, 0.2, 1);
+}
+.gtm-preview-pic:hover img {
+  transform: scale(1.06);
+}
+
+/* ---------------------------------------------------------------------------------------------
+   Moving the menu around the page.
+   --------------------------------------------------------------------------------------------- */
+[data-drag] {
+  cursor: grab;
+}
+.gtm-dragging,
+.gtm-dragging * {
+  cursor: grabbing !important;
+}
+.gtm-grip {
+  cursor: grab;
+  transition: transform 0.25s ease;
+}
+.gtm-grip:hover {
+  transform: scale(1.3);
+}
+.gtm-grip span {
+  transition: background-color 0.25s ease, box-shadow 0.25s ease;
+}
+.gtm-grip:hover span {
+  background-color: #ff6fb1 !important;
+  box-shadow: 0 0 7px rgba(255, 24, 139, 0.95);
+}
+
+/* Shown while the menu is closed. */
+.gtm-reopen {
+  padding: 10px 18px;
+  border-radius: 10px;
+  font-size: 17px;
+  letter-spacing: 0.02em;
+  color: #f7e9f2;
+  cursor: pointer;
+  background: rgba(16, 7, 18, 0.72);
+  backdrop-filter: blur(10px);
+  box-shadow: inset 0 0 0 1px rgba(255, 24, 139, 0.6), 0 0 18px rgba(255, 24, 139, 0.3);
+  transition: box-shadow 0.25s ease, transform 0.2s ease;
+}
+.gtm-reopen:hover {
+  transform: translateY(-1px);
+  box-shadow: inset 0 0 0 1px rgba(255, 24, 139, 0.95), 0 0 26px rgba(255, 24, 139, 0.55);
+}
+
+/* Someone who asked their system for less movement gets the look without the motion. */
+@media (prefers-reduced-motion: reduce) {
+  .gtm-surge,
+  .gtm-fade-in,
+  [style*="gtm-arc"] {
+    animation: none !important;
+  }
+  * {
+    transition-duration: 0.01ms !important;
+  }
+}
+
+.gtm-combo {
+  position: absolute;
+  z-index: 4;
+  display: grid;
+  align-content: center;
+  gap: 18px;
+  padding: 32px;
+  border-radius: 16px;
+  background: #170c1efc;
+  box-shadow: inset 0 0 0 1px #ff459a;
+  color: #fff;
+}
+.gtm-combo h3 { font-weight: 900; font-size: 24px; }
+.gtm-combo > div, .gtm-combo footer { display: grid; grid-template-columns: repeat(3,1fr); gap: 10px; }
+.gtm-combo footer { grid-template-columns: 1fr 1fr; }
+.gtm-combo button {
+  display: grid;
+  place-items: center;
+  cursor: pointer;
+  height: 54px;
+  border-radius: 10px;
+  border: 1px solid #ffffff36;
+  background: #ffffff10;
+  font-weight: 800;
+}
+.gtm-combo button:hover { border-color: #ff459a; }
+.gtm-combo button[aria-pressed=true], .gtm-combo footer button:last-child { background: #cc1167; }
+.gtm-combo button:disabled { opacity: .4; cursor: default; }
+
