@@ -2,15 +2,15 @@
 
 # 📋 All Menu Features
 
-Complete list of every entry in **GrandTheftMenu** (as of **v0.8.0**, 2026-12-12).
+Complete list of every entry in **GrandTheftMenu** (as of **v0.8.2**, 2026-12-13).
 
-**11** categories · **87** pages · **2,601** menu entries · **288** vehicles · **111** weapons · **1,071** characters & animals · **111** missions · **377** visual effects
+**11** categories · **90** pages · **2,656** menu entries · **288** vehicles · **111** weapons · **1,071** characters & animals · **111** missions · **377** visual effects
 
 [⬅️ Back to overview](../README.md) &nbsp;·&nbsp; [Installation](INSTALLATION.md) &nbsp;·&nbsp; [PC version](PC.md) &nbsp;·&nbsp; [Changelog](../CHANGELOG.md)
 
 </div>
 
-> 💻 **PC version:** Player, Weapons, Money, Vehicles, Model Changer, Bodyguards, World and Missions are the same on PC. Patches, Vice Extras and Info & Display are PS5 only. On PC the Vehicle Spawner lists the 287 vehicles of the Xbox build, the super jump goes up to 130 m, and the Model Changer also has *Animal jump* and *Underwater vision*. Details: **[PC.md](PC.md)**
+> 💻 **PC version:** Player, Weapons, Money, Vehicles, Model Changer, Bodyguards, World and Missions are the same on PC. Patches and Vice Extras are PS5 only; of Info & Display, PC has the menu language. On PC the Vehicle Spawner lists the 287 vehicles of the Xbox build, the super jump goes up to 130 m, and the Model Changer also has *Animal jump* and *Underwater vision*. Details: **[PC.md](PC.md)**
 
 ---
 
@@ -62,6 +62,7 @@ Complete list of every entry in **GrandTheftMenu** (as of **v0.8.0**, 2026-12-12
 | **Max combat ability** | ▶️ Action | Sets the fighting skill of your character to the highest level. |
 | **Soak player** | ▶️ Action | Makes your character soaking wet. |
 | **Unlimited stamina** | 🔘 Toggle | You can sprint without getting tired. |
+| **Shoulder swap** | 🔘 Toggle | On foot: D-pad left puts the camera over the other shoulder. After aiming it stays on the side you aimed from. |
 | **Launch up** | ▶️ Action | Throws your character into the air. |
 | **Abilities & teleport** | 📂 Submenu | Super jump, no clip, explosive bullets and teleports. |
 
@@ -70,7 +71,7 @@ Complete list of every entry in **GrandTheftMenu** (as of **v0.8.0**, 2026-12-12
 | Feature | Type | Description |
 |---|---|---|
 | **Super jump** | 🔘 Toggle | Jumps as high as set below, with a soft landing. |
-| **Jump height** | 🔢 Value | How high the super jump goes, from 2 to 40 metres. *(range 1 to 10)* |
+| **Jump height** | 🔢 Value | How high the super jump goes, from 2 to 130 metres. *(range 1 to 15)* |
 | **No clip** | 🔘 Toggle | Fly through walls. D-pad right shows the buttons. |
 | **No clip speed** | 🔽 Choice | How fast you fly with no clip.<br>**Options:** Slow \| Normal \| Fast \| Very fast \| Max |
 | **Explosive bullets** | 🔽 Choice | Every shot explodes where it hits. Pick the kind of explosion.<br>**Options:** Off \| Grenade \| Sticky bomb \| Molotov \| Big fire \| Hi-octane \| Car \| Plane \| Petrol pump \| Train \| Tanker \| Truck \| Helicopter \| Boat \| Rocket \| Torpedo \| Dynamite \| Dynamite stack \| Lightning \| Firework \| Gas canister \| Lantern \| Smoke \| Tear gas \| Steam \| Flame jet \| Water jet \| Extinguisher \| Bird crap |
@@ -158,7 +159,8 @@ Complete list of every entry in **GrandTheftMenu** (as of **v0.8.0**, 2026-12-12
 | **Bikes & Cycles** | 📂 Submenu | Motorbikes and bicycles. |
 | **Helicopters & Planes** | 📂 Submenu | Everything that flies. |
 | **Boats** | 📂 Submenu | Boats and jet skis. Spawn them in the water. |
-| **Emergency & Military** | 📂 Submenu | Police, fire brigade, ambulance and army. |
+| **Police & Service** | 📂 Submenu | Police cars with light bar and siren, also coast guard, army and taxis. |
+| **Emergency & Military** | 📂 Submenu | Fire brigade, ambulance, army and armoured vans. |
 | **Commercial & Utility** | 📂 Submenu | Trucks, vans and work vehicles. |
 | **Repair vehicle** | ▶️ Action | Repairs all damage. |
 | **Engine on** | ▶️ Action | Starts the engine. |
@@ -224,12 +226,10 @@ Complete list of every entry in **GrandTheftMenu** (as of **v0.8.0**, 2026-12-12
 
 | Feature | Type | Description |
 |---|---|---|
-| **Mode** | 🔽 Choice | Become now: change at once. Soft swap: for the story, load a save afterwards.<br>**Options:** Become now \| Soft swap (story) |
 | **Return to my character** | ▶️ Action | Ends the change, you are yourself again. |
-| **Soft swap off** | ▶️ Action | Ends the soft swap. Load a save afterwards. |
 | **Animal control** | 🔘 Toggle | As an animal: attack, jump and fly. D-pad right shows the buttons. |
 | **Sound button** | 🔽 Choice | This button makes the sounds of your animal or person.<br>**Options:** Off \| D-pad left \| D-pad right \| D-pad down \| L3 |
-| **Police on duty** | 🔘 Toggle | As a police model: On = the police are your colleagues. Off = you can attack them. |
+| **Police work** | 📂 Submenu | As a police model: duty, immunity and arresting people. |
 | **Dogs** | 📂 Submenu | Dogs of all breeds. |
 | **Mammals** | 📂 Submenu | Wild and farm animals, cats and more. |
 | **Birds** | 📂 Submenu | Birds. Most of them can fly. |
@@ -244,6 +244,19 @@ Complete list of every entry in **GrandTheftMenu** (as of **v0.8.0**, 2026-12-12
 | **Mission & event characters 3/5** | 📂 Submenu | People from missions and events, part 3. |
 | **Mission & event characters 4/5** | 📂 Submenu | People from missions and events, part 4. |
 | **Mission & event characters 5/5** | 📂 Submenu | People from missions and events, part 5. |
+
+### Model Changer / Police work
+
+| Feature | Type | Description |
+|---|---|---|
+| **Police on duty** | 🔘 Toggle | No stars and no arrest, even if you attack police. On by itself with a police model. |
+| **Call backup** | ▶️ Action | Policemen come running and fight with you. In focus: D-pad left, against that person. |
+| **Backup officers** | 🔢 Value | How many policemen come when you call backup. Bodyguards count too, at most 7 in all. *(range 1 to 6)* |
+| **Send backup away** | ▶️ Action | The policemen you called go back to work. |
+| **Aim: hands up** | 🔘 Toggle | As a police model: whoever you aim a gun at puts the hands up. |
+| **Prisoners into my vehicle** | ▶️ Action | Puts your prisoners into the vehicle you sit in. |
+| **Take prisoners away** | ▶️ Action | Your prisoners are taken away and disappear. |
+| **Release prisoners** | ▶️ Action | Takes the handcuffs off and lets everybody go. |
 
 ## 🛡️ Bodyguards
 
@@ -446,7 +459,8 @@ Complete list of every entry in **GrandTheftMenu** (as of **v0.8.0**, 2026-12-12
 | **Bikes & Cycles** | 📂 Submenu | Motorbikes and bicycles. |
 | **Helicopters & Planes** | 📂 Submenu | Everything that flies. |
 | **Boats** | 📂 Submenu | Boats and jet skis. Spawn them in the water. |
-| **Emergency & Military** | 📂 Submenu | Police, fire brigade, ambulance and army. |
+| **Police & Service** | 📂 Submenu | Police cars with light bar and siren, also coast guard, army and taxis. |
+| **Emergency & Military** | 📂 Submenu | Fire brigade, ambulance, army and armoured vans. |
 | **Commercial & Utility** | 📂 Submenu | Trucks, vans and work vehicles. |
 
 ### Vice Extras / World & Weather
@@ -640,6 +654,13 @@ annihilator · 216cstreamer · airbus · alvinov1 · buzzard · cargobob · dodo
 <summary><b>Vehicles / Boats</b> (33)</summary>
 
 airgator · azure · blade500 · bombora · calder · clarion · coastguard · cretacean · dibnah · dinghy · flatdeck · fortune · hemming · inflatableflamingo · inflatabletowring · jetmax · kayak · lurepredator · marquis · nepa · pontoon · rhode · seacab · seaenchantress · seashark · sedna · shasa · skivvy · speeder700gt · squalo · tao · torlan · yakuruna
+
+</details>
+
+<details>
+<summary><b>Vehicles / Police & Service</b> (22)</summary>
+
+Police APC · Police Bison 1800 · Police Blast · Police Brigade · Police Buffalo · Police Buffalo Classic · Police Buzzard · Police Coquette · Police Gauntlet · Police Granger · Police Landstalker · Police Lowline · Police Lure Predator (boat) · Police Montagne · Police Riot · Police Stanier · Police Stockade · Police Tempesta · Coast Guard Granger 3600LX · Military Patriot · Taxi Minivan · Taxi Stanier
 
 </details>
 

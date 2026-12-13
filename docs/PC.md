@@ -108,7 +108,8 @@ The PC version uses the **same menu, the same look and the same features** as th
 | 🛡️ **Bodyguards** | ✅ Up to 7 bodyguards with look and weapon of your choice; they defend you |
 | 🌴 **World** | ✅ Weather, time, traffic, wanted level, police on the map, visual effects |
 | 🏁 **Missions** | 🧪 Mission replay – **experimental on PC**, back up your save first |
-| 🔧 Patches · ⚡ ViceTuner · 👁️ Info & Display · ⭐ Vice Extras | ❌ PS5 only (console patches, frame rate tools, display and language settings) |
+| 🔧 Patches · ⚡ ViceTuner · ⭐ Vice Extras | ❌ PS5 only (console patches, frame rate tools) |
+| 👁️ Info & Display | Menu language (PS5 also has the display settings) |
 
 ➡️ Every entry with its explanation: **[docs/FEATURES.md](FEATURES.md)** (the PS5 list; on PC the categories above apply).
 
@@ -126,7 +127,7 @@ The PC version uses the **same menu, the same look and the same features** as th
 | **Vehicle Spawner** | The first spawn can take a second or two: the menu waits for a moment when the game allows creating vehicles. |
 | **Mission replay, handling editor** | Not tested on PC yet. Back up your save games before you replay a mission. |
 | **Settings** | Settings are not saved yet; every start begins with all mods off. |
-| **Language** | English only on PC. |
+| **Language** | English and Chinese built in; own `.lang` files in `mods\GTM\languages`. |
 | **Other builds** | Only Xbox build **1.0.2.1**. On another build the menu does not switch on its features. |
 
 ---

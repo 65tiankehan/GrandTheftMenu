@@ -38,6 +38,7 @@ GrandTheftMenu would not exist without these projects and their developers. **Th
 | **[rage.tools](https://rage.tools)** · [ragetools/vi-data](https://github.com/ragetools/vi-data), vi-natives, vi-scripting | Pictures and data of vehicles, weapons and characters in the preview, vehicle names, police map icons; on PC also the vehicle list of the Xbox build, native argument counts and handling field offsets |
 | **[scripthook-vi](https://github.com/modpapi/scripthook-vi)** by [modpapi](https://github.com/modpapi) | NativeDB: names and checks of the game's functions (natives). License: GPL-3.0 |
 | **[Nunito Sans](https://fonts.google.com/specimen/Nunito+Sans)** | Interface font. License: SIL Open Font License 1.1 |
+| **[Noto Sans SC](https://github.com/google/fonts/tree/main/ofl/notosanssc)** | Chinese letters of the menu. License: SIL Open Font License 1.1 |
 | **[Sofia Sans Extra Condensed](https://fonts.google.com/specimen/Sofia+Sans+Extra+Condensed)** | Font of the button bar. License: SIL Open Font License 1.1 |
 
 ## 🛠️ Tools

@@ -14,6 +14,43 @@ Since v0.8.0 every release contains one package for PS5 (`GTM_v…_PS5.zip`) and
 
 ---
 
+## 🏷️ v0.8.2 — 2026-12-13
+
+**Police work, shoulder swap on foot, police cars and Chinese**
+
+### 🎮💻 PS5 and PC
+
+- ✨ **Police work** (Model Changer → *Police work*): *Police on duty* means no stars and no arrest, even if you attack police. It is on by itself with a police model.
+- ✨ **Arresting people**: hold the lock-on (**L2 / R2**, right mouse button on PC) on somebody. Unarmed: D-pad right arrests, D-pad down means hands up. Aiming a gun, they put their hands up by themselves. Prisoners can be put into your vehicle, taken away or released.
+- ✨ **Call backup**: policemen arrive in police cars, fight on your side and leave again when it is over.
+- ✨ **Police & Service vehicles**: a new class in the Vehicle Spawner with 22 police cars, coast guard, army and taxis, with light bar and siren. Your own police cars open and start without breaking in when you are police.
+- ✨ **Shoulder swap on foot** (Player): D-pad left puts the camera over the other shoulder, and aiming stays on that side.
+- ✨ **Chinese** (简体中文) as a menu language: *Info & Display → Language*.
+- 🔧 **Bodyguards** fight several enemies, each their own, and can be sent after a person you have in focus (D-pad left).
+- 🔧 **Soft swap (story)** has been removed; it could crash the game.
+- 🐛 **Bodyguards** no longer stop fighting after a while.
+
+### 🎮 PS5
+
+- 🐛 **Opening the menu** no longer triggers the game's slow motion or takes cover.
+- 🔧 **Super jump** goes up to **130 m** now, as on PC.
+- 🐛 **Vehicle menu** of the game works again while you play as another model.
+- 🐛 **Phone**: a possible crash as another model is addressed.
+
+### 💻 PC
+
+- ✨ **Language selection**: *Info & Display → Language*. Own languages go into `mods\GTM\languages` (copy `en.lang`), then *Refresh languages*.
+- ✨ **Real animal voices** and **weapons and moves for another person**, until now PS5 only.
+- ✨ **Notifications** look like on PS5.
+
+### ⚠️ Known
+
+- Police work, backup, the shoulder swap on PS5 and Chinese passed our automated tests but have not been fully tested in the game yet. Please [report](https://github.com/APOTHEKKER/GrandTheftMenu/issues) anything odd.
+- Shoulder swap: the camera can stutter slightly while walking.
+- Locked police station doors stay locked.
+
+---
+
 ## 🏷️ v0.8.0 — 2026-12-12
 
 **PS5 and PC together: own camera, bodyguards that fight, PC without ScriptHook**

@@ -15,7 +15,7 @@
 
 Player, weapons, vehicles, animals, missions, weather and more, right in the game with your controller.
 Native 4K interface, picture previews and a built-in **ViceTuner** for FPS, 120 Hz and frame generation.
-**New in v0.8.0:** own follow camera, bodyguards that fight, and a [PC version](docs/PC.md) that no longer needs ScriptHook.
+**New in v0.8.2:** police work with arrests and backup, shoulder swap on foot, police cars and Chinese menu language.
 
 [![Latest version](https://img.shields.io/github/v/release/APOTHEKKER/GrandTheftMenu?style=for-the-badge&label=Version&color=e4167a)](https://github.com/APOTHEKKER/GrandTheftMenu/releases/latest)
 [![Downloads](https://img.shields.io/github/downloads/APOTHEKKER/GrandTheftMenu/total?style=for-the-badge&label=Downloads&color=2ea44f)](https://github.com/APOTHEKKER/GrandTheftMenu/releases)
@@ -23,7 +23,7 @@ Native 4K interface, picture previews and a built-in **ViceTuner** for FPS, 120 
 [![PC](https://img.shields.io/badge/PC-LarpCity%20·%20Vodka-107c10?style=for-the-badge&logo=windows&logoColor=white)](docs/PC.md)
 [![Game version](https://img.shields.io/badge/GTA%20VI-01.002.001%20·%20PPSA38500-8957e5?style=for-the-badge)](docs/INSTALLATION.md#-requirements)
 [![Mode](https://img.shields.io/badge/Story%20mode-only-f39c12?style=for-the-badge)](#%EF%B8%8F-important)
-[![Languages](https://img.shields.io/badge/Languages-EN%20·%20DE-0aa?style=for-the-badge)](#-languages)
+[![Languages](https://img.shields.io/badge/Languages-EN%20·%20DE%20·%20中文-0aa?style=for-the-badge)](#-languages)
 
 **[⬇️ Download now](https://github.com/APOTHEKKER/GrandTheftMenu/releases/latest)** &nbsp;·&nbsp;
 [Installation](docs/INSTALLATION.md) &nbsp;·&nbsp;
@@ -50,19 +50,19 @@ Native 4K interface, picture previews and a built-in **ViceTuner** for FPS, 120 
 
 | | |
 |---|---|
-| 🧍 **Player** | God mode, invisible, super jump, no clip, explosive bullets, teleport to waypoint / coordinates / 9 saved slots |
+| 🧍 **Player** | God mode, invisible, super jump, shoulder swap on foot, no clip, explosive bullets, teleport to waypoint / coordinates / 9 saved slots |
 | 🔫 **Weapons** | **111 weapons** in 12 categories with picture preview, 31 loadouts, carry every gun, infinite ammo, bullet types incl. **railgun** |
 | 🚗 **Vehicles** | Spawner with **288 vehicles** (cars, bikes, planes, boats) and a preview card with price and stats, repair, tuning, handling editor |
-| 🐾 **Model Changer** | Play as any of **1,071 characters or animals** – story swap included. As an animal: attack, leap and **fly** as a bird. **Own camera distance** for every model |
+| 🐾 **Model Changer** | Play as any of **1,071 characters or animals**. As police: arrest people and call backup. As an animal: attack, leap and **fly** as a bird. **Own camera distance** for every model |
 | 🛡️ **Bodyguards** | Up to 7 bodyguards with the look and weapon of your choice. They **defend you** and fight along |
 | 💰 **Money** | Top up cash and bank (up to the game's limits) |
 | 🌴 **World** | Weather (14 types), time, traffic, wanted level, **police on the map** like in GTA V, **377 visual effects** |
 | 🏁 **Missions** | Replay **111 story missions** – and restore your save state afterwards |
 | 🔧 **Patches** | First person, freecam, gyro aim, no depth of field, hidden settings, own **PATCHES** tab in the game's settings |
 | ⚡ **ViceTuner built in** | FPS unlock, 120 Hz, frame generation, FOV, ultrawide – via web page and in the game menu |
-| 🎨 **Interface** | Native 4K, glass design, picture previews, an explanation for every row, button help, FPS counter, English & German |
+| 🎨 **Interface** | Native 4K, glass design, picture previews, an explanation for every row, button help, FPS counter, English, German & Chinese |
 
-➡️ **[Full list of all 2,601 menu entries](docs/FEATURES.md)**
+➡️ **[Full list of all 2,656 menu entries](docs/FEATURES.md)**
 
 ---
 
@@ -72,11 +72,11 @@ Get the files from **[Releases](https://github.com/APOTHEKKER/GrandTheftMenu/rel
 
 | File | What for |
 |---|---|
-| 🎮 **`GTM_v0.8.0_PS5.zip`** ⭐ | **PS5.** `GTM_Loader.elf` (recommended, with ViceTuner), `GTM.elf` (menu only) and a short guide |
-| 💻 **`GTM_v0.8.0_PC-XBOX.zip`** ⭐ | **PC.** The menu, GTM Host and the installer for LarpCity and Vodka – see [docs/PC.md](docs/PC.md) |
+| 🎮 **`GTM_v0.8.2_PS5.zip`** ⭐ | **PS5.** `GTM_Loader.elf` (recommended, with ViceTuner), `GTM.elf` (menu only) and a short guide |
+| 💻 **`GTM_v0.8.2_PC-XBOX.zip`** ⭐ | **PC.** The menu, GTM Host and the installer for LarpCity and Vodka – see [docs/PC.md](docs/PC.md) |
 | 🎮 `GTM_Loader.elf` · `GTM.elf` | The PS5 files on their own, ready to send |
 | 💻 `GTM_PC_Installer.bat` | The PC installer on its own: downloads the newest PC package by itself |
-| `GTM_v0.8.0_PC-XBOX-host-source.zip` | Source code of GTM Host (GPL-3.0). You do not need it to play |
+| `GTM_v0.8.2_PC-XBOX-host-source.zip` | Source code of GTM Host (GPL-3.0). You do not need it to play |
 | `SHA256SUMS.txt` | Checksums of all files |
 
 ---
@@ -99,11 +99,11 @@ GrandTheftMenu also runs on Windows: the **Xbox Series build of GTA VI (1.0.2.1)
 | | |
 |---|---|
 | ✅ **Runs under** | LarpCity · Vodka · Xbox Series build **1.0.2.1** |
-| ⚡ **Install** | Unpack **`GTM_v0.8.0_PC-XBOX.zip`**, double-click **`GTM_PC_Installer.bat`** and select your LarpCity or Vodka folder |
+| ⚡ **Install** | Unpack **`GTM_v0.8.2_PC-XBOX.zip`**, double-click **`GTM_PC_Installer.bat`** and select your LarpCity or Vodka folder |
 | ⌨️ **Open the menu** | **`F5`** · `Q` / `E` category · arrows · `Enter` · `Esc` back |
 | 🎮 **Controller** | **L3 + R3 + L1 + R1** (Xbox: LS + RS + LB + RB) |
 | 🧍 **Included** | Player, Weapons, Money, Vehicles (spawner with 287 vehicles), Model Changer, Bodyguards, World, Missions (experimental) |
-| ❌ **PS5 only** | Patches, ViceTuner, Info & Display, Vice Extras |
+| ❌ **PS5 only** | Patches, ViceTuner, Vice Extras |
 
 📖 Requirements, step-by-step install, controls and known issues: **[docs/PC.md](docs/PC.md)**
 
@@ -128,12 +128,12 @@ GrandTheftMenu also runs on Windows: the **Xbox Series build of GTA VI (1.0.2.1)
 
 ## 🌍 Languages
 
-The whole menu is available in **English** and **German**: every row, explanation, notification and the PATCHES tab.
+The whole menu is available in **English**, **German** (PS5) and **Simplified Chinese**: every row, explanation and notification.
 Switch it in the menu under **Info & Display → Language**. It changes at once and is remembered.
 
 ### Make your own language
 
-Each language is one text file on the PS5 in **`/data/GTM/languages`**. When the menu starts, it puts `en.lang` and `de.lang` there as templates.
+Each language is one text file on the PS5 in **`/data/GTM/languages`**. When the menu starts, it puts `en.lang`, `de.lang` and `zh.lang` there as templates. On PC the folder is `mods\GTM\languages` with `en.lang` and `zh.lang`.
 
 1. **Copy the template.** Download `/data/GTM/languages/en.lang` from the PS5 (FTP or PS5Upload) and save a copy under a short code, e.g. `fr.lang`, `es.lang` or `pl.lang`. The file name becomes the language's code: up to 31 characters, without `/`, `\` and `"`.
 2. **Set the name.** Change the first entry, `@name = English`, to the name shown in the menu, e.g. `@name = Français`.
@@ -148,7 +148,7 @@ Each language is one text file on the PS5 in **`/data/GTM/languages`**. When the
    - Lines starting with `?` are the explanations shown at the bottom of the menu.
    - Keep placeholders like `%s`, `%d`, `%.1f` in the same order, and the arrow `->`. If they don't match the English line, the menu uses the English text for that line.
    - Leave a line out, or leave the right side empty, and it stays English. You can translate step by step.
-4. **Save as UTF-8** (max. 1 MB). The font covers Latin letters with accents (Western, Central and Eastern European, Turkish), Cyrillic and common symbols like `€ № – „ “`. Other scripts (Greek, Arabic, Chinese, Japanese, Korean …) show as `?`.
+4. **Save as UTF-8** (max. 1 MB). The font covers Latin letters with accents (Western, Central and Eastern European, Turkish), Cyrillic and common symbols like `€ № – „ “`. For Chinese it has the characters used by the built-in translation; other characters and scripts (Greek, Arabic, Japanese, Korean …) show as `?`.
 5. **Copy it to the PS5** into `/data/GTM/languages`.
 6. **Load it.** In the menu open **Info & Display → Refresh languages** (the notification says how many languages were found), then pick yours under **Language** with D-pad ← / →. No restart needed. After you edit the file again, choose *Refresh languages* again.
 

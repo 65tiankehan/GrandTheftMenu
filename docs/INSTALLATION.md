@@ -151,7 +151,7 @@ The menu also starts on its own every later time you start GTA VI, as long as th
 
 ## ⚙️ Settings & language
 
-- **Language:** in the menu under *Info & Display → Language*: **English** or **German**. It changes at once, for every row, explanation and notification and for the PATCHES tab, and is remembered. The language files are on the PS5 in `/data/GTM/languages`; after adding one, choose *Refresh languages*. How to make your own: [Make your own language](../README.md#make-your-own-language).
+- **Language:** in the menu under *Info & Display → Language*: **English**, **German** or **Chinese**. It changes at once, for every row, explanation and notification and for the PATCHES tab, and is remembered. The language files are on the PS5 in `/data/GTM/languages`; after adding one, choose *Refresh languages*. How to make your own: [Make your own language](../README.md#make-your-own-language).
 - **Menu buttons:** *Info & Display → Change menu buttons*: press ✕, hold the new buttons together (2 to 4 of L1, R1, L2, R2, L3, R3, △, ◻, touchpad) and let go. ◯ alone cancels. *Default menu buttons* goes back to L3 + R3 + L1 + R1.
 - **Colours, FPS counter:** also under *Info & Display*.
 - **Display mode:** if the menu's colours look wrong (e.g. red and blue swapped), set *Display Mode* to **Auto**.
