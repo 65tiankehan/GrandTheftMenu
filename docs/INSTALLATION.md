@@ -34,8 +34,10 @@ Choose a method supported by your PS5 firmware; check the project's requirements
 
 | Method | Project | Video tutorial by MODDED WARFARE |
 |---|---|---|
-| **Y2JB** (YouTube app) | [Y2JB Autoloader](https://github.com/itsPLK/ps5-y2jb-autoloader) | [Using Y2JB to Jailbreak the PS5 for Improved Stability](https://www.youtube.com/watch?v=VbxdlHFNbqc) |
-| **WebKit** (browser) | [WebKit Autoloader](https://github.com/itsPLK/ps5-webkit-autoloader) | [PS5 13.60 Relapse Autoloader — Overview & Setup](https://www.youtube.com/watch?v=lWZ9B9vcVfw) |
+| **Y2JB** () | [Y2JB Autoloader](https://github.com/itsPLK/ps5-y2jb-autoloader) | (https://youtu.be/9ciuKNY7T7w & https://youtu.be/7KJmYnyyxYI) |
+| **WebKit** () | [WebKit Autoloader](https://github.com/itsPLK/ps5-webkit-autoloader/) | (https://youtu.be/7KJmYnyyxYI) |
+| **Relapse** () | [Relapse Exploit](https://github.com/ntfargo/Relapse-Exploit) | (https://youtu.be/HqF1rmvA2iE) |
+
 
 ---
 
