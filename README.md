@@ -7,8 +7,8 @@
   <img src="assets/logo.png" alt="Visit the GrandTheftMenu website" width="360">
 </a>
 
-# GrandTheftMenu
-
+# Grand Theft Menu VI 
+        
 [![Visit the official GrandTheftMenu website](https://img.shields.io/badge/Visit%20the%20official%20website-E4167A?style=for-the-badge)](https://apothekker.github.io/GrandTheftMenu/)
 
 ### The mod menu for GTA VI on PS5 and PC – story mode only
