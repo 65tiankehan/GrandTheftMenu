@@ -67,6 +67,9 @@ export default function releaseAssets() {
         try {
           await copyFile(await prepare(path, asset), join(dir, path))
         } catch (error) {
+          if (process.env.GITHUB_ACTIONS === 'true') {
+            throw new Error('Failed to bundle ' + asset.name, { cause: error })
+          }
           this.warn(`${asset.name}: ${error.message}. Direct GitHub link available.`)
         }
       }))

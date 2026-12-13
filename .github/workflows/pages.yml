@@ -34,9 +34,6 @@ jobs:
         working-directory: website
         env:
           PAGES_BASE: ${{ steps.pages.outputs.base_path }}
-      - name: Verify bundled downloads
-        run: node --input-type=module -e "import { RELEASES_FALLBACK } from './src/site/content/generated.js'; import { access } from 'node:fs/promises'; for (const asset of RELEASES_FALLBACK.find(r => !r.prerelease).assets.filter(a => /\.(elf|bat|zip)$/i.test(a.name))) await access('dist/downloads/' + asset.digest.slice(7) + '.bin');"
-        working-directory: website
       - uses: actions/upload-pages-artifact@v4
         with:
           path: website/dist
