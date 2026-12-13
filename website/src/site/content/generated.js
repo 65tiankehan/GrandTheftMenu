@@ -6,7 +6,7 @@ export const OVERVIEW = [
  {
   "emoji": "🧍",
   "name": "Player",
-  "text": "God mode, invisible, super jump, no clip, explosive bullets, teleport to waypoint / coordinates / 9 saved slots"
+  "text": "God mode, invisible, super jump, shoulder swap on foot, no clip, explosive bullets, teleport to waypoint / coordinates / 9 saved slots"
  },
  {
   "emoji": "🔫",
@@ -21,7 +21,7 @@ export const OVERVIEW = [
  {
   "emoji": "🐾",
   "name": "Model Changer",
-  "text": "Play as any of **1,071 characters or animals** – story swap included. As an animal: attack, leap and **fly** as a bird. **Own camera distance** for every model"
+  "text": "Play as any of **1,071 characters or animals**. As police: arrest people and call backup. As an animal: attack, leap and **fly** as a bird. **Own camera distance** for every model"
  },
  {
   "emoji": "🛡️",
@@ -56,14 +56,14 @@ export const OVERVIEW = [
  {
   "emoji": "🎨",
   "name": "Interface",
-  "text": "Native 4K, glass design, picture previews, an explanation for every row, button help, FPS counter, English & German"
+  "text": "Native 4K, glass design, picture previews, an explanation for every row, button help, FPS counter, English, German & Chinese"
  }
 ]
 
 export const STATS = {
  "categories": 11,
- "pages": 87,
- "menu entries": 2601,
+ "pages": 90,
+ "menu entries": 2656,
  "vehicles": 288,
  "weapons": 111,
  "characters & animals": 1071,
@@ -72,11 +72,114 @@ export const STATS = {
 }
 
 export const FEATURES_VERSION = {
- "version": "v0.8.0",
- "date": "2026-12-12"
+ "version": "v0.8.2",
+ "date": "2026-12-13"
 }
 
 export const CHANGELOG = [
+ {
+  "version": "v0.8.2",
+  "date": "2026-12-13",
+  "title": "Police work, shoulder swap on foot, police cars and Chinese",
+  "groups": [
+   {
+    "title": "PS5 and PC (XBOX)",
+    "items": [
+     {
+      "kind": "new",
+      "text": "**Police work** (Model Changer → *Police work*): *Police on duty* means no stars and no arrest, even if you attack police. It is on by itself with a police model."
+     },
+     {
+      "kind": "new",
+      "text": "**Arresting people**: hold the lock-on (**L2 / R2**, right mouse button on PC (XBOX)) on somebody. Unarmed: D-pad right arrests, D-pad down means hands up. Aiming a gun, they put their hands up by themselves. Prisoners can be put into your vehicle, taken away or released."
+     },
+     {
+      "kind": "new",
+      "text": "**Call backup**: policemen arrive in police cars, fight on your side and leave again when it is over."
+     },
+     {
+      "kind": "new",
+      "text": "**Police & Service vehicles**: a new class in the Vehicle Spawner with 22 police cars, coast guard, army and taxis, with light bar and siren. Your own police cars open and start without breaking in when you are police."
+     },
+     {
+      "kind": "new",
+      "text": "**Shoulder swap on foot** (Player): D-pad left puts the camera over the other shoulder, and aiming stays on that side."
+     },
+     {
+      "kind": "new",
+      "text": "**Chinese** (简体中文) as a menu language: *Info & Display → Language*."
+     },
+     {
+      "kind": "changed",
+      "text": "**Bodyguards** fight several enemies, each their own, and can be sent after a person you have in focus (D-pad left)."
+     },
+     {
+      "kind": "changed",
+      "text": "**Soft swap (story)** has been removed; it could crash the game."
+     },
+     {
+      "kind": "fixed",
+      "text": "**Bodyguards** no longer stop fighting after a while."
+     }
+    ]
+   },
+   {
+    "title": "PS5",
+    "items": [
+     {
+      "kind": "fixed",
+      "text": "**Opening the menu** no longer triggers the game's slow motion or takes cover."
+     },
+     {
+      "kind": "changed",
+      "text": "**Super jump** goes up to **130 m** now, as on PC (XBOX)."
+     },
+     {
+      "kind": "fixed",
+      "text": "**Vehicle menu** of the game works again while you play as another model."
+     },
+     {
+      "kind": "fixed",
+      "text": "**Phone**: a possible crash as another model is addressed."
+     }
+    ]
+   },
+   {
+    "title": "PC (XBOX)",
+    "items": [
+     {
+      "kind": "new",
+      "text": "**Language selection**: *Info & Display → Language*. Own languages go into `mods\\GTM\\languages` (copy `en.lang`), then *Refresh languages*."
+     },
+     {
+      "kind": "new",
+      "text": "**Real animal voices** and **weapons and moves for another person**, until now PS5 only."
+     },
+     {
+      "kind": "new",
+      "text": "**Notifications** look like on PS5."
+     }
+    ]
+   },
+   {
+    "title": "Known",
+    "items": [
+     {
+      "kind": "changed",
+      "text": "Police work, backup, the shoulder swap on PS5 and Chinese passed our automated tests but have not been fully tested in the game yet. Please [report](https://github.com/APOTHEKKER/GrandTheftMenu/issues) anything odd."
+     },
+     {
+      "kind": "changed",
+      "text": "Shoulder swap: the camera can stutter slightly while walking."
+     },
+     {
+      "kind": "changed",
+      "text": "Locked police station doors stay locked."
+     }
+    ]
+   }
+  ]
+ },
  {
   "version": "v0.8.0",
   "date": "2026-12-12",
@@ -758,6 +861,10 @@ export const CREDITS = [
     "Interface font. License: SIL Open Font License 1.1"
    ],
    [
+    "**[Noto Sans SC](https://github.com/google/fonts/tree/main/ofl/notosanssc)**",
+    "Chinese letters of the menu. License: SIL Open Font License 1.1"
+   ],
+   [
     "**[Sofia Sans Extra Condensed](https://fonts.google.com/specimen/Sofia+Sans+Extra+Condensed)**",
     "Font of the button bar. License: SIL Open Font License 1.1"
    ]
@@ -927,6 +1034,11 @@ export const FEATURE_CATEGORIES = [
       "desc": "You can sprint without getting tired."
      },
      {
+      "name": "Shoulder swap",
+      "type": "toggle",
+      "desc": "On foot: D-pad left puts the camera over the other shoulder. After aiming it stays on the side you aimed from."
+     },
+     {
       "name": "Launch up",
       "type": "action",
       "desc": "Throws your character into the air."
@@ -949,8 +1061,8 @@ export const FEATURE_CATEGORIES = [
      {
       "name": "Jump height",
       "type": "value",
-      "desc": "How high the super jump goes, from 2 to 40 metres.",
-      "range": "1 to 10"
+      "desc": "How high the super jump goes, from 2 to 130 metres.",
+      "range": "1 to 15"
      },
      {
       "name": "No clip",
@@ -1092,7 +1204,7 @@ export const FEATURE_CATEGORIES = [
     ]
    }
   ],
-  "count": 46
+  "count": 47
  },
  {
   "emoji": "🔫",
@@ -1361,9 +1473,14 @@ export const FEATURE_CATEGORIES = [
       "desc": "Boats and jet skis. Spawn them in the water."
      },
      {
+      "name": "Police & Service",
+      "type": "submenu",
+      "desc": "Police cars with light bar and siren, also coast guard, army and taxis."
+     },
+     {
       "name": "Emergency & Military",
       "type": "submenu",
-      "desc": "Police, fire brigade, ambulance and army."
+      "desc": "Fire brigade, ambulance, army and armoured vans."
      },
      {
       "name": "Commercial & Utility",
@@ -1637,7 +1754,7 @@ export const FEATURE_CATEGORIES = [
     ]
    }
   ],
-  "count": 62
+  "count": 63
  },
  {
   "emoji": "🐾",
@@ -1647,23 +1764,9 @@ export const FEATURE_CATEGORIES = [
     "path": "Model Changer",
     "rows": [
      {
-      "name": "Mode",
-      "type": "choice",
-      "desc": "Become now: change at once. Soft swap: for the story, load a save afterwards.",
-      "options": [
-       "Become now",
-       "Soft swap (story)"
-      ]
-     },
-     {
       "name": "Return to my character",
       "type": "action",
       "desc": "Ends the change, you are yourself again."
-     },
-     {
-      "name": "Soft swap off",
-      "type": "action",
-      "desc": "Ends the soft swap. Load a save afterwards."
      },
      {
       "name": "Animal control",
@@ -1683,9 +1786,9 @@ export const FEATURE_CATEGORIES = [
       ]
      },
      {
-      "name": "Police on duty",
-      "type": "toggle",
-      "desc": "As a police model: On = the police are your colleagues. Off = you can attack them."
+      "name": "Police work",
+      "type": "submenu",
+      "desc": "As a police model: duty, immunity and arresting people."
      },
      {
       "name": "Dogs",
@@ -1758,9 +1861,55 @@ export const FEATURE_CATEGORIES = [
       "desc": "People from missions and events, part 5."
      }
     ]
+   },
+   {
+    "path": "Model Changer / Police work",
+    "rows": [
+     {
+      "name": "Police on duty",
+      "type": "toggle",
+      "desc": "No stars and no arrest, even if you attack police. On by itself with a police model."
+     },
+     {
+      "name": "Call backup",
+      "type": "action",
+      "desc": "Policemen come running and fight with you. In focus: D-pad left, against that person."
+     },
+     {
+      "name": "Backup officers",
+      "type": "value",
+      "desc": "How many policemen come when you call backup. Bodyguards count too, at most 7 in all.",
+      "range": "1 to 6"
+     },
+     {
+      "name": "Send backup away",
+      "type": "action",
+      "desc": "The policemen you called go back to work."
+     },
+     {
+      "name": "Aim: hands up",
+      "type": "toggle",
+      "desc": "As a police model: whoever you aim a gun at puts the hands up."
+     },
+     {
+      "name": "Prisoners into my vehicle",
+      "type": "action",
+      "desc": "Puts your prisoners into the vehicle you sit in."
+     },
+     {
+      "name": "Take prisoners away",
+      "type": "action",
+      "desc": "Your prisoners are taken away and disappear."
+     },
+     {
+      "name": "Release prisoners",
+      "type": "action",
+      "desc": "Takes the handcuffs off and lets everybody go."
+     }
+    ]
    }
   ],
-  "count": 20
+  "count": 26
  },
  {
   "emoji": "🛡️",
@@ -2525,9 +2674,14 @@ export const FEATURE_CATEGORIES = [
       "desc": "Boats and jet skis. Spawn them in the water."
      },
      {
+      "name": "Police & Service",
+      "type": "submenu",
+      "desc": "Police cars with light bar and siren, also coast guard, army and taxis."
+     },
+     {
       "name": "Emergency & Military",
       "type": "submenu",
-      "desc": "Police, fire brigade, ambulance and army."
+      "desc": "Fire brigade, ambulance, army and armoured vans."
      },
      {
       "name": "Commercial & Utility",
@@ -2573,7 +2727,7 @@ export const FEATURE_CATEGORIES = [
     ]
    }
   ],
-  "count": 39
+  "count": 40
  },
  {
   "emoji": "👁️",
@@ -3180,6 +3334,34 @@ export const CATALOGS = [
    "tao",
    "torlan",
    "yakuruna"
+  ]
+ },
+ {
+  "path": "Vehicles / Police & Service",
+  "count": 22,
+  "items": [
+   "Police APC",
+   "Police Bison 1800",
+   "Police Blast",
+   "Police Brigade",
+   "Police Buffalo",
+   "Police Buffalo Classic",
+   "Police Buzzard",
+   "Police Coquette",
+   "Police Gauntlet",
+   "Police Granger",
+   "Police Landstalker",
+   "Police Lowline",
+   "Police Lure Predator (boat)",
+   "Police Montagne",
+   "Police Riot",
+   "Police Stanier",
+   "Police Stockade",
+   "Police Tempesta",
+   "Coast Guard Granger 3600LX",
+   "Military Patriot",
+   "Taxi Minivan",
+   "Taxi Stanier"
   ]
  },
  {
@@ -4974,50 +5156,108 @@ export const RELEASES_FALLBACK = [
  {
   "assets": [
    {
+    "digest": "sha256:76c2a4c21d86aeaf9a76fc5aff5ba920bf062575da8422211f675405d83a8213",
+    "downloads": 0,
+    "name": "GTM.elf",
+    "size": 25272408,
+    "url": "https://github.com/APOTHEKKER/GrandTheftMenu/releases/download/v0.8.2/GTM.elf"
+   },
+   {
+    "digest": "sha256:67807b875880bd1415f8b3d2b3d2077622d975387ff0f7041b31c74ebb101046",
+    "downloads": 0,
+    "name": "GTM_Loader.elf",
+    "size": 25893112,
+    "url": "https://github.com/APOTHEKKER/GrandTheftMenu/releases/download/v0.8.2/GTM_Loader.elf"
+   },
+   {
+    "digest": "sha256:3a0542e1b9d58f8c5530aebdb2e29bf54e3cba4037b68e0008c361d7b494a595",
+    "downloads": 0,
+    "name": "GTM_PC_Installer.bat",
+    "size": 12745,
+    "url": "https://github.com/APOTHEKKER/GrandTheftMenu/releases/download/v0.8.2/GTM_PC_Installer.bat"
+   },
+   {
+    "digest": "sha256:1fe17c29ead1f906ff4088b9a91fdac9b10896aac0921f178d05b661238b5a1a",
+    "downloads": 0,
+    "name": "GTM_v0.8.2_PC-XBOX-host-source.zip",
+    "size": 2933503,
+    "url": "https://github.com/APOTHEKKER/GrandTheftMenu/releases/download/v0.8.2/GTM_v0.8.2_PC-XBOX-host-source.zip"
+   },
+   {
+    "digest": "sha256:e815036c5691583459a21135cdb01a47fb65345f18bfa4f72c002b73ca2a8a73",
+    "downloads": 0,
+    "name": "GTM_v0.8.2_PC-XBOX.zip",
+    "size": 19644682,
+    "url": "https://github.com/APOTHEKKER/GrandTheftMenu/releases/download/v0.8.2/GTM_v0.8.2_PC-XBOX.zip"
+   },
+   {
+    "digest": "sha256:2a05d3d85c9cb5c9cf8d32da6e6f2565a1c77e3eaf39c9e08ddef67686f13380",
+    "downloads": 0,
+    "name": "GTM_v0.8.2_PS5.zip",
+    "size": 38448448,
+    "url": "https://github.com/APOTHEKKER/GrandTheftMenu/releases/download/v0.8.2/GTM_v0.8.2_PS5.zip"
+   },
+   {
+    "digest": "sha256:f0f48c278a2670d76fa210981ae702ea1eb3468eb7fddc4f05131a46d6af068c",
+    "downloads": 0,
+    "name": "SHA256SUMS.txt",
+    "size": 517,
+    "url": "https://github.com/APOTHEKKER/GrandTheftMenu/releases/download/v0.8.2/SHA256SUMS.txt"
+   }
+  ],
+  "date": "2026-12-13T13:03:08Z",
+  "name": "GrandTheftMenu v0.8.2 – PS5 & PC (XBOX)",
+  "prerelease": false,
+  "tag": "v0.8.2",
+  "url": "https://github.com/APOTHEKKER/GrandTheftMenu/releases/tag/v0.8.2"
+ },
+ {
+  "assets": [
+   {
     "digest": "sha256:9b1feb8e1989b3183029979599e92ed2e1ac76d99794917e744821ed69c9db4a",
-    "downloads": 92,
+    "downloads": 119,
     "name": "GTM.elf",
     "size": 24665736,
     "url": "https://github.com/APOTHEKKER/GrandTheftMenu/releases/download/v0.8.0/GTM.elf"
    },
    {
     "digest": "sha256:e8a7cf9a4f74dd29c349119b7e19cbbadd26185f7fb655a80731fb9934efbaff",
-    "downloads": 107,
+    "downloads": 140,
     "name": "GTM_Loader.elf",
     "size": 25286904,
     "url": "https://github.com/APOTHEKKER/GrandTheftMenu/releases/download/v0.8.0/GTM_Loader.elf"
    },
    {
     "digest": "sha256:3a0542e1b9d58f8c5530aebdb2e29bf54e3cba4037b68e0008c361d7b494a595",
-    "downloads": 44,
+    "downloads": 76,
     "name": "GTM_PC_Installer.bat",
     "size": 12745,
     "url": "https://github.com/APOTHEKKER/GrandTheftMenu/releases/download/v0.8.0/GTM_PC_Installer.bat"
    },
    {
     "digest": "sha256:8793a9507cf6767c4d9e093933ae67e56522677f1ca4b27aade1d037eb58d2d4",
-    "downloads": 40,
+    "downloads": 52,
     "name": "GTM_v0.8.0_PC-XBOX-host-source.zip",
     "size": 1925050,
     "url": "https://github.com/APOTHEKKER/GrandTheftMenu/releases/download/v0.8.0/GTM_v0.8.0_PC-XBOX-host-source.zip"
    },
    {
     "digest": "sha256:ceb69dbb7129cc21da080f338922b4d4da518f760864c04dc46c17eab7ae056a",
-    "downloads": 496,
+    "downloads": 907,
     "name": "GTM_v0.8.0_PC-XBOX.zip",
     "size": 19158692,
     "url": "https://github.com/APOTHEKKER/GrandTheftMenu/releases/download/v0.8.0/GTM_v0.8.0_PC-XBOX.zip"
    },
    {
     "digest": "sha256:e5fe5b1fc6da906271a88cb7e0b1e8a27edfbeb5112788497f13b6f8e259154c",
-    "downloads": 362,
+    "downloads": 453,
     "name": "GTM_v0.8.0_PS5.zip",
     "size": 38002785,
     "url": "https://github.com/APOTHEKKER/GrandTheftMenu/releases/download/v0.8.0/GTM_v0.8.0_PS5.zip"
    },
    {
     "digest": "sha256:2b9c5c69e170f7dbf15657a603a19a81dd3a317628af089af16929c77bdcd53b",
-    "downloads": 66,
+    "downloads": 116,
     "name": "SHA256SUMS.txt",
     "size": 517,
     "url": "https://github.com/APOTHEKKER/GrandTheftMenu/releases/download/v0.8.0/SHA256SUMS.txt"
@@ -5040,7 +5280,7 @@ export const RELEASES_FALLBACK = [
    },
    {
     "digest": "sha256:bfe7e7f740b496ad9fe2f6fec7f2381d6484f402e4895a79ce9a75f9beaabd2a",
-    "downloads": 239,
+    "downloads": 240,
     "name": "GTM_Loader.elf",
     "size": 25237752,
     "url": "https://github.com/APOTHEKKER/GrandTheftMenu/releases/download/v0.7.1/GTM_Loader.elf"
@@ -5091,7 +5331,7 @@ export const RELEASES_FALLBACK = [
   "assets": [
    {
     "digest": "sha256:b5213761eeef63a264842f751e748600672846a7426a243dd45b9f741d1f4470",
-    "downloads": 1658,
+    "downloads": 1927,
     "name": "GTM.elf",
     "size": 24608872,
     "url": "https://github.com/APOTHEKKER/GrandTheftMenu/releases/download/v0.7.0/GTM.elf"
@@ -5114,7 +5354,7 @@ export const RELEASES_FALLBACK = [
   "assets": [
    {
     "digest": "sha256:b203186f0010b428a154d1871154a25c043ecfef1b2e7e38b576c9a64d01b61b",
-    "downloads": 7,
+    "downloads": 12,
     "name": "GTM_PC.asi",
     "size": 23508480,
     "url": "https://github.com/APOTHEKKER/GrandTheftMenu/releases/download/pc-v0.1.1/GTM_PC.asi"
@@ -5142,7 +5382,7 @@ export const RELEASES_FALLBACK = [
    },
    {
     "digest": "sha256:d3d652e24d0d32654a775e899454c61ad948343ea7e4988a4f1571e95d983521",
-    "downloads": 8,
+    "downloads": 13,
     "name": "SHA256SUMS.txt",
     "size": 353,
     "url": "https://github.com/APOTHEKKER/GrandTheftMenu/releases/download/pc-v0.1.1/SHA256SUMS.txt"
@@ -5158,7 +5398,7 @@ export const RELEASES_FALLBACK = [
   "assets": [
    {
     "digest": "sha256:b203186f0010b428a154d1871154a25c043ecfef1b2e7e38b576c9a64d01b61b",
-    "downloads": 11,
+    "downloads": 16,
     "name": "GTM_PC.asi",
     "size": 23508480,
     "url": "https://github.com/APOTHEKKER/GrandTheftMenu/releases/download/pc-v0.1.0/GTM_PC.asi"
@@ -5172,7 +5412,7 @@ export const RELEASES_FALLBACK = [
    },
    {
     "digest": "sha256:8656a71cf17cd886c8b0d9b29670723d3091f3add00c66d45e879a9245ef6a42",
-    "downloads": 8,
+    "downloads": 13,
     "name": "SHA256SUMS.txt",
     "size": 164,
     "url": "https://github.com/APOTHEKKER/GrandTheftMenu/releases/download/pc-v0.1.0/SHA256SUMS.txt"
@@ -5241,7 +5481,7 @@ export const RELEASES_FALLBACK = [
    },
    {
     "digest": "sha256:d6833dbd40febe9d3b64cfefd13ab6ad0297f4c3548e9200d77977870914d819",
-    "downloads": 3,
+    "downloads": 4,
     "name": "GTM_Loader.elf",
     "size": 25188256,
     "url": "https://github.com/APOTHEKKER/GrandTheftMenu/releases/download/v0.6.0/GTM_Loader.elf"

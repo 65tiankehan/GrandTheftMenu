@@ -22,7 +22,7 @@ test('PC and PS5 preview lists match the vehicle search catalogs', () => {
     const state = initialState('en', pc)
     const vehicles = Object.keys(PAGES).filter(id => id.startsWith('veh_'))
       .flatMap(id => visibleRows(state, id).filter(row => !row.raw.preset).map(row => row.raw.veh.toLowerCase())).sort()
-    const catalog = CATALOGS.filter(c => c.path.startsWith('Vehicles / '))
+    const catalog = CATALOGS.filter(c => c.path.startsWith('Vehicles / ') && c.path !== 'Vehicles / Police & Service')
       .flatMap(c => pc ? pcVehicles(c.items, c.path === 'Vehicles / Commercial & Utility') : c.items)
       .map(s => s.toLowerCase()).sort()
     assert.equal(vehicles.length, pc ? 287 : 288)
