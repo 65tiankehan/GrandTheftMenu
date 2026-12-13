@@ -17,17 +17,17 @@ const PC_FILES = [
     name: PC.installer,
     recommended: true,
     title: 'Standalone installer',
-    text: 'Use this smaller download if you have an internet connection during setup. The installer fetches the latest PC package for you.',
+    text: 'Use this smaller download if you have an internet connection during setup. The installer fetches the latest PC (XBOX) package for you.',
     points: ['Downloads the menu automatically', 'Checks file hashes', 'Backs up replaced files'],
     action: 'Download installer',
   },
   {
-    name: 'PC package',
+    name: 'PC (XBOX) package',
     pattern: /^GTM_v[\d.]+_PC-XBOX\.zip$/i,
     title: 'Menu + GTM Host + installer',
     text: 'Extract the complete ZIP and run the included installer with the game closed. It uses the files in the package, so setup works offline.',
     points: ['LarpCity and Vodka', 'No ScriptHook VI required', 'Keyboard and controller support'],
-    action: 'Download PC ZIP',
+    action: 'Download PC (XBOX) ZIP',
   },
 ]
 
@@ -60,7 +60,7 @@ const PS5_REQUIREMENTS = [
   { icon: 'cpu', title: 'USB · Payload Manager', text: 'USB drive or network transfer' },
   { icon: 'terminal', title: 'ELF loader', text: 'Network', suffix: ' · ' + ELF_PORT },
   { icon: 'tag', title: `GTA VI ${GAME.version}`, text: 'title ID', suffix: ' ' + GAME.titleId },
-  { icon: 'globe', title: 'Network', text: 'PS5 and PC on one network' },
+  { icon: 'globe', title: 'Network', text: 'PS5 and PC (XBOX) on one network' },
 ]
 
 function FileCard({ file, asset, release, index, transfer }) {

@@ -178,7 +178,7 @@ export default function Controls() {
     <Section
       id="controls"
       eyebrow={tx("Controls")}
-      title={pc ? tx("PC controls") : tx("PS5 controls")}
+      title={pc ? tx("PC (XBOX) controls") : tx("PS5 controls")}
       intro={pc ? tx("Choose your keyboard, Xbox controller, DualSense or DualShock 4 to see the in-game controls.") : tx("Point at a row to see its buttons, or at a button to see what it does.")}
     >
       {pc ? <PcControls /> : <div className="ct-grid">

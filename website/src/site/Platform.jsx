@@ -49,7 +49,7 @@ export function PlatformSwitch() {
         <SiteIcon name="playstation" size={20} /> PS5
       </button>
       <button type="button" aria-pressed={pc} onClick={() => select('pc')}>
-        <SiteIcon name="monitor" size={19} /> PC<span>Windows</span>
+        <SiteIcon name="xbox" size={19} /> PC (XBOX)
       </button>
     </div>
   )

@@ -7,7 +7,7 @@ import { GitHubMark, SiteIcon } from '../ui/icons.jsx'
 import './footer.css'
 
 const RESOURCES = [
-  { label: 'PC guide', href: DOCS.pc },
+  { label: 'PC (XBOX) guide', href: DOCS.pc },
   { label: 'PS5 guide', href: DOCS.installation },
   { label: 'Full feature list', href: DOCS.features },
   { label: 'Changelog', href: DOCS.changelog },
@@ -32,7 +32,7 @@ export default function Footer() {
         <div className="ft-cols">
           <div className="ft-brand">
             <img src={`${import.meta.env.BASE_URL}ui/logo.png`} alt="GrandTheftMenu" width={120} height={102} />
-            <p>{tx("The mod menu for GTA VI on PC and PS5 – story mode only.")}</p>
+            <p>{tx("The mod menu for GTA VI on PC (XBOX) and PS5 – story mode only.")}</p>
           </div>
           <nav aria-label={tx("Sections")}>
             <h3>{tx("Site")}</h3>

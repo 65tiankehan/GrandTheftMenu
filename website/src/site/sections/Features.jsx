@@ -128,7 +128,7 @@ export default function Features() {
       intro={pc ? tx("Try eight categories, including changes in development. Patches, Vice Extras, Info & Display and ViceTuner are exclusive to PS5.") : tx("Explore all 11 categories. Open a card to try the latest menu changes in your browser. The preview includes features in development.")}
       aside={(
         <a href={pc ? DOCS.pc : DOCS.features} target="_blank" rel="noreferrer noopener" className="btn btn-ghost btn-sm">
-          {pc ? tx("PC features & limits") : tx("Full feature list")}
+          {pc ? tx("PC (XBOX) features & limits") : tx("Full feature list")}
           <SiteIcon name="external" size={16} />
         </a>
       )}

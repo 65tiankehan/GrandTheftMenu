@@ -78,7 +78,7 @@ function VehicleSpotlight() {
           <CountUp to={vehicles} className="text-gradient" /> {tx("rides, one button away")}
         </h3>
         <p className="sc-text">
-          {tx("Browse cars, bikes, aircraft and boats. Check the preview card for price and performance, then spawn a ride and tune it.")} {pc && tx("The handling editor is experimental on PC.")}
+          {tx("Browse cars, bikes, aircraft and boats. Check the preview card for price and performance, then spawn a ride and tune it.")} {pc && tx("The handling editor is experimental on PC (XBOX).")}
         </p>
         <ul className="sc-classes">
           {vehicleClasses(catalogs).map((c) => (
@@ -283,7 +283,7 @@ function InterfaceSpotlight() {
     { icon: 'monitor', title: 'Windows', text: 'Use LarpCity or Vodka with the supported Xbox Series build.' },
     { icon: 'keyboard', title: 'Keyboard', text: 'Press F5 in story mode. Navigate with the arrow keys and switch categories with Q and E.' },
     { icon: 'gamepad', title: 'Controller', text: 'Play with an Xbox controller, DualSense or DualShock 4.' },
-    { icon: 'globe', title: 'English', text: 'The PC menu is available in English. German is available on PS5.' },
+    { icon: 'globe', title: 'English', text: 'The PC (XBOX) menu is available in English. German is available on PS5.' },
   ] : [
     { icon: 'monitor', title: 'Native 4K', text: 'Sharp glass interface at the console’s full resolution, with picture previews.' },
     { icon: 'globe', title: 'English & Deutsch', text: 'Every row, explanation and notification – switch any time under Info & Display.' },

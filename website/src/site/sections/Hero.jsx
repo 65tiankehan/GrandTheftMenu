@@ -55,7 +55,7 @@ export default function Hero() {
           </div>
 
           <h1 id="hero-title" className="hero-title">Grand Theft <span>Menu</span></h1>
-          <p className="hero-tagline">{tx("The GTA VI mod menu for PC and PS5.")}</p>
+          <p className="hero-tagline">{tx("The GTA VI mod menu for PC (XBOX) and PS5.")}</p>
           <p className="hero-sub">{tx("Spawn vehicles, fly as a bird or change the weather. Explore Leonida with your own rules in single player.")}</p>
 
           <PlatformSwitch />

@@ -173,7 +173,7 @@ export default function Changelog() {
           </Reveal>
           <Reveal delay={100} className="cl-legend glass-card">
             <h3>{tx("Every release on GitHub")}</h3>
-            <p>{tx("Browse release notes and files for PC and PS5.")}</p>
+            <p>{tx("Browse release notes and files for PC (XBOX) and PS5.")}</p>
             <a href={RELEASES_URL} target="_blank" rel="noreferrer noopener" className="btn btn-primary btn-sm">
               <SiteIcon name="tag" size={16} /> {tx("All releases")}
             </a>

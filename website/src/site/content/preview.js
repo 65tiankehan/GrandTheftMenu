@@ -38,5 +38,5 @@ export function edition(pc) {
     visit(root.p, root.t)
     return { name: root.t, pages, count: pages.reduce((n, p) => n + p.rows.length, 0) }
   })
-  return { pc, label: pc ? 'PC' : 'PS5', categories, catalogs, vehicles }
+  return { pc, label: pc ? 'PC (XBOX)' : 'PS5', categories, catalogs, vehicles }
 }

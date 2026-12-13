@@ -53,7 +53,7 @@ export default function BugReport({ onOpen }) {
           <h2 id="bug-title">{title}</h2>
           <label>{tx('Platform')}
             <select name="platform" defaultValue={label}>
-              <option>PS5</option><option>PC</option><option value="Website">{tx('Site')}</option>
+              <option>PS5</option><option>PC (XBOX)</option><option value="Website">{tx('Site')}</option>
             </select>
           </label>
           <label>{tx('Summary')} *

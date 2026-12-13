@@ -47,7 +47,7 @@ export function LocaleProvider({ children }) {
 
   useLayoutEffect(() => {
     document.documentElement.lang = language
-    document.title = 'GrandTheftMenu — ' + value.tx('The GTA VI mod menu for PC and PS5.')
+    document.title = 'GrandTheftMenu - ' + value.tx('The GTA VI mod menu for PC (XBOX) and PS5.')
   }, [language, value])
 
   return <Locale.Provider value={value}>{children}</Locale.Provider>

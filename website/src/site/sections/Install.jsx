@@ -39,7 +39,7 @@ const pcSteps = tx => [
   {
     n: 1,
     title: 'Prepare the files',
-    body: <p>{tx("Back up your story saves and close GTA VI. Extract the entire")} <a href="#download" className="site-link">PC ZIP</a> {tx("into one folder. If you chose the standalone installer, keep your internet connection active.")}</p>,
+    body: <p>{tx("Back up your story saves and close GTA VI. Extract the entire")} <a href="#download" className="site-link">PC (XBOX) ZIP</a> {tx("into one folder. If you chose the standalone installer, keep your internet connection active.")}</p>,
   },
   {
     n: 2,
@@ -59,8 +59,8 @@ const pcSteps = tx => [
 
 const PC_FAQ = [
   { q: 'F5 does nothing', a: 'Check the **mods/GTM** folder in the runner you started. Look for GTM_host.log and GTM-pc.log. If either is missing, close the game and run the installer again.' },
-  { q: 'Do I still need ScriptHook VI?', a: 'No. The PC package includes GTM Host. If the installer reports a conflict with another loader, check the PC guide before continuing.' },
-  { q: 'Why are some categories missing?', a: 'Patches, Vice Extras, Info & Display and the ViceTuner tools are only available on PS5. The PC menu uses English and starts with all mods off.' },
+  { q: 'Do I still need ScriptHook VI?', a: 'No. The PC (XBOX) package includes GTM Host. If the installer reports a conflict with another loader, check the PC (XBOX) guide before continuing.' },
+  { q: 'Why are some categories missing?', a: 'Patches, Vice Extras, Info & Display and the ViceTuner tools are only available on PS5. The PC (XBOX) menu uses English and starts with all mods off.' },
   { q: 'Why does V open the map?', a: 'Check your runner’s **bindings.ini**. Assign View to a different key to free up V for camera distance.' },
   { q: 'Where did my cash go?', a: 'If your character has no wallet yet, the money goes into the bank. Pick up cash once in the game to enable cash in hand.' },
 ]
