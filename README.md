@@ -3,9 +3,13 @@
 [![Donate](https://img.shields.io/badge/Donate-PayPal-FFD700?style=for-the-badge&logo=paypal&logoColor=003087)](https://www.paypal.com/paypalme/MauriceKertscher)
 
 
-<img src="assets/logo.png" alt="GrandTheftMenu VI" width="360">
+<a href="https://apothekker.github.io/GrandTheftMenu/">
+  <img src="assets/logo.png" alt="Visit the GrandTheftMenu website" width="360">
+</a>
 
 # GrandTheftMenu
+
+[![Visit the official GrandTheftMenu website](https://img.shields.io/badge/Visit%20the%20official%20website-E4167A?style=for-the-badge)](https://apothekker.github.io/GrandTheftMenu/)
 
 ### The mod menu for GTA VI on PS5 and PC – story mode only
 
