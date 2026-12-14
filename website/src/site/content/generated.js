@@ -5218,6 +5218,57 @@ export const RELEASES_FALLBACK = [
  {
   "assets": [
    {
+    "digest": "sha256:2634bbd2b9aad345bb0d29eb60c9055bb91d2e46e00a3e3f09a8a362fee7d2b6",
+    "downloads": 0,
+    "name": "GTM.elf",
+    "size": 28522280,
+    "url": "https://github.com/APOTHEKKER/GrandTheftMenu/releases/download/v0.8.5/GTM.elf"
+   },
+   {
+    "digest": "sha256:94c59ed7c562acf9b0fcb337ff00677ed5ba90200eb0346d7b8273cfa67c0f33",
+    "downloads": 0,
+    "name": "GTM_Loader.elf",
+    "size": 29153528,
+    "url": "https://github.com/APOTHEKKER/GrandTheftMenu/releases/download/v0.8.5/GTM_Loader.elf"
+   },
+   {
+    "digest": "sha256:008f770de2813faad88a48c51906d26d69370a0bd292adbfb632c45501795ede",
+    "downloads": 0,
+    "name": "GTM_PC_Installer.bat",
+    "size": 13410,
+    "url": "https://github.com/APOTHEKKER/GrandTheftMenu/releases/download/v0.8.5/GTM_PC_Installer.bat"
+   },
+   {
+    "digest": "sha256:7cc356975c2dbe08b63157ad5146f9435eaf6d2e4df0d59fbad04bb10f7033fa",
+    "downloads": 0,
+    "name": "GTM_v0.8.5_PC-XBOX.zip",
+    "size": 20755032,
+    "url": "https://github.com/APOTHEKKER/GrandTheftMenu/releases/download/v0.8.5/GTM_v0.8.5_PC-XBOX.zip"
+   },
+   {
+    "digest": "sha256:cbf3440e629f04595e25aa76da9ca849d625902118c69e8cd424252003ac426f",
+    "downloads": 0,
+    "name": "GTM_v0.8.5_PS5.zip",
+    "size": 40944194,
+    "url": "https://github.com/APOTHEKKER/GrandTheftMenu/releases/download/v0.8.5/GTM_v0.8.5_PS5.zip"
+   },
+   {
+    "digest": "sha256:651c5b0a681ea025739cbf6567a2f0ce62a051e17224c746e040096db0e67f4c",
+    "downloads": 0,
+    "name": "SHA256SUMS.txt",
+    "size": 416,
+    "url": "https://github.com/APOTHEKKER/GrandTheftMenu/releases/download/v0.8.5/SHA256SUMS.txt"
+   }
+  ],
+  "date": "2026-12-14T12:13:46Z",
+  "name": "GrandTheftMenu v0.8.5 – PS5 & PC (XBOX)",
+  "prerelease": false,
+  "tag": "v0.8.5",
+  "url": "https://github.com/APOTHEKKER/GrandTheftMenu/releases/tag/v0.8.5"
+ },
+ {
+  "assets": [
+   {
     "digest": "sha256:76c2a4c21d86aeaf9a76fc5aff5ba920bf062575da8422211f675405d83a8213",
     "downloads": 83,
     "name": "GTM.elf",
@@ -5312,7 +5363,7 @@ export const RELEASES_FALLBACK = [
    },
    {
     "digest": "sha256:e5fe5b1fc6da906271a88cb7e0b1e8a27edfbeb5112788497f13b6f8e259154c",
-    "downloads": 489,
+    "downloads": 491,
     "name": "GTM_v0.8.0_PS5.zip",
     "size": 38002785,
     "url": "https://github.com/APOTHEKKER/GrandTheftMenu/releases/download/v0.8.0/GTM_v0.8.0_PS5.zip"
