@@ -59,7 +59,7 @@ export default function Sidebar({ m, dispatch }) {
 
       {/* the categories */}
       {m.tabs.map((tab, i) => {
-        const cy = NAV.y + i * NAV.pitch * (m.pc ? 1.35 : 1)
+        const cy = NAV.y + i * NAV.pitch * (m.pc ? Math.min(1.35, 11 / (m.tabs.length - 1)) : 1)
         const next = m.tabs[i + 1]
         return (
           <div

@@ -16,25 +16,47 @@ Since v0.8.0 every release contains one package for PS5 (`GTM_v…_PS5.zip`) and
 
 ## 🏷️ v0.8.5 — 2026-12-14
 
-**Interiors, model spawning and changes to movement, money and the shoulder camera**
+**Open all interiors, Spawn Model, teleport destinations, rebuilt money, movement, shoulder camera and police backup**
 
 ### 🎮💻 PS5 and PC
 
-- ✨ **Spawn Model** adds people, animals and objects, including gas tanks and vault props. The vehicle spawner also lists trains and trailers.
-- ✨ **Teleport** adds named destinations, shops and interiors. Waypoint travel waits for ground and returns you to the starting point if it cannot find a landing.
-- 🔧 **Money** has separate wallet, bank and house stash actions, including opening a bank account and filling an empty wallet.
-- 🔧 **Movement and camera** changes cover sprint speed, collision while using no clip, and shoulder switching with a drawn firearm. Unarmed walking uses the game camera.
-- 🔧 **Police backup** changes how officers arrive and escort prisoners.
+- ✨ **Open all interiors** (World): story places that are marked closed (633 of them), locked doors that open as you walk up to them, and weapons indoors, each with its own switch. A separate save is recommended while story places are unlocked.
+- ✨ **Teleport into an interior**: 565 named interiors, A to Z. You arrive inside, or at the entrance if there is no floor inside.
+- ✨ **Teleport → Places**: shops, police stations, Jason's house and the safehouses, gun and pawn shops, barbers, clothing shops, jewelers, tattoo studios, gas stations, food and bars, workshops, banks, hospitals, clubs, cities and areas, by name.
+- ✨ **Spawn Model** (new tab): people and animals, sorted like the Model Changer, stand in front of you. *Delete spawned models* removes them again.
+- ✨ **Spawn objects**: more than 15,000 objects of the game, sorted by kind (gas tanks, safes and vault gear, containers, furniture, ramps, barriers, signs, lights, plants and more), with a *Popular objects* list.
+- ✨ **Trains & Trailers** in the Vehicle Spawner. Some may not drive or not appear; save first.
+- ✨ **Run speed %** (100–300) for *Fast run*, instead of the old fixed boost that did nothing.
+- 🔧 **Player page**: Super jump, No clip, Explosive bullets and Possess sit right under Fast run; Teleport has its own page.
+- 🔧 **Money** works through the game's own payment call, so the display updates and you can spend what the menu gives you: wallet (+$1K, +$5K, *Fill wallet*, up to $20,000), bank (+$1K to +$1M, up to $2,000,000), safehouse stash (+$1K to +$1M) and *Open bank account*.
+- 🔧 **Shoulder swap** only works with a firearm drawn: D-pad left changes the side, aiming keeps it, and unarmed walking uses the game camera. The menu measures which camera method your game accepts.
+- 🔧 **Police backup** arrives in one uniform and one car model per call, taken from the area you are in.
+- 🔧 **Prisoner escort** looks like the game's own: the officer walks over, the prisoner gets into the car by himself, the officer drives off without the siren.
+- 🐛 **Teleport** no longer drops you under the map: you are held until the ground is there, and put back if there is none. No ground-snapping on foot, to stop getting stuck after a teleport.
+- 🐛 **No clip** keeps collision off the whole time, so standing next to a vehicle no longer flings it around (this could crash the game).
+- 🐛 **Money**: bank money added by the menu now goes down when you pay with it, Lucia can get cash without having a wallet yet, and over-full accounts from older versions are trimmed so paying works again.
+- 🐛 **Backup cars** no longer appear in the air next to you, and their siren is audible when you drive them.
+- 🐛 **L1** no longer draws the pistol and puts it away again when you tap it, and the menu button combination no longer leaks every second press to the game.
 
 ### 🎮 PS5
 
-- 🔧 **ViceTuner 2.3.1** adds frame generation settings and updates the overlay for Smooth 2x and 3x. Its controller shortcuts are disabled.
+- 🔧 **ViceTuner 2.3.1** in the loader, with new rows on the Patches tab: *Frame generation mode* (Smooth, Low latency, Smooth 3x for 120 Hz), *Less input lag (Reflex)*, *Sharpen generated frames %*, *Depth effect* and its focus.
+- 🔧 **ViceTuner's controller shortcuts** (L1 + R1 + D-pad) are switched off, so they no longer fire while you open the menu.
+- 🔧 **Overlay** follows ViceTuner's new buffers for Smooth 2x and 3x, so the menu stays still on generated frames.
 
 ### 💻 PC
 
-- 🔧 **Installer** accepts the runner folder, its bin folder or the executable for LarpCity, Vodka, larp-amd, Gimzzy, MiniXS and vodka-rdna.
-- 🔧 **GTM Host** and controller handling have been updated. The host uses the runner's mods directory.
-- ⚠️ **Testing** covers installation layouts and host logic. In-game verification is still pending for the four additional ports and the revised gameplay features.
+- ✨ **More runners**: the installer takes the runner folder, its `bin` folder or the executable of **LarpCity, Vodka, larp-amd, Gimzzy, MiniXS and vodka-rdna**.
+- 🔧 **GTM Host** has been rewritten from scratch and no longer contains ScriptHook code.
+- 🐛 **Controller**: with the menu open, buttons and triggers no longer reach the game (no slow motion, no actions). The sticks still do.
+- 🐛 **Spawned objects** appear instead of "not possible".
+- 🔧 **Languages**: the package brings the English and Chinese language files.
+
+### ⚠️ Known
+
+- Much of this version is new and has passed our automated tests but not been checked in the game yet: money on both platforms, No clip, shoulder swap, police escort, objects, places and trains. Please [report](https://github.com/APOTHEKKER/GrandTheftMenu/issues) anything odd.
+- The installer is tested with the folder layouts of all six runners; in-game it is confirmed with LarpCity and Vodka only.
+- Locked police station doors may still stay locked.
 
 ---
 

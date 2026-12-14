@@ -122,10 +122,10 @@ function saveFloat(f) {
 export function LiveMenuProvider({ children }) {
   const { tx, language } = useLocale()
   const { pc } = usePlatform()
-  const core = useMenuCore({ lang: !pc && language === 'de' ? 'de' : 'en', fpsEnabled: false, pc })
+  const core = useMenuCore({ lang: language === 'de' ? 'de' : 'en', fpsEnabled: false, pc })
   const { dispatch, state } = core
   useEffect(() => {
-    if (!pc) dispatch({ type: 'language', lang: language === 'de' ? 'de' : 'en' })
+    dispatch({ type: 'language', lang: language === 'de' ? 'de' : 'en' })
   }, [dispatch, language, pc])
   const compact = useCompact()
   const dockW = !compact && core.model.preview && state.open ? MENU_W : COMPACT_W

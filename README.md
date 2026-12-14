@@ -50,19 +50,20 @@ Native 4K interface, picture previews and a built-in **ViceTuner** for FPS, 120 
 
 | | |
 |---|---|
-| 🧍 **Player** | God mode, invisible, super jump, shoulder swap on foot, no clip, explosive bullets, teleport to waypoint / coordinates / 9 saved slots |
+| 🧍 **Player** | God mode, invisible, fast run up to 300 %, super jump, shoulder swap, no clip, explosive bullets, teleport to the waypoint, named places, coordinates and 9 saved slots |
 | 🔫 **Weapons** | **111 weapons** in 12 categories with picture preview, 31 loadouts, carry every gun, infinite ammo, bullet types incl. **railgun** |
-| 🚗 **Vehicles** | Spawner with **288 vehicles** (cars, bikes, planes, boats) and a preview card with price and stats, repair, tuning, handling editor |
+| 🚗 **Vehicles** | Spawner with **325 vehicles** (cars, bikes, planes, boats, trains and trailers) and a preview card with price and stats, repair, tuning, handling editor |
 | 🐾 **Model Changer** | Play as any of **1,071 characters or animals**. As police: arrest people and call backup. As an animal: attack, leap and **fly** as a bird. **Own camera distance** for every model |
 | 🛡️ **Bodyguards** | Up to 7 bodyguards with the look and weapon of your choice. They **defend you** and fight along |
-| 💰 **Money** | Top up cash and bank (up to the game's limits) |
-| 🌴 **World** | Weather (14 types), time, traffic, wanted level, **police on the map** like in GTA V, **377 visual effects** |
+| 💰 **Money** | Wallet, bank account and house stash, including opening the account and filling an empty wallet |
+| ✨ **Spawn Model** | Put people, animals, vehicles and **15,000+ objects** in front of you |
+| 🌴 **World** | Weather (14 types), time, traffic, wanted level, **police on the map** like in GTA V, **377 visual effects**, **open all interiors** and 565 interior teleports |
 | 🏁 **Missions** | Replay **111 story missions** – and restore your save state afterwards |
 | 🔧 **Patches** | First person, freecam, gyro aim, no depth of field, hidden settings, own **PATCHES** tab in the game's settings |
 | ⚡ **ViceTuner built in** | FPS unlock, 120 Hz, frame generation, FOV, ultrawide – via web page and in the game menu |
 | 🎨 **Interface** | Native 4K, glass design, picture previews, an explanation for every row, button help, FPS counter, English, German & Chinese |
 
-➡️ **[Full list of all 2,656 menu entries](docs/FEATURES.md)**
+➡️ **[Full list of all 18,825 menu entries](docs/FEATURES.md)**
 
 ---
 

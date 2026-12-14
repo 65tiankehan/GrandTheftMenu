@@ -6,7 +6,7 @@ export const OVERVIEW = [
  {
   "emoji": "🧍",
   "name": "Player",
-  "text": "God mode, invisible, super jump, shoulder swap on foot, no clip, explosive bullets, teleport to waypoint / coordinates / 9 saved slots"
+  "text": "God mode, invisible, fast run up to 300 %, super jump, shoulder swap, no clip, explosive bullets, teleport to the waypoint, named places, coordinates and 9 saved slots"
  },
  {
   "emoji": "🔫",
@@ -16,7 +16,7 @@ export const OVERVIEW = [
  {
   "emoji": "🚗",
   "name": "Vehicles",
-  "text": "Spawner with **288 vehicles** (cars, bikes, planes, boats) and a preview card with price and stats, repair, tuning, handling editor"
+  "text": "Spawner with **325 vehicles** (cars, bikes, planes, boats, trains and trailers) and a preview card with price and stats, repair, tuning, handling editor"
  },
  {
   "emoji": "🐾",
@@ -31,12 +31,17 @@ export const OVERVIEW = [
  {
   "emoji": "💰",
   "name": "Money",
-  "text": "Top up cash and bank (up to the game's limits)"
+  "text": "Wallet, bank account and house stash, including opening the account and filling an empty wallet"
+ },
+ {
+  "emoji": "✨",
+  "name": "Spawn Model",
+  "text": "Put people, animals, vehicles and **15,000+ objects** in front of you"
  },
  {
   "emoji": "🌴",
   "name": "World",
-  "text": "Weather (14 types), time, traffic, wanted level, **police on the map** like in GTA V, **377 visual effects**"
+  "text": "Weather (14 types), time, traffic, wanted level, **police on the map** like in GTA V, **377 visual effects**, **open all interiors** and 565 interior teleports"
  },
  {
   "emoji": "🏁",
@@ -61,49 +66,99 @@ export const OVERVIEW = [
 ]
 
 export const STATS = {
- "categories": 11,
- "pages": 90,
- "menu entries": 2656,
- "vehicles": 288,
+ "categories": 12,
+ "pages": 541,
+ "menu entries": 18825,
+ "vehicles": 325,
  "weapons": 111,
  "characters & animals": 1071,
  "missions": 111,
- "visual effects": 377
+ "visual effects": 377,
+ "objects": 15105,
+ "interiors": 565
 }
 
 export const FEATURES_VERSION = {
- "version": "v0.8.2",
- "date": "2026-12-13"
+ "version": "v0.8.5",
+ "date": "2026-12-14"
 }
 
 export const CHANGELOG = [
  {
   "version": "v0.8.5",
   "date": "2026-12-14",
-  "title": "Interiors, model spawning and changes to movement, money and the shoulder camera",
+  "title": "Open all interiors, Spawn Model, teleport destinations, rebuilt money, movement, shoulder camera and police backup",
   "groups": [
    {
     "title": "PS5 and PC (XBOX)",
     "items": [
      {
       "kind": "new",
-      "text": "**Spawn Model** adds people, animals and objects, including gas tanks and vault props. The vehicle spawner also lists trains and trailers."
+      "text": "**Open all interiors** (World): story places that are marked closed (633 of them), locked doors that open as you walk up to them, and weapons indoors, each with its own switch. A separate save is recommended while story places are unlocked."
      },
      {
       "kind": "new",
-      "text": "**Teleport** adds named destinations, shops and interiors. Waypoint travel waits for ground and returns you to the starting point if it cannot find a landing."
+      "text": "**Teleport into an interior**: 565 named interiors, A to Z. You arrive inside, or at the entrance if there is no floor inside."
+     },
+     {
+      "kind": "new",
+      "text": "**Teleport → Places**: shops, police stations, Jason's house and the safehouses, gun and pawn shops, barbers, clothing shops, jewelers, tattoo studios, gas stations, food and bars, workshops, banks, hospitals, clubs, cities and areas, by name."
+     },
+     {
+      "kind": "new",
+      "text": "**Spawn Model** (new tab): people and animals, sorted like the Model Changer, stand in front of you. *Delete spawned models* removes them again."
+     },
+     {
+      "kind": "new",
+      "text": "**Spawn objects**: more than 15,000 objects of the game, sorted by kind (gas tanks, safes and vault gear, containers, furniture, ramps, barriers, signs, lights, plants and more), with a *Popular objects* list."
+     },
+     {
+      "kind": "new",
+      "text": "**Trains & Trailers** in the Vehicle Spawner. Some may not drive or not appear; save first."
+     },
+     {
+      "kind": "new",
+      "text": "**Run speed %** (100–300) for *Fast run*, instead of the old fixed boost that did nothing."
      },
      {
       "kind": "changed",
-      "text": "**Money** has separate wallet, bank and house stash actions, including opening a bank account and filling an empty wallet."
+      "text": "**Player page**: Super jump, No clip, Explosive bullets and Possess sit right under Fast run; Teleport has its own page."
      },
      {
       "kind": "changed",
-      "text": "**Movement and camera** changes cover sprint speed, collision while using no clip, and shoulder switching with a drawn firearm. Unarmed walking uses the game camera."
+      "text": "**Money** works through the game's own payment call, so the display updates and you can spend what the menu gives you: wallet (+$1K, +$5K, *Fill wallet*, up to $20,000), bank (+$1K to +$1M, up to $2,000,000), safehouse stash (+$1K to +$1M) and *Open bank account*."
      },
      {
       "kind": "changed",
-      "text": "**Police backup** changes how officers arrive and escort prisoners."
+      "text": "**Shoulder swap** only works with a firearm drawn: D-pad left changes the side, aiming keeps it, and unarmed walking uses the game camera. The menu measures which camera method your game accepts."
+     },
+     {
+      "kind": "changed",
+      "text": "**Police backup** arrives in one uniform and one car model per call, taken from the area you are in."
+     },
+     {
+      "kind": "changed",
+      "text": "**Prisoner escort** looks like the game's own: the officer walks over, the prisoner gets into the car by himself, the officer drives off without the siren."
+     },
+     {
+      "kind": "fixed",
+      "text": "**Teleport** no longer drops you under the map: you are held until the ground is there, and put back if there is none. No ground-snapping on foot, to stop getting stuck after a teleport."
+     },
+     {
+      "kind": "fixed",
+      "text": "**No clip** keeps collision off the whole time, so standing next to a vehicle no longer flings it around (this could crash the game)."
+     },
+     {
+      "kind": "fixed",
+      "text": "**Money**: bank money added by the menu now goes down when you pay with it, Lucia can get cash without having a wallet yet, and over-full accounts from older versions are trimmed so paying works again."
+     },
+     {
+      "kind": "fixed",
+      "text": "**Backup cars** no longer appear in the air next to you, and their siren is audible when you drive them."
+     },
+     {
+      "kind": "fixed",
+      "text": "**L1** no longer draws the pistol and puts it away again when you tap it, and the menu button combination no longer leaks every second press to the game."
      }
     ]
    },
@@ -112,7 +167,15 @@ export const CHANGELOG = [
     "items": [
      {
       "kind": "changed",
-      "text": "**ViceTuner 2.3.1** adds frame generation settings and updates the overlay for Smooth 2x and 3x. Its controller shortcuts are disabled."
+      "text": "**ViceTuner 2.3.1** in the loader, with new rows on the Patches tab: *Frame generation mode* (Smooth, Low latency, Smooth 3x for 120 Hz), *Less input lag (Reflex)*, *Sharpen generated frames %*, *Depth effect* and its focus."
+     },
+     {
+      "kind": "changed",
+      "text": "**ViceTuner's controller shortcuts** (L1 + R1 + D-pad) are switched off, so they no longer fire while you open the menu."
+     },
+     {
+      "kind": "changed",
+      "text": "**Overlay** follows ViceTuner's new buffers for Smooth 2x and 3x, so the menu stays still on generated frames."
      }
     ]
    },
@@ -120,16 +183,41 @@ export const CHANGELOG = [
     "title": "PC (XBOX)",
     "items": [
      {
-      "kind": "changed",
-      "text": "**Installer** accepts the runner folder, its bin folder or the executable for LarpCity, Vodka, larp-amd, Gimzzy, MiniXS and vodka-rdna."
+      "kind": "new",
+      "text": "**More runners**: the installer takes the runner folder, its `bin` folder or the executable of **LarpCity, Vodka, larp-amd, Gimzzy, MiniXS and vodka-rdna**."
      },
      {
       "kind": "changed",
-      "text": "**GTM Host** and controller handling have been updated. The host uses the runner's mods directory."
+      "text": "**GTM Host** has been rewritten from scratch and no longer contains ScriptHook code."
      },
      {
-      "kind": "known",
-      "text": "**Testing** covers installation layouts and host logic. In-game verification is still pending for the four additional ports and the revised gameplay features."
+      "kind": "fixed",
+      "text": "**Controller**: with the menu open, buttons and triggers no longer reach the game (no slow motion, no actions). The sticks still do."
+     },
+     {
+      "kind": "fixed",
+      "text": "**Spawned objects** appear instead of \"not possible\"."
+     },
+     {
+      "kind": "changed",
+      "text": "**Languages**: the package brings the English and Chinese language files."
+     }
+    ]
+   },
+   {
+    "title": "Known",
+    "items": [
+     {
+      "kind": "changed",
+      "text": "Much of this version is new and has passed our automated tests but not been checked in the game yet: money on both platforms, No clip, shoulder swap, police escort, objects, places and trains. Please [report](https://github.com/APOTHEKKER/GrandTheftMenu/issues) anything odd."
+     },
+     {
+      "kind": "changed",
+      "text": "The installer is tested with the folder layouts of all six runners; in-game it is confirmed with LarpCity and Vodka only."
+     },
+     {
+      "kind": "changed",
+      "text": "Locked police station doors may still stay locked."
      }
     ]
    }
@@ -1003,7 +1091,92 @@ export const FEATURE_CATEGORIES = [
      {
       "name": "Fast run",
       "type": "toggle",
-      "desc": "You walk and run faster."
+      "desc": "You run as fast as set below."
+     },
+     {
+      "name": "Run speed %",
+      "type": "value",
+      "desc": "How fast you run with Fast run, 100 is normal.",
+      "range": "100 to 300"
+     },
+     {
+      "name": "Super jump",
+      "type": "toggle",
+      "desc": "Jumps as high as set below, with a soft landing."
+     },
+     {
+      "name": "Jump height",
+      "type": "value",
+      "desc": "How high the super jump goes, from 2 to 130 metres.",
+      "range": "1 to 15"
+     },
+     {
+      "name": "No clip",
+      "type": "toggle",
+      "desc": "Fly through walls. D-pad right shows the buttons."
+     },
+     {
+      "name": "No clip speed",
+      "type": "choice",
+      "desc": "How fast you fly with no clip.",
+      "options": [
+       "Slow",
+       "Normal",
+       "Fast",
+       "Very fast",
+       "Max"
+      ]
+     },
+     {
+      "name": "Explosive bullets",
+      "type": "choice",
+      "desc": "Every shot explodes where it hits. Pick the kind of explosion.",
+      "options": [
+       "Off",
+       "Grenade",
+       "Sticky bomb",
+       "Molotov",
+       "Big fire",
+       "Hi-octane",
+       "Car",
+       "Plane",
+       "Petrol pump",
+       "Train",
+       "Tanker",
+       "Truck",
+       "Helicopter",
+       "Boat",
+       "Rocket",
+       "Torpedo",
+       "Dynamite",
+       "Dynamite stack",
+       "Lightning",
+       "Firework",
+       "Gas canister",
+       "Lantern",
+       "Smoke",
+       "Tear gas",
+       "Steam",
+       "Flame jet",
+       "Water jet",
+       "Extinguisher",
+       "Bird crap"
+      ]
+     },
+     {
+      "name": "Possess nearest ped (exp)",
+      "type": "action",
+      "desc": "You control the nearest person. Experimental."
+     },
+     {
+      "name": "Possess nearest animal (exp)",
+      "type": "action",
+      "desc": "You control the nearest animal. Experimental."
+     },
+     {
+      "name": "Return to my character",
+      "type": "action",
+      "desc": "Ends the change, you are yourself again."
      },
      {
       "name": "Heal",
@@ -1098,7 +1271,7 @@ export const FEATURE_CATEGORIES = [
      {
       "name": "Shoulder swap",
       "type": "toggle",
-      "desc": "On foot: D-pad left puts the camera over the other shoulder. After aiming it stays on the side you aimed from."
+      "desc": "With a firearm drawn: D-pad left puts the camera over the other shoulder. Aiming keeps that side."
      },
      {
       "name": "Launch up",
@@ -1106,79 +1279,15 @@ export const FEATURE_CATEGORIES = [
       "desc": "Throws your character into the air."
      },
      {
-      "name": "Abilities & teleport",
+      "name": "Teleport",
       "type": "submenu",
-      "desc": "Super jump, no clip, explosive bullets and teleports."
+      "desc": "To the waypoint, forward, up or to exact coordinates."
      }
     ]
    },
    {
-    "path": "Player / Abilities & teleport",
+    "path": "Player / Teleport",
     "rows": [
-     {
-      "name": "Super jump",
-      "type": "toggle",
-      "desc": "Jumps as high as set below, with a soft landing."
-     },
-     {
-      "name": "Jump height",
-      "type": "value",
-      "desc": "How high the super jump goes, from 2 to 130 metres.",
-      "range": "1 to 15"
-     },
-     {
-      "name": "No clip",
-      "type": "toggle",
-      "desc": "Fly through walls. D-pad right shows the buttons."
-     },
-     {
-      "name": "No clip speed",
-      "type": "choice",
-      "desc": "How fast you fly with no clip.",
-      "options": [
-       "Slow",
-       "Normal",
-       "Fast",
-       "Very fast",
-       "Max"
-      ]
-     },
-     {
-      "name": "Explosive bullets",
-      "type": "choice",
-      "desc": "Every shot explodes where it hits. Pick the kind of explosion.",
-      "options": [
-       "Off",
-       "Grenade",
-       "Sticky bomb",
-       "Molotov",
-       "Big fire",
-       "Hi-octane",
-       "Car",
-       "Plane",
-       "Petrol pump",
-       "Train",
-       "Tanker",
-       "Truck",
-       "Helicopter",
-       "Boat",
-       "Rocket",
-       "Torpedo",
-       "Dynamite",
-       "Dynamite stack",
-       "Lightning",
-       "Firework",
-       "Gas canister",
-       "Lantern",
-       "Smoke",
-       "Tear gas",
-       "Steam",
-       "Flame jet",
-       "Water jet",
-       "Extinguisher",
-       "Bird crap"
-      ]
-     },
      {
       "name": "Teleport to waypoint",
       "type": "action",
@@ -1195,19 +1304,9 @@ export const FEATURE_CATEGORIES = [
       "desc": "Moves you 50 metres up into the air."
      },
      {
-      "name": "Possess nearest ped (exp)",
-      "type": "action",
-      "desc": "You control the nearest person. Experimental."
-     },
-     {
-      "name": "Possess nearest animal (exp)",
-      "type": "action",
-      "desc": "You control the nearest animal. Experimental."
-     },
-     {
-      "name": "Return to my character",
-      "type": "action",
-      "desc": "Ends the change, you are yourself again."
+      "name": "Places",
+      "type": "submenu",
+      "desc": "Shops, police stations, homes and areas by name."
      },
      {
       "name": "Coordinates",
@@ -1217,7 +1316,82 @@ export const FEATURE_CATEGORIES = [
     ]
    },
    {
-    "path": "Player / Abilities & teleport / Coordinates",
+    "path": "Player / Teleport / Places",
+    "rows": [
+     {
+      "name": "Homes & safehouses",
+      "type": "submenu",
+      "desc": "Jason's house, the safehouses and other homes."
+     },
+     {
+      "name": "Police stations",
+      "type": "submenu",
+      "desc": "Police stations, highway patrol and the prison."
+     },
+     {
+      "name": "Gun & pawn shops",
+      "type": "submenu",
+      "desc": "Gun shops, shooting ranges and pawn shops."
+     },
+     {
+      "name": "Barbers & salons",
+      "type": "submenu",
+      "desc": "Barber shops and hair salons."
+     },
+     {
+      "name": "Clothing shops",
+      "type": "submenu",
+      "desc": "Clothes, shoes and thrift stores."
+     },
+     {
+      "name": "Jewelers",
+      "type": "submenu",
+      "desc": "Jewelry stores."
+     },
+     {
+      "name": "Tattoo shops",
+      "type": "submenu",
+      "desc": "Tattoo parlours."
+     },
+     {
+      "name": "Gas stations & shops",
+      "type": "submenu",
+      "desc": "Gas stations and their shops."
+     },
+     {
+      "name": "Food & bars",
+      "type": "submenu",
+      "desc": "Cafes, diners, restaurants and bars."
+     },
+     {
+      "name": "Car workshops",
+      "type": "submenu",
+      "desc": "Repair shops, customs and scrap yards."
+     },
+     {
+      "name": "Banks",
+      "type": "submenu",
+      "desc": "Bank branches."
+     },
+     {
+      "name": "Hospitals",
+      "type": "submenu",
+      "desc": "Hospitals and clinics."
+     },
+     {
+      "name": "Clubs",
+      "type": "submenu",
+      "desc": "Night clubs and country clubs."
+     },
+     {
+      "name": "Cities & areas",
+      "type": "submenu",
+      "desc": "Cities, neighborhoods and regions of Leonida."
+     }
+    ]
+   },
+   {
+    "path": "Player / Teleport / Coordinates",
     "rows": [
      {
       "name": "X",
@@ -1266,7 +1440,7 @@ export const FEATURE_CATEGORIES = [
     ]
    }
   ],
-  "count": 47
+  "count": 63
  },
  {
   "emoji": "🔫",
@@ -1420,57 +1594,67 @@ export const FEATURE_CATEGORIES = [
      {
       "name": "Cash +$1K",
       "type": "action",
-      "desc": "Adds $1,000 to your wallet. It holds $20,000 at most."
+      "desc": "Puts $1,000 into your wallet, even if you have none yet. It holds $20,000 at most."
      },
      {
-      "name": "Cash +$10K",
+      "name": "Cash +$5K",
       "type": "action",
-      "desc": "Adds $10,000 to your wallet. It holds $20,000 at most."
+      "desc": "Puts $5,000 into your wallet. It holds $20,000 at most."
      },
      {
-      "name": "Cash +$100K",
+      "name": "Fill wallet",
       "type": "action",
-      "desc": "Fills up your wallet. It holds $20,000 at most."
-     },
-     {
-      "name": "Cash +$1M",
-      "type": "action",
-      "desc": "Fills up your wallet. It holds $20,000 at most."
-     },
-     {
-      "name": "Cash +$10M",
-      "type": "action",
-      "desc": "Fills up your wallet. It holds $20,000 at most."
+      "desc": "Fills your wallet up to $20,000."
      },
      {
       "name": "Bank +$1K",
       "type": "action",
-      "desc": "Adds $1,000 to your bank account, up to its limit."
+      "desc": "Pays $1,000 into your bank account. Opens the account or raises its limit when needed."
      },
      {
       "name": "Bank +$10K",
       "type": "action",
-      "desc": "Adds $10,000 to your bank account, up to its limit."
+      "desc": "Pays $10,000 into your bank account. Opens the account or raises its limit when needed."
      },
      {
       "name": "Bank +$100K",
       "type": "action",
-      "desc": "Adds $100,000 to your bank account, up to its limit."
+      "desc": "Pays $100,000 into your bank account. Opens the account or raises its limit when needed."
      },
      {
       "name": "Bank +$1M",
       "type": "action",
-      "desc": "Adds $1 million to your bank account, up to its limit."
+      "desc": "Pays $1 million into your bank account. The game's highest limit is $2 million."
      },
      {
-      "name": "Bank +$10M",
+      "name": "Open bank account",
       "type": "action",
-      "desc": "Fills up your bank account, up to its limit."
+      "desc": "Opens the bank account and unlocks all its limits."
+     },
+     {
+      "name": "Stash +$1K",
+      "type": "action",
+      "desc": "Puts $1,000 into the stash in your safehouse."
+     },
+     {
+      "name": "Stash +$10K",
+      "type": "action",
+      "desc": "Puts $10,000 into the stash in your safehouse."
+     },
+     {
+      "name": "Stash +$100K",
+      "type": "action",
+      "desc": "Puts $100,000 into the stash in your safehouse."
+     },
+     {
+      "name": "Stash +$1M",
+      "type": "action",
+      "desc": "Puts $1 million into the stash in your safehouse."
      }
     ]
    }
   ],
-  "count": 10
+  "count": 12
  },
  {
   "emoji": "🚗",
@@ -1548,6 +1732,11 @@ export const FEATURE_CATEGORIES = [
       "name": "Commercial & Utility",
       "type": "submenu",
       "desc": "Trucks, vans and work vehicles."
+     },
+     {
+      "name": "Trains & Trailers",
+      "type": "submenu",
+      "desc": "Train cars and trailers. Some may not drive or not appear."
      },
      {
       "name": "Repair vehicle",
@@ -1816,7 +2005,7 @@ export const FEATURE_CATEGORIES = [
     ]
    }
   ],
-  "count": 63
+  "count": 64
  },
  {
   "emoji": "🐾",
@@ -1974,6 +2163,128 @@ export const FEATURE_CATEGORIES = [
   "count": 26
  },
  {
+  "emoji": "✨",
+  "name": "Spawn Model",
+  "pages": [
+   {
+    "path": "Spawn Model",
+    "rows": [
+     {
+      "name": "Vehicles",
+      "type": "submenu",
+      "desc": "The vehicle spawner."
+     },
+     {
+      "name": "People & animals",
+      "type": "submenu",
+      "desc": "Every person and animal of the game, sorted like the Model Changer."
+     },
+     {
+      "name": "Objects",
+      "type": "submenu",
+      "desc": "Every object of the game, sorted by kind: gas tanks, safes, vault gear, ramps and more."
+     },
+     {
+      "name": "Delete spawned models",
+      "type": "action",
+      "desc": "Removes the people, animals and objects you spawned here."
+     }
+    ]
+   },
+   {
+    "path": "Spawn Model / Objects",
+    "rows": [
+     {
+      "name": "Popular objects",
+      "type": "submenu",
+      "desc": "88 objects."
+     },
+     {
+      "name": "Containers & junk",
+      "type": "submenu",
+      "desc": "1,177 objects."
+     },
+     {
+      "name": "Money, drugs & weapons",
+      "type": "submenu",
+      "desc": "589 objects."
+     },
+     {
+      "name": "Construction & industry",
+      "type": "submenu",
+      "desc": "545 objects."
+     },
+     {
+      "name": "Furniture",
+      "type": "submenu",
+      "desc": "1,024 objects."
+     },
+     {
+      "name": "Electronics",
+      "type": "submenu",
+      "desc": "405 objects."
+     },
+     {
+      "name": "Food & drink",
+      "type": "submenu",
+      "desc": "1,332 objects."
+     },
+     {
+      "name": "Lights",
+      "type": "submenu",
+      "desc": "627 objects."
+     },
+     {
+      "name": "Signs & flags",
+      "type": "submenu",
+      "desc": "1,095 objects."
+     },
+     {
+      "name": "Barriers & traffic",
+      "type": "submenu",
+      "desc": "201 objects."
+     },
+     {
+      "name": "Ramps & stunts",
+      "type": "submenu",
+      "desc": "121 objects."
+     },
+     {
+      "name": "Fences, walls & gates",
+      "type": "submenu",
+      "desc": "1,134 objects."
+     },
+     {
+      "name": "Doors & windows",
+      "type": "submenu",
+      "desc": "495 objects."
+     },
+     {
+      "name": "Water, beach & boats",
+      "type": "submenu",
+      "desc": "219 objects."
+     },
+     {
+      "name": "Sports & leisure",
+      "type": "submenu",
+      "desc": "216 objects."
+     },
+     {
+      "name": "Trees & plants",
+      "type": "submenu",
+      "desc": "1,523 objects."
+     },
+     {
+      "name": "Everything else",
+      "type": "submenu",
+      "desc": "4,314 objects."
+     }
+    ]
+   }
+  ],
+  "count": 21
+ },
+ {
   "emoji": "🛡️",
   "name": "Bodyguards",
   "pages": [
@@ -1989,7 +2300,7 @@ export const FEATURE_CATEGORIES = [
      {
       "name": "Model",
       "type": "choice",
-      "desc": "Who your bodyguards are. *(with preview)*",
+      "desc": "Who your bodyguards are.",
       "options": [
        "Armored SWAT",
        "Coast guard",
@@ -2012,7 +2323,7 @@ export const FEATURE_CATEGORIES = [
      {
       "name": "Weapon",
       "type": "choice",
-      "desc": "The weapon your bodyguards carry. *(with preview)*",
+      "desc": "The weapon your bodyguards carry.",
       "options": [
        "None",
        "Girardi ES9",
@@ -2116,6 +2427,11 @@ export const FEATURE_CATEGORIES = [
       "name": "Time",
       "type": "submenu",
       "desc": "Set or stop the time of day."
+     },
+     {
+      "name": "Open all interiors",
+      "type": "submenu",
+      "desc": "Go anywhere: closed places, locked doors, weapons indoors, teleports into interiors."
      },
      {
       "name": "Traffic",
@@ -2318,6 +2634,36 @@ export const FEATURE_CATEGORIES = [
     ]
    },
    {
+    "path": "World / Open all interiors",
+    "rows": [
+     {
+      "name": "Open all interiors",
+      "type": "toggle",
+      "desc": "Go anywhere: closed places, locked doors, weapons indoors, teleports into interiors."
+     },
+     {
+      "name": "Unlock story places",
+      "type": "toggle",
+      "desc": "Clears the story's closed flag on 633 places. Use a separate save while it is on."
+     },
+     {
+      "name": "Unlock doors",
+      "type": "toggle",
+      "desc": "Locked doors near you open as you walk up to them."
+     },
+     {
+      "name": "Weapons indoors",
+      "type": "toggle",
+      "desc": "Weapons stay usable in clubs and safe places."
+     },
+     {
+      "name": "Teleport into an interior",
+      "type": "submenu",
+      "desc": "565 named interiors, A to Z. Works with the switch off too."
+     }
+    ]
+   },
+   {
     "path": "World / Traffic",
     "rows": [
      {
@@ -2395,7 +2741,7 @@ export const FEATURE_CATEGORIES = [
     ]
    }
   ],
-  "count": 55
+  "count": 61
  },
  {
   "emoji": "🏁",
@@ -2407,7 +2753,7 @@ export const FEATURE_CATEGORIES = [
      {
       "name": "Status: idle",
       "type": "action",
-      "desc": "| Shows what the mission replay is doing."
+      "desc": "Shows what the mission replay is doing."
      },
      {
       "name": "Restore replayed mission",
@@ -2696,6 +3042,21 @@ export const FEATURE_CATEGORIES = [
       "desc": "Removes the last spawned vehicle when a new one comes."
      },
      {
+      "name": "Quick: Zorrusso",
+      "type": "action",
+      "desc": "Spawns the Zorrusso next to you."
+     },
+     {
+      "name": "Quick: Annihilator",
+      "type": "action",
+      "desc": "Spawns the Annihilator next to you."
+     },
+     {
+      "name": "Quick: Sanchez",
+      "type": "action",
+      "desc": "Spawns the Sanchez next to you."
+     },
+     {
       "name": "Supercars",
       "type": "submenu",
       "desc": "The fastest cars."
@@ -2749,6 +3110,11 @@ export const FEATURE_CATEGORIES = [
       "name": "Commercial & Utility",
       "type": "submenu",
       "desc": "Trucks, vans and work vehicles."
+     },
+     {
+      "name": "Trains & Trailers",
+      "type": "submenu",
+      "desc": "Train cars and trailers. Some may not drive or not appear."
      }
     ]
    },
@@ -2779,7 +3145,7 @@ export const FEATURE_CATEGORIES = [
      {
       "name": "Weather",
       "type": "info",
-      "desc": "| The weather right now and the time of day."
+      "desc": "\\| The weather right now and the time of day."
      },
      {
       "name": "Rain / Snow",
@@ -2789,7 +3155,7 @@ export const FEATURE_CATEGORIES = [
     ]
    }
   ],
-  "count": 40
+  "count": 44
  },
  {
   "emoji": "👁️",
@@ -2826,17 +3192,32 @@ export const FEATURE_CATEGORIES = [
      {
       "name": "Display Mode",
       "type": "choice",
-      "desc": "Colours of this menu. Auto follows the HDR setting of the game."
+      "desc": "Colours of this menu. Auto follows the HDR setting of the game.",
+      "options": [
+       "Auto",
+       "HDR10",
+       "SDR-RGBA",
+       "SDR-BGRA"
+      ]
      },
      {
       "name": "Menu Size",
       "type": "choice",
-      "desc": "Auto follows the game's picture size, Large is the usual size, Small half of it."
+      "desc": "Auto follows the game's picture size, Large is the usual size, Small half of it.",
+      "options": [
+       "Auto",
+       "Large",
+       "Small"
+      ]
      },
      {
       "name": "Menu Position",
       "type": "choice",
-      "desc": "Left or right edge of the screen."
+      "desc": "Left or right edge of the screen.",
+      "options": [
+       "Left",
+       "Right"
+      ]
      },
      {
       "name": "FPS Counter",
@@ -2858,12 +3239,21 @@ export const FEATURE_CATEGORIES = [
      {
       "name": "FPS Size",
       "type": "choice",
-      "desc": "Size of the FPS counter."
+      "desc": "Size of the FPS counter.",
+      "options": [
+       "Small",
+       "Medium",
+       "Large"
+      ]
      },
      {
       "name": "FPS Style",
       "type": "choice",
-      "desc": "Box with background, or just the number."
+      "desc": "Box with background, or just the number.",
+      "options": [
+       "Box",
+       "Number"
+      ]
      },
      {
       "name": "Title",
@@ -2898,6 +3288,387 @@ export const FEATURE_CATEGORIES = [
 ]
 
 export const CATALOGS = [
+ {
+  "path": "Player / Teleport / Places / Homes & safehouses",
+  "count": 10,
+  "items": [
+   "Boat House",
+   "Brian's Marina",
+   "Jason's House",
+   "Kingfishers Stilt House",
+   "Raul's Houseboat",
+   "San4San Stash House",
+   "Southside Trap House",
+   "Stash House",
+   "Watson Bay Safehouse - Shoeless Keys",
+   "Watson Bay Safehouse - Watson Bay"
+  ]
+ },
+ {
+  "path": "Player / Teleport / Places / Police stations",
+  "count": 8,
+  "items": [
+   "Dept. Of Corrections",
+   "Hamlet Police Dept.",
+   "Highway Patrol",
+   "Leonida State Prison - South Kelly County",
+   "Leonida State Prison - South Kelly County 2",
+   "Leonida State Prison - South Kelly County 3",
+   "Vice City Police Department",
+   "Vice-Dale Police Dept."
+  ]
+ },
+ {
+  "path": "Player / Teleport / Places / Gun & pawn shops",
+  "count": 26,
+  "items": [
+   "Avery Pawn",
+   "Barrage Gun Supply",
+   "Biff's Gun Supply",
+   "Buck's Pawn Shop",
+   "Chuck's Tackle & Shot",
+   "Dorado Pawn Shop",
+   "Down Town Pawn",
+   "Ernesto's Pawn Shop",
+   "Griffin Range",
+   "Guns Aplenty",
+   "Hamlet Pawn Shop",
+   "Jackson Firearms",
+   "Pawn & Gun - Crosstown",
+   "Pawn & Gun - Port Gellhorn",
+   "Pawn City",
+   "Pawn Stash",
+   "Phil's Ammu-Nation",
+   "Prestige Firearms",
+   "Rodgers Ranch",
+   "Tactical Outlet Guns",
+   "Tequesta Guns",
+   "Vice City Firearms",
+   "Vice City Gun & Pawn",
+   "Vice City Pawn",
+   "White Sand Pawn",
+   "Zenon's Pawn Shop"
+  ]
+ },
+ {
+  "path": "Player / Teleport / Places / Barbers & salons",
+  "count": 12,
+  "items": [
+   "Brilliant Cuts",
+   "Cpt. Starlings Barber",
+   "Crosstown Cutz",
+   "Fabiola's Unisex Salon",
+   "Hair By Clair",
+   "Kurt's Barber Shop",
+   "L. S. Hair & Beauty",
+   "Onyx Salon",
+   "Pearl Hair Salon",
+   "Salon Belle",
+   "Salon Perez",
+   "Sara's Unisex Salon"
+  ]
+ },
+ {
+  "path": "Player / Teleport / Places / Clothing shops",
+  "count": 9,
+  "items": [
+   "Aline's Thrift Store",
+   "De'Luge Swimwear",
+   "Gellhorn Outfitters",
+   "Hamlet Thrift",
+   "Lisandra's Clothing",
+   "Moonstone Boutique",
+   "Suburban",
+   "We Have Shoes - Downtown",
+   "We Have Shoes - Port Gellhorn"
+  ]
+ },
+ {
+  "path": "Player / Teleport / Places / Jewelers",
+  "count": 7,
+  "items": [
+   "Ayoka Jewelers",
+   "Caliber Jewelry",
+   "Donovan Banks & Co.",
+   "Legendary Jewelry",
+   "Richardson Jewelry",
+   "Roval Jewelry",
+   "Victoria Lee Jeweler"
+  ]
+ },
+ {
+  "path": "Player / Teleport / Places / Tattoo shops",
+  "count": 9,
+  "items": [
+   "Black Spot Tattoo",
+   "Blood Sugar Tattoo",
+   "Dominion Ink",
+   "Electric Fang Tattoo",
+   "Freedom Tattoo",
+   "Hyper Ink",
+   "Inkomplete Tattoo",
+   "Layin' Ink",
+   "Twa Ponya Tattoo"
+  ]
+ },
+ {
+  "path": "Player / Teleport / Places / Gas stations & shops",
+  "count": 50,
+  "items": [
+   "247 - Little Cuba",
+   "247 - Mount Kalaga National Park",
+   "247 - Ocean Beach",
+   "247 - Port Gellhorn",
+   "247 - Shoeless Keys",
+   "247 - South Leonard County",
+   "247 - South Vice-Dale County",
+   "247 - Stockyard",
+   "247 - Waning Sands",
+   "247 - West Vice-Dale County",
+   "247 Gas Station - Emerald Springs",
+   "247 Gas Station - Millport",
+   "Alpha Gas Station - Belville",
+   "Alpha Gas Station - Frogswater",
+   "Arrow Gasoline",
+   "Gas & General Store",
+   "Globe Oil + Hucks",
+   "Globe Oil + Randy's",
+   "Globe Oil - Crosstown",
+   "Globe Oil - Hamlet",
+   "Hugo's Quick-Mart",
+   "LTD Gas Station - Capri",
+   "LTD Gas Station - Hamlet",
+   "LTD Gas Station - Ocean Beach",
+   "RON Gas Station - Balsero",
+   "RON Gas Station - Balsero 2",
+   "RON Gas Station - Decor District",
+   "RON Gas Station - Little Cuba",
+   "RON Gas Station - Oldby Island",
+   "RON Gas Station - Salton",
+   "RON Gas Station - Southside",
+   "Xero Gas + 247",
+   "Xero Gas Station - Ambrosia",
+   "Xero Gas Station - Bobcat Key",
+   "Xero Gas Station - Buckskin Swamp",
+   "Xero Gas Station - Buckskin Swamp 2",
+   "Xero Gas Station - Capri",
+   "Xero Gas Station - Crosstown",
+   "Xero Gas Station - Crude Islands",
+   "Xero Gas Station - Grassrivers",
+   "Xero Gas Station - Millport",
+   "Xero Gas Station - Rockridge",
+   "Xero Gas Station - Salton",
+   "Xero Gas Station - South Kelly County",
+   "Xero Gas Station - South Leonard County",
+   "Xero Gas Station - Southside",
+   "Xero Gas Station - Southwind",
+   "Xero Gas Station - Stockyard",
+   "Xero Gas Station - Tequesta",
+   "Xero Gas Station - Vinewood Beach"
+  ]
+ },
+ {
+  "path": "Player / Teleport / Places / Food & bars",
+  "count": 23,
+  "items": [
+   "Aleja's Cafe",
+   "Black Bear Cafe",
+   "Blend Coffee",
+   "Brewtiful Coffee Co",
+   "Bump & Grind",
+   "Burger Shot",
+   "Cafe Orquidea",
+   "Chez Lovelie",
+   "La Madre Cafeteria",
+   "Mamma Cita's Cafe - Vice City",
+   "Mamma Cita's Cafe - Vice City 2",
+   "Mariana's Cafeteria",
+   "Marzoli Italian Cafe",
+   "Maximo Grill",
+   "Pizza Pete",
+   "Robusta Coffee",
+   "Rosita's Cuban Cafe",
+   "Safia Restaurant",
+   "Taco Bomb",
+   "Taco Jonudo",
+   "The Sweetie Pie Cafe",
+   "Volcano Coffee Co.",
+   "Yuma Taco"
+  ]
+ },
+ {
+  "path": "Player / Teleport / Places / Car workshops",
+  "count": 24,
+  "items": [
+   "Abandoned Garage",
+   "Buddy's Auto Scrap",
+   "Coastal Auto Care",
+   "Emilio's Auto Center",
+   "FUPO Auto Parts",
+   "Garage",
+   "Janjak's Garage",
+   "Leonida Auto World",
+   "Lowballers Customs",
+   "New Wave Customs",
+   "Nova Auto Repair",
+   "Qwick-Fix Autocare",
+   "Raceway Garage",
+   "Rideout Customs",
+   "Sky Garage",
+   "Status Auto Imports",
+   "Sunrise Autos",
+   "Superior Auto Parts",
+   "Vice Auto Customs",
+   "Victor's Autocare",
+   "Watkins Auto Parts",
+   "WM Boat Repairs",
+   "Wyman's Auto Salvage",
+   "Ziggy's Auto Shop"
+  ]
+ },
+ {
+  "path": "Player / Teleport / Places / Banks",
+  "count": 17,
+  "items": [
+   "Druthers State Bank",
+   "Fleeca Bank - Key Lento",
+   "Fleeca Bank - Ocean Beach",
+   "Fleeca Bank - Ocean Beach 2",
+   "Fleeca Bank - Oldby Island",
+   "Fleeca Bank - Peacock Bay",
+   "Fleeca Bank - Salton",
+   "Fleeca Bank - Tequesta",
+   "Fleeca Bank - Vice City",
+   "Gibson Brothers Bank",
+   "Lombank - Ocean Beach",
+   "Lombank - Ocean Beach 2",
+   "Lombank - Oldby Island",
+   "Lombank - Peacock Bay",
+   "Lombank - Tequesta",
+   "Lombank - Vice City",
+   "Sinfrontera Bank"
+  ]
+ },
+ {
+  "path": "Player / Teleport / Places / Hospitals",
+  "count": 4,
+  "items": [
+   "St. Vitus ICU",
+   "St. Vitus Medical - Penmarch Isle",
+   "St. Vitus Medical - Penmarch Isle 2",
+   "Vice City Hospital"
+  ]
+ },
+ {
+  "path": "Player / Teleport / Places / Clubs",
+  "count": 6,
+  "items": [
+   "Capri Country Club",
+   "Delights Cabaret",
+   "Malibu Club",
+   "Mount Hailes Club",
+   "Shore Club",
+   "Thrillbilly Mud Club"
+  ]
+ },
+ {
+  "path": "Player / Teleport / Places / Cities & areas",
+  "count": 92,
+  "items": [
+   "Abismo Key",
+   "Ambrosia",
+   "Atlantic Island",
+   "Balsero",
+   "Bayside",
+   "Belpoint",
+   "Belville",
+   "Big Pine",
+   "Bluegrass",
+   "Bobcat Key",
+   "Bonanza",
+   "Buckskin Swamp",
+   "Capri",
+   "Casanova Island",
+   "Catalan Island",
+   "Catalan Key",
+   "Corsair Key",
+   "Crosstown",
+   "Crude Islands",
+   "Dalton Island",
+   "Decor District",
+   "Downtown",
+   "Draper Island",
+   "East Lummox County",
+   "Emerald Springs",
+   "Featherstone Islands",
+   "Flamingo Island",
+   "Frampton Islands",
+   "Frogswater",
+   "Gellhorn",
+   "Gloriana Key",
+   "Grassrivers",
+   "Grayson",
+   "Hamlet",
+   "Hyde Island",
+   "Key Lento",
+   "La Perle",
+   "Leaf Links",
+   "Leonida Keys",
+   "Little Cuba",
+   "Little Hardin Island",
+   "Manifest Canyon",
+   "Maroon Key",
+   "Mile Zero Air Station",
+   "Millport",
+   "Moreau",
+   "Mount Kalaga National Park",
+   "North Kelly County",
+   "North Leonard County",
+   "North Mariana County",
+   "Ocean Beach",
+   "Oldby Island",
+   "Panos Plaza",
+   "Peacock Bay",
+   "Peacock Estates",
+   "Pelican Valley",
+   "Penmarch Isle",
+   "Permit Keys",
+   "Port Gellhorn",
+   "Port Vice City",
+   "Rialto Islands",
+   "Riquezas Keys",
+   "Rockridge",
+   "Saint Attaway Islands",
+   "Salton",
+   "Salton Memorial Island",
+   "Sandbars",
+   "Sharktooth Island",
+   "Shoeless Keys",
+   "South Kelly County",
+   "South Leonard County",
+   "South Vice-Dale County",
+   "South West Lummox County",
+   "Southside",
+   "Southwind",
+   "Starfish Island",
+   "Stockyard",
+   "Tequesta",
+   "Tequesta Retreat",
+   "VCIA",
+   "Vespucci Island",
+   "Vice Beach",
+   "Vice City",
+   "Vinewood Beach",
+   "Waning Sands",
+   "Washington Beach",
+   "Washington Island",
+   "Watson Bay",
+   "Waxman Island",
+   "West Vice-Dale County",
+   "Wild Hog Point",
+   "Zephyr Islands"
+  ]
+ },
  {
   "path": "Weapons / Give weapon / Pistols",
   "count": 8,
@@ -3119,15 +3890,6 @@ export const CATALOGS = [
   ]
  },
  {
-  "path": "Vehicles",
-  "count": 3,
-  "items": [
-   "Quick: Zorrusso",
-   "Quick: Annihilator",
-   "Quick: Sanchez"
-  ]
- },
- {
   "path": "Vehicles / Supercars",
   "count": 10,
   "items": [
@@ -3302,8 +4064,9 @@ export const CATALOGS = [
  },
  {
   "path": "Vehicles / Bikes & Cycles",
-  "count": 24,
+  "count": 25,
   "items": [
+   "alvinov1",
    "avarus",
    "blazer4",
    "bmx",
@@ -3332,12 +4095,11 @@ export const CATALOGS = [
  },
  {
   "path": "Vehicles / Helicopters & Planes",
-  "count": 23,
+  "count": 22,
   "items": [
    "annihilator",
    "216cstreamer",
    "airbus",
-   "alvinov1",
    "buzzard",
    "cargobob",
    "dodo",
@@ -3501,6 +4263,58 @@ export const CATALOGS = [
    "wymankitcar",
    "youga2",
    "yougaxl"
+  ]
+ },
+ {
+  "path": "Vehicles / Trains & Trailers",
+  "count": 37,
+  "items": [
+   "freight",
+   "freightcar",
+   "freightgrain",
+   "metrotrain2",
+   "metromule",
+   "train",
+   "traincar2",
+   "tankercar",
+   "airmule",
+   "trailers",
+   "trailersmall",
+   "trailerbox",
+   "trailercar",
+   "trailerfood",
+   "trailerfuel",
+   "trailerjetfuel",
+   "trailergooseneck",
+   "trailerlivestock",
+   "trailermotorbike",
+   "trailersmoker",
+   "trailertip",
+   "trailerboats1",
+   "trailerboats2",
+   "trailerboats3",
+   "trailerboats4",
+   "trailerboats5",
+   "trailerbaggage1",
+   "trailerbaggage2",
+   "trailergenerator",
+   "traileradvert",
+   "traileruld1",
+   "traileruld2",
+   "trailerwyman",
+   "freighttrailer",
+   "quadtrailer",
+   "baletrailer",
+   "graintrailer"
+  ]
+ },
+ {
+  "path": "Vehicles",
+  "count": 3,
+  "items": [
+   "Quick: Zorrusso",
+   "Quick: Annihilator",
+   "Quick: Sanchez"
   ]
  },
  {
@@ -4659,6 +5473,577 @@ export const CATALOGS = [
   ]
  },
  {
+  "path": "World / Open all interiors / Teleport into an interior",
+  "count": 565,
+  "items": [
+   "A Better You",
+   "A&L Surf Mart",
+   "A. C. Refinery",
+   "A. C. Warehouse",
+   "A. W. Condos",
+   "Abandoned Hangar",
+   "Abandoned Shed",
+   "Abandoned Site",
+   "ACPC",
+   "Aguilar Apts",
+   "Aichi",
+   "Ajax Gym",
+   "Albany Hotel",
+   "Aline's Thrift Store",
+   "All That Glitters",
+   "Alpha Gas Station",
+   "Alpha Tower",
+   "Ambrosia Liquors",
+   "Ambrosia Raceway Park",
+   "Andrews Antiques",
+   "Anglin Courthouse",
+   "Annabelle Hotel",
+   "Antiqui-Tease",
+   "Apollo Aggregates",
+   "Aqua Stadium",
+   "Arcadia Towers",
+   "Archipelago Apts",
+   "Ardler House",
+   "Au Courant",
+   "Augie's Accounting",
+   "August Lamar",
+   "Aural Expert",
+   "Aurum Condos",
+   "Autograph Aviation",
+   "Avery Allen & Co.",
+   "Avery Pawn",
+   "Ayoka Jewelers",
+   "B. E. Warehouse",
+   "Badger Data Center",
+   "Badger R&D Office",
+   "Bam1 Condos",
+   "Banner Hotel & Spa",
+   "Bargain World",
+   "Barnacle Beauties",
+   "Barrage Gun Supply",
+   "Basica Living",
+   "BAWSAQ",
+   "Bayou",
+   "Bayside Lofts Condos",
+   "Beach Please",
+   "Beach Rose Apts",
+   "Belville Electronics",
+   "Best Priced Electrics",
+   "Beta Audio",
+   "Bienvenidos",
+   "Biff's Gun Supply",
+   "Big Day Motel",
+   "Big House Storage",
+   "Big Shots",
+   "Billie's Gift Shop",
+   "Black Eagle",
+   "Black Spot Tattoo",
+   "Blanc & Giroux",
+   "Blessed Market",
+   "Blood Sugar Tattoo",
+   "Blue Hamlet",
+   "Boat House",
+   "Break Inn",
+   "Breakwater Yard",
+   "Brian's Marina",
+   "Brilliant Cuts",
+   "Brock's Antiques",
+   "Brooks Boatworks",
+   "Buck's Pawn Shop",
+   "Buddy's Auto Scrap",
+   "Bunch Farms",
+   "Burger Shot",
+   "C. Palms Condos",
+   "C. S. Shipping Co.",
+   "C.H.O. Appliances",
+   "Calder House",
+   "Caliber Jewelry",
+   "Calique",
+   "Caminos Associates",
+   "Camp Moonflower",
+   "Cane Grocery",
+   "Cappo Appliances",
+   "Capri Classic",
+   "Capri Country Club",
+   "Caribbean Cuisine",
+   "Carter Mining Co.",
+   "Casa de Empeno",
+   "Cash Flow Loans",
+   "CBA Independent",
+   "Cecilia's Mansion",
+   "Cell Phone Zone",
+   "Cell Tower",
+   "Cellerica Center",
+   "Chacey's",
+   "Chacey's Counter",
+   "Chatfield Storage",
+   "Chuck's Tackle & Shot",
+   "Clip & Fade",
+   "Coastal Auto Care",
+   "Coastal Souvenirs",
+   "Community Center",
+   "Compass Marine",
+   "Condatis",
+   "Cooper Shipping",
+   "Corked Wine Bank",
+   "Cospace",
+   "Cougar's Cave",
+   "Covgari",
+   "Cpt. O'Malley Marina",
+   "Cpt. Starlings Barber",
+   "Cross My Heart",
+   "Crosstown Cutz",
+   "D. B. Condos",
+   "Dale's Shopwell",
+   "Dam",
+   "Dankworth & Sons",
+   "De'Luge Swimwear",
+   "Delgado & Sons",
+   "Delights Cabaret",
+   "Dept. Of Corrections",
+   "Destroyed Warehouse",
+   "Dirt Merchants",
+   "Discount Liquors",
+   "Dive Supplies",
+   "Dock Coal Co.",
+   "Doigt d'Or",
+   "Dolos Exotic Rental",
+   "Dominion Ink",
+   "Donovan Banks & Co.",
+   "Dorado Pawn Shop",
+   "Down Town Pawn",
+   "Dr Froogal",
+   "Drip Drops",
+   "Driscoll Tower",
+   "Druthers State Bank",
+   "DTH Depot",
+   "Dutch Courage",
+   "Dynamix Fitness",
+   "Eager Beaver",
+   "Easy Electronics",
+   "Edin 99 Dollar Store",
+   "Electric Boulevard",
+   "Electric Fang Tattoo",
+   "Electronick",
+   "Elm Row Treatment",
+   "Emerald",
+   "Emerald Springs Store",
+   "Emilio's Auto Center",
+   "Eris",
+   "Ernesto's Pawn Shop",
+   "Eternity Apts",
+   "Euroform Automotive",
+   "Fabiola's Unisex Salon",
+   "Farmacia Tu Salud",
+   "Farmfix",
+   "Fast Cash",
+   "Fenestra Plaza",
+   "Fircroft Capital",
+   "Fire Station 35",
+   "Fire Station 9",
+   "First Pointe",
+   "Fleeca Bank",
+   "Flip Flop House",
+   "Florence & Co",
+   "Flying Whale",
+   "Food Court",
+   "Frank's Freight",
+   "Frank's Waffles",
+   "Freedom Tattoo",
+   "Fumigation House",
+   "FUPO Auto Parts",
+   "Gabriel Wexler",
+   "Galina Opera House",
+   "Game Horde",
+   "Gellhorn Drive-In",
+   "Gellhorn Outfitters",
+   "Gemini Tower",
+   "Gibson Brothers Bank",
+   "Gifts A GoGo",
+   "Globe Oil",
+   "Globe Oil + Hucks",
+   "Globe Oil + Randy's",
+   "Going Spare",
+   "Goliath Global",
+   "Gran Calidad En Boat Detailing",
+   "Grand Majestic",
+   "Grassrivers Center",
+   "Gray Storage",
+   "Grayson Motel",
+   "Griffin Range",
+   "Grime Fighters",
+   "Guard Station",
+   "Guns Aplenty",
+   "H J Edwards Airport",
+   "H. R. Plastic Surgery",
+   "H. S. Legal Services",
+   "Hair By Clair",
+   "Hamlet Car Wash",
+   "Hamlet Pawn Shop",
+   "Hamlet Pharmacy",
+   "Hamlet Police Dept.",
+   "Hamlet Storage",
+   "Hamlet Thrift",
+   "Hamlet Traders",
+   "Hangar Services Vice",
+   "Hank's Waffles",
+   "Harper Apts",
+   "Harrelson Building",
+   "Harrison Harbor",
+   "Hathaway Apts",
+   "Haymarket",
+   "Heath",
+   "Heathcliff Heights",
+   "High Tide Hotel",
+   "Hog Stars",
+   "Hoopla Construction",
+   "Hornback Farm",
+   "Hotel Sapphire",
+   "Hugo's Quick-Mart",
+   "Hyper Ink",
+   "IAA Black Site",
+   "ICEGEM",
+   "Illegal Campsite",
+   "Immaginazione",
+   "In House",
+   "Infinity Tower",
+   "Inkomplete Tattoo",
+   "International",
+   "Iron & Oak",
+   "Irons Building Supply",
+   "Island Dreams",
+   "J. F. Seaplane Base",
+   "Jack of Hearts",
+   "Jackson Firearms",
+   "Jacob's Tavern",
+   "Janjak's Garage",
+   "Jason's House",
+   "Jet Set Photography",
+   "Jia Luxury Condos",
+   "Jim's Mini Mart",
+   "Joyeria Empenos",
+   "Juice Loose",
+   "Juliet Terrance Apts",
+   "June Import & Export",
+   "Keep Safe Storage",
+   "Kensinger Tower",
+   "Key Lento Canoes & Kayaks",
+   "Key Lento Kahuna",
+   "Key Lento Mini-Mart",
+   "Keyline Painters",
+   "Killtelligence",
+   "Kingfishers Dock",
+   "Kingfishers Shack",
+   "Kingfishers Stilt House",
+   "Kingfishers Trailer",
+   "Kingpin Bowling",
+   "Kirkwood Distribution",
+   "Kowalski",
+   "Krystal Inc Electronics",
+   "Kurt's Barber Shop",
+   "L. S. Hair & Beauty",
+   "La Perle Coin Laundry",
+   "La Villette",
+   "Lado Del Rio Apts",
+   "Lagoon",
+   "Land of Plenty Farms",
+   "Larry's Lagoon",
+   "Layin' Ink",
+   "Ledford Motorcycles",
+   "Legendary Jewelry",
+   "Leonida Auto World",
+   "Leonida Carrier Ltd",
+   "Leonida Customs",
+   "Leonida Point",
+   "Leonida State Prison",
+   "Leonida Truck Stop",
+   "Leroy's",
+   "Levelheaded Co.",
+   "LIC Office",
+   "Limit Tower",
+   "Liquor Store",
+   "Lisandra's Clothing",
+   "Little Cuba Souvenirs",
+   "Lockup",
+   "Lombank",
+   "Los Bollos",
+   "Lost Mines Souvenirs",
+   "Lowballers Customs",
+   "LPL Building",
+   "LPL Substation",
+   "LTD Gas Station",
+   "Lucretia Law Group",
+   "Luxx Apollo Heights",
+   "Luxx Artemis Heights",
+   "M. Station Radar Base",
+   "Maison Estaque",
+   "Manatee Motel",
+   "Marbles",
+   "Marbles Counter",
+   "Marina Building",
+   "Maritime Court",
+   "Marlin Motors",
+   "Marshal's",
+   "Martez Empenos",
+   "Marvin's Marine",
+   "Maven",
+   "McClane Ventilation",
+   "McKittrick Farm",
+   "Megamundo",
+   "Meridian Apts",
+   "MID",
+   "Mile Zero Air Station",
+   "Montana Verde Apts",
+   "Moonstone Boutique",
+   "Mount Hailes Club",
+   "National Coast Guard",
+   "Nauticus Condos",
+   "Neo Paloma Apts",
+   "New Avalon Apts",
+   "New Quay Plaza",
+   "New Shores Apts",
+   "New Wave Customs",
+   "Nifty Threads",
+   "NINE1NINE",
+   "Nova Auto Repair",
+   "Ocala Court",
+   "Ocean Bay Apts",
+   "Ocean Beach Liquor",
+   "Olsen Paper Co.",
+   "One Eyed Willie's",
+   "One Stop Liquor",
+   "Onyx Salon",
+   "Oomph",
+   "Orlov Logistics",
+   "Ozius",
+   "P. B. Luxury Condos",
+   "Palmer Fisheries",
+   "Palmis Liquor",
+   "Paper Boys",
+   "Paradise RV Park",
+   "Paradise Taxi",
+   "Parking Lot",
+   "Parlor Apts",
+   "Paul Fisher & Sons",
+   "Pawn & Gun",
+   "Pawn City",
+   "Pawn Stash",
+   "Payday Loans Store",
+   "Peacock",
+   "Peacock Bay Condos",
+   "Pearl Hair Salon",
+   "Peewees",
+   "Peewees Counter",
+   "Pegassi Residences",
+   "Penny Haus",
+   "Pet Pep Veterinary",
+   "Phil's Ammu-Nation",
+   "Piker Financial Center",
+   "Pizza Pete",
+   "Plush",
+   "Pollo Diablo",
+   "Pollo Diablo Counter",
+   "Poppers Convenience",
+   "Port VC Offices",
+   "Port VC Terminal",
+   "Powell's Construction",
+   "Presidential Bunker",
+   "Prestige Firearms",
+   "Prince Minimarket",
+   "Private Residence",
+   "Promenade Bistro",
+   "Pronto Art",
+   "Psychic Fortune Teller",
+   "Quick Buck",
+   "Quick Buck Loans",
+   "Quick Picks Mini Mart",
+   "Quickscope",
+   "Qwick-Fix Autocare",
+   "R. Willis Jr. Supplies",
+   "Raceway Garage",
+   "Radio Station",
+   "Ramon's Groceries",
+   "Recovery Center",
+   "Redshaw's Store",
+   "Research Facility",
+   "Residential House",
+   "Rewind Video",
+   "Richardson Hunting",
+   "Richardson Jewelry",
+   "Rickie's Tires Co.",
+   "Rico Huxley Hotels",
+   "Rico's Convenience Store",
+   "Ride & Glide",
+   "Rideout Customs",
+   "Righto Cash & Carry",
+   "Rococo Rich",
+   "Rodgers Ranch",
+   "RON Gas Station",
+   "Rosita's Cuban Cafe",
+   "Roval Jewelry",
+   "Royal Bay Marina",
+   "Ruth & Tamar's Market",
+   "S. P. Construction",
+   "Saber Shipping",
+   "Safe Hands Storage",
+   "Sahara",
+   "Sahara Arena",
+   "Salon Belle",
+   "Salon Perez",
+   "Samuel's Carpentry",
+   "San4San Stash House",
+   "Sands Of Time",
+   "Sara's Unisex Salon",
+   "Sarena's Bargain Store",
+   "Schlott Construction",
+   "Sequoia Theater",
+   "Seville Tower",
+   "Shady Grove Mall",
+   "Shiloh Apts",
+   "Ship Shapes",
+   "Shore Club",
+   "ShoreFront",
+   "ShoreFront HQ",
+   "Simply Sound",
+   "Sinfrontera Bank",
+   "Sipster",
+   "Sixth & Harper",
+   "Skala",
+   "Ski Surgeon",
+   "Sky Garage",
+   "Slator Towing Inc",
+   "Slice City",
+   "Sound4Sound",
+   "South Shore Tower",
+   "Southside Storage",
+   "Southside Trap House",
+   "Spire Theatre",
+   "St. Vitus ICU",
+   "St. Vitus Medical",
+   "St. Vitus Treatment",
+   "Starlet Motel",
+   "Stash House",
+   "Status Auto Imports",
+   "Steven Construction",
+   "Stock 305",
+   "Stockyard Speedshop",
+   "Stone Hills Sawmill",
+   "Store n' Bolt",
+   "Suburban",
+   "Sumerian",
+   "Sunlite Motel",
+   "Sunrise Autos",
+   "Sunrise Motel",
+   "Super Friki Inc.",
+   "Superior Auto Parts",
+   "Superprecios! Market",
+   "Tactical Outlet Guns",
+   "Tech Point",
+   "Telegraphe",
+   "Temner Technologies",
+   "Tequesta Guns",
+   "Tequesta Tides",
+   "The Borough Condos",
+   "The Fitz-Gerald",
+   "The Grain of Truth",
+   "The High Life Hotel",
+   "The Inked Mermaid",
+   "The Kimberley Hotel",
+   "The Rusty Anchor",
+   "The Siren's Chest",
+   "The Thirsty Wolf",
+   "The Vault",
+   "Three Sheets Liquor",
+   "Timeless Peculiars",
+   "Tisha-Wocka Market",
+   "Transport Security",
+   "Trawls Deep",
+   "Tropik Haze",
+   "Trotman's",
+   "Tucker's Citrus Farms",
+   "Twa Ponya Tattoo",
+   "Two Wheel Fury Motorsports",
+   "U.S. National Mail",
+   "Ubermacht Dealers",
+   "Uncle Jack's Liquor",
+   "Urban Edge",
+   "Urban Legendz",
+   "V. C. Boat Storage",
+   "V. C. Metro Station",
+   "Valdemar",
+   "Valentin's Cuisine",
+   "VC Heights Apts",
+   "VCIA",
+   "VCIA Allied Air Hangar",
+   "VCIA Concourse E",
+   "VCIA N. Terminal",
+   "VCIA N. Terminal D3",
+   "VCIA N. Terminal D6",
+   "VCIA Walkway",
+   "Velvet Palm Motel",
+   "Venture Apts",
+   "Venus Fitness",
+   "Vetiver Minimarket",
+   "Vice Auto Customs",
+   "Vice City Firearms",
+   "Vice City Gun & Pawn",
+   "Vice City Hall",
+   "Vice City Hospital",
+   "Vice City Oceanarium",
+   "Vice City Pawn",
+   "Vice Civic Center",
+   "Vice Noveltease",
+   "Vice Print",
+   "Vice Re:Designed",
+   "Vice Seven Condos",
+   "Vice Vinyl",
+   "Vice-Dale Police Dept.",
+   "Vice-Dale Water Dept.",
+   "Victor's Autocare",
+   "Victoria Lee Jeweler",
+   "Vista Al Mar Apts",
+   "W. Thacker Manor",
+   "Walker Farm",
+   "Warehouse",
+   "Wash Haus",
+   "Wash House",
+   "Washed Ashore",
+   "Waste Services",
+   "Waste Water Plant",
+   "Wasteland Off-Road",
+   "Water Control Plant",
+   "Waterway Coastal",
+   "Watkins Auto Parts",
+   "Watson Bay Safehouse",
+   "Waves",
+   "We Have Shoes",
+   "Wells Rosa",
+   "Whisler Motorsport",
+   "White Sand Pawn",
+   "Wild Hog Airfield",
+   "Wildland Zoo",
+   "Willie's Service Center",
+   "Wonder Whale",
+   "Woodhatch",
+   "Worn Out Warehouse",
+   "Wyman's Auto Salvage",
+   "Xero Gas + 247",
+   "Xero Gas Station",
+   "XYZ Market",
+   "Y Hotel",
+   "Zak's Liquor",
+   "Zekes Gadgets",
+   "Zenith",
+   "Zenon's Pawn Shop",
+   "Ziggy's Auto Shop",
+   "247",
+   "247 Gas Station",
+   "2853 VCIA Building",
+   "3rd Eye Psychic",
+   "524 Offices"
+  ]
+ },
+ {
   "path": "World / Post effects / Screen effects / Screen effects 1/2",
   "count": 100,
   "items": [
@@ -5219,49 +6604,49 @@ export const RELEASES_FALLBACK = [
   "assets": [
    {
     "digest": "sha256:2634bbd2b9aad345bb0d29eb60c9055bb91d2e46e00a3e3f09a8a362fee7d2b6",
-    "downloads": 0,
+    "downloads": 4,
     "name": "GTM.elf",
     "size": 28522280,
     "url": "https://github.com/APOTHEKKER/GrandTheftMenu/releases/download/v0.8.5/GTM.elf"
    },
    {
     "digest": "sha256:94c59ed7c562acf9b0fcb337ff00677ed5ba90200eb0346d7b8273cfa67c0f33",
-    "downloads": 0,
+    "downloads": 6,
     "name": "GTM_Loader.elf",
     "size": 29153528,
     "url": "https://github.com/APOTHEKKER/GrandTheftMenu/releases/download/v0.8.5/GTM_Loader.elf"
    },
    {
     "digest": "sha256:008f770de2813faad88a48c51906d26d69370a0bd292adbfb632c45501795ede",
-    "downloads": 0,
+    "downloads": 6,
     "name": "GTM_PC_Installer.bat",
     "size": 13410,
     "url": "https://github.com/APOTHEKKER/GrandTheftMenu/releases/download/v0.8.5/GTM_PC_Installer.bat"
    },
    {
     "digest": "sha256:7cc356975c2dbe08b63157ad5146f9435eaf6d2e4df0d59fbad04bb10f7033fa",
-    "downloads": 0,
+    "downloads": 10,
     "name": "GTM_v0.8.5_PC-XBOX.zip",
     "size": 20755032,
     "url": "https://github.com/APOTHEKKER/GrandTheftMenu/releases/download/v0.8.5/GTM_v0.8.5_PC-XBOX.zip"
    },
    {
     "digest": "sha256:cbf3440e629f04595e25aa76da9ca849d625902118c69e8cd424252003ac426f",
-    "downloads": 0,
+    "downloads": 5,
     "name": "GTM_v0.8.5_PS5.zip",
     "size": 40944194,
     "url": "https://github.com/APOTHEKKER/GrandTheftMenu/releases/download/v0.8.5/GTM_v0.8.5_PS5.zip"
    },
    {
     "digest": "sha256:651c5b0a681ea025739cbf6567a2f0ce62a051e17224c746e040096db0e67f4c",
-    "downloads": 0,
+    "downloads": 4,
     "name": "SHA256SUMS.txt",
     "size": 416,
     "url": "https://github.com/APOTHEKKER/GrandTheftMenu/releases/download/v0.8.5/SHA256SUMS.txt"
    }
   ],
   "date": "2026-12-14T12:13:46Z",
-  "name": "GrandTheftMenu v0.8.5 – PS5 & PC (XBOX)",
+  "name": "GTM [v0.8.5] – PS5 & PC (XBOX) (XBOX)",
   "prerelease": false,
   "tag": "v0.8.5",
   "url": "https://github.com/APOTHEKKER/GrandTheftMenu/releases/tag/v0.8.5"
@@ -5270,42 +6655,42 @@ export const RELEASES_FALLBACK = [
   "assets": [
    {
     "digest": "sha256:76c2a4c21d86aeaf9a76fc5aff5ba920bf062575da8422211f675405d83a8213",
-    "downloads": 83,
+    "downloads": 84,
     "name": "GTM.elf",
     "size": 25272408,
     "url": "https://github.com/APOTHEKKER/GrandTheftMenu/releases/download/v0.8.2/GTM.elf"
    },
    {
     "digest": "sha256:67807b875880bd1415f8b3d2b3d2077622d975387ff0f7041b31c74ebb101046",
-    "downloads": 85,
+    "downloads": 86,
     "name": "GTM_Loader.elf",
     "size": 25893112,
     "url": "https://github.com/APOTHEKKER/GrandTheftMenu/releases/download/v0.8.2/GTM_Loader.elf"
    },
    {
     "digest": "sha256:3a0542e1b9d58f8c5530aebdb2e29bf54e3cba4037b68e0008c361d7b494a595",
-    "downloads": 63,
+    "downloads": 66,
     "name": "GTM_PC_Installer.bat",
     "size": 12745,
     "url": "https://github.com/APOTHEKKER/GrandTheftMenu/releases/download/v0.8.2/GTM_PC_Installer.bat"
    },
    {
     "digest": "sha256:1fe17c29ead1f906ff4088b9a91fdac9b10896aac0921f178d05b661238b5a1a",
-    "downloads": 58,
+    "downloads": 59,
     "name": "GTM_v0.8.2_PC-XBOX-host-source.zip",
     "size": 2933503,
     "url": "https://github.com/APOTHEKKER/GrandTheftMenu/releases/download/v0.8.2/GTM_v0.8.2_PC-XBOX-host-source.zip"
    },
    {
     "digest": "sha256:e815036c5691583459a21135cdb01a47fb65345f18bfa4f72c002b73ca2a8a73",
-    "downloads": 1168,
+    "downloads": 1169,
     "name": "GTM_v0.8.2_PC-XBOX.zip",
     "size": 19644682,
     "url": "https://github.com/APOTHEKKER/GrandTheftMenu/releases/download/v0.8.2/GTM_v0.8.2_PC-XBOX.zip"
    },
    {
     "digest": "sha256:2a05d3d85c9cb5c9cf8d32da6e6f2565a1c77e3eaf39c9e08ddef67686f13380",
-    "downloads": 285,
+    "downloads": 288,
     "name": "GTM_v0.8.2_PS5.zip",
     "size": 38448448,
     "url": "https://github.com/APOTHEKKER/GrandTheftMenu/releases/download/v0.8.2/GTM_v0.8.2_PS5.zip"
@@ -5349,28 +6734,28 @@ export const RELEASES_FALLBACK = [
    },
    {
     "digest": "sha256:8793a9507cf6767c4d9e093933ae67e56522677f1ca4b27aade1d037eb58d2d4",
-    "downloads": 74,
+    "downloads": 75,
     "name": "GTM_v0.8.0_PC-XBOX-host-source.zip",
     "size": 1925050,
     "url": "https://github.com/APOTHEKKER/GrandTheftMenu/releases/download/v0.8.0/GTM_v0.8.0_PC-XBOX-host-source.zip"
    },
    {
     "digest": "sha256:ceb69dbb7129cc21da080f338922b4d4da518f760864c04dc46c17eab7ae056a",
-    "downloads": 1742,
+    "downloads": 1760,
     "name": "GTM_v0.8.0_PC-XBOX.zip",
     "size": 19158692,
     "url": "https://github.com/APOTHEKKER/GrandTheftMenu/releases/download/v0.8.0/GTM_v0.8.0_PC-XBOX.zip"
    },
    {
     "digest": "sha256:e5fe5b1fc6da906271a88cb7e0b1e8a27edfbeb5112788497f13b6f8e259154c",
-    "downloads": 491,
+    "downloads": 492,
     "name": "GTM_v0.8.0_PS5.zip",
     "size": 38002785,
     "url": "https://github.com/APOTHEKKER/GrandTheftMenu/releases/download/v0.8.0/GTM_v0.8.0_PS5.zip"
    },
    {
     "digest": "sha256:2b9c5c69e170f7dbf15657a603a19a81dd3a317628af089af16929c77bdcd53b",
-    "downloads": 124,
+    "downloads": 125,
     "name": "SHA256SUMS.txt",
     "size": 517,
     "url": "https://github.com/APOTHEKKER/GrandTheftMenu/releases/download/v0.8.0/SHA256SUMS.txt"
@@ -5444,7 +6829,7 @@ export const RELEASES_FALLBACK = [
   "assets": [
    {
     "digest": "sha256:b5213761eeef63a264842f751e748600672846a7426a243dd45b9f741d1f4470",
-    "downloads": 2394,
+    "downloads": 2397,
     "name": "GTM.elf",
     "size": 24608872,
     "url": "https://github.com/APOTHEKKER/GrandTheftMenu/releases/download/v0.7.0/GTM.elf"

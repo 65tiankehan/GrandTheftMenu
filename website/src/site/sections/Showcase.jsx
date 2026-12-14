@@ -6,7 +6,7 @@ import { PREVIEWS } from '../../menu/menuData.js'
 import { usePlatform } from '../Platform.jsx'
 import { CATALOGS, STATS } from '../content/generated.js'
 import { PC, VICETUNER_PORT, VICETUNER_URL } from '../content/links.js'
-import { useLiveMenu } from '../live/LiveMenu.jsx'
+import { Weather } from './Spotlights.jsx'
 import Section from '../ui/Section.jsx'
 import Reveal, { useInView } from '../ui/Reveal.jsx'
 import CountUp from '../ui/CountUp.jsx'
@@ -34,7 +34,7 @@ function PreviewCard({ car }) {
     <div ref={glow} className="sc-card glass-card has-rim">
       <LightningFrame radius={20} seed={9} speed={6} amplitude={1.6} />
       <div key={car.id} className="sc-card-pic">
-        <img src={`${import.meta.env.BASE_URL}ui/vehicles/${car.img}`} alt={car.title} draggable={false} />
+        <img src={`${import.meta.env.BASE_URL}ui/vehicle-highlights/${car.img}`} alt={car.title} draggable={false} />
       </div>
       <div key={`${car.id}-t`} className="sc-card-body">
         <div className="sc-card-title">{car.title}</div>
@@ -277,7 +277,6 @@ function TunerSpotlight() {
 // --- 4. interface ------------------------------------------------------------------------------------
 function InterfaceSpotlight() {
   const { tx } = useLocale()
-  const { undock, mode } = useLiveMenu()
   const { pc } = usePlatform()
   const cards = pc ? [
     { icon: 'monitor', title: 'Windows', text: PC.runners },
@@ -294,14 +293,7 @@ function InterfaceSpotlight() {
     <div className="sc-ui">
       <Reveal className="sc-ui-head">
         <span className="sc-kicker"><MenuIcon name="star" size={18} /> {tx("The interface")}</span>
-        <h3 className="sc-title">{tx("Try the interactive preview")}</h3>
-        <p className="sc-text">
-          {tx("Explore the menu in the browser without changing anything in your game. Click it, use your keyboard or a controller, or take it with you while you read.")}
-        </p>
-        <button type="button" className="btn btn-primary" onClick={() => (mode === 'docked' ? undock() : window.scrollTo({ top: 0, behavior: 'smooth' }))}>
-          <SiteIcon name="undock" size={18} stroke={2.2} />
-          {mode === 'docked' ? tx("Undock the live menu") : tx("Back to the top")}
-        </button>
+        <h3 className="sc-title">{tx("Keyboard and controller support")}</h3>
       </Reveal>
       <div className="sc-ui-grid">
         {cards.map((c, i) => (
@@ -332,6 +324,7 @@ export default function Showcase() {
       <div className="sc-spots">
         <VehicleSpotlight />
         <ModelSpotlight />
+        <Weather />
         {!pc && <TunerSpotlight />}
       </div>
       <InterfaceSpotlight />

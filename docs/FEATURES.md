@@ -2,15 +2,15 @@
 
 # 📋 All Menu Features
 
-Complete list of every entry in **GrandTheftMenu** (as of **v0.8.2**, 2026-12-13).
+Complete list of every entry in **GrandTheftMenu** (as of **v0.8.5**, 2026-12-14).
 
-**11** categories · **90** pages · **2,656** menu entries · **288** vehicles · **111** weapons · **1,071** characters & animals · **111** missions · **377** visual effects
+**12** categories · **541** pages · **18,825** menu entries · **325** vehicles · **111** weapons · **1,071** characters & animals · **111** missions · **377** visual effects · **15,105** objects · **565** interiors
 
 [⬅️ Back to overview](../README.md) &nbsp;·&nbsp; [Installation](INSTALLATION.md) &nbsp;·&nbsp; [PC version](PC.md) &nbsp;·&nbsp; [Changelog](../CHANGELOG.md)
 
 </div>
 
-> 💻 **PC version:** Player, Weapons, Money, Vehicles, Model Changer, Bodyguards, World and Missions are the same on PC. Patches and Vice Extras are PS5 only; of Info & Display, PC has the menu language. On PC the Vehicle Spawner lists the 287 vehicles of the Xbox build, the super jump goes up to 130 m, and the Model Changer also has *Animal jump* and *Underwater vision*. Details: **[PC.md](PC.md)**
+> 💻 **PC version:** Player, Weapons, Money, Vehicles, Model Changer, Spawn Model, Bodyguards, World and Missions are the same on PC. Patches and Vice Extras are PS5 only; of Info & Display, PC has the menu language (English and Chinese built in). On PC the Vehicle Spawner lists the vehicles of the Xbox build (no Annihilator or Jetmax, plus Voyager) and is a submenu instead of unfolding, and the Model Changer also has *Animal jump* and *Underwater vision*. Details: **[PC.md](PC.md)**
 
 ---
 
@@ -25,14 +25,14 @@ Complete list of every entry in **GrandTheftMenu** (as of **v0.8.2**, 2026-12-13
 - [💰 Money](#-money)
 - [🚗 Vehicles](#-vehicles)
 - [🐾 Model Changer](#-model-changer)
+- [✨ Spawn Model](#-spawn-model)
 - [🛡️ Bodyguards](#-bodyguards)
 - [🌴 World](#-world)
 - [🏁 Missions](#-missions)
 - [🔧 Patches](#-patches)
 - [⭐ Vice Extras](#-vice-extras)
 - [👁️ Info & Display](#-info--display)
-- [📚 Catalogs (vehicles, weapons, characters, effects, missions)](#-catalogs)
-
+- [📚 Catalogs (vehicles, weapons, characters, places, interiors, effects, missions)](#-catalogs)
 
 ## 🧍 Player
 
@@ -43,7 +43,16 @@ Complete list of every entry in **GrandTheftMenu** (as of **v0.8.2**, 2026-12-13
 | **Invisible** | 🔘 Toggle | Your character is not shown any more. |
 | **Low gravity** | 🔘 Toggle | You fall slower and jump further. |
 | **No ragdoll** | 🔘 Toggle | Hits and crashes no longer knock you over. |
-| **Fast run** | 🔘 Toggle | You walk and run faster. |
+| **Fast run** | 🔘 Toggle | You run as fast as set below. |
+| **Run speed %** | 🔢 Value | How fast you run with Fast run, 100 is normal. *(range 100 to 300)* |
+| **Super jump** | 🔘 Toggle | Jumps as high as set below, with a soft landing. |
+| **Jump height** | 🔢 Value | How high the super jump goes, from 2 to 130 metres. *(range 1 to 15)* |
+| **No clip** | 🔘 Toggle | Fly through walls. D-pad right shows the buttons. |
+| **No clip speed** | 🔽 Choice | How fast you fly with no clip.<br>**Options:** Slow \| Normal \| Fast \| Very fast \| Max |
+| **Explosive bullets** | 🔽 Choice | Every shot explodes where it hits. Pick the kind of explosion.<br>**Options:** Off \| Grenade \| Sticky bomb \| Molotov \| Big fire \| Hi-octane \| Car \| Plane \| Petrol pump \| Train \| Tanker \| Truck \| Helicopter \| Boat \| Rocket \| Torpedo \| Dynamite \| Dynamite stack \| Lightning \| Firework \| Gas canister \| Lantern \| Smoke \| Tear gas \| Steam \| Flame jet \| Water jet \| Extinguisher \| Bird crap |
+| **Possess nearest ped (exp)** | ▶️ Action | You control the nearest person. Experimental. |
+| **Possess nearest animal (exp)** | ▶️ Action | You control the nearest animal. Experimental. |
+| **Return to my character** | ▶️ Action | Ends the change, you are yourself again. |
 | **Heal** | ▶️ Action | Fills up your health once. |
 | **Clean player** | ▶️ Action | Removes blood and water from your character. |
 | **Resurrect** | ▶️ Action | Brings your character back to life. |
@@ -62,28 +71,40 @@ Complete list of every entry in **GrandTheftMenu** (as of **v0.8.2**, 2026-12-13
 | **Max combat ability** | ▶️ Action | Sets the fighting skill of your character to the highest level. |
 | **Soak player** | ▶️ Action | Makes your character soaking wet. |
 | **Unlimited stamina** | 🔘 Toggle | You can sprint without getting tired. |
-| **Shoulder swap** | 🔘 Toggle | On foot: D-pad left puts the camera over the other shoulder. After aiming it stays on the side you aimed from. |
+| **Shoulder swap** | 🔘 Toggle | With a firearm drawn: D-pad left puts the camera over the other shoulder. Aiming keeps that side. |
 | **Launch up** | ▶️ Action | Throws your character into the air. |
-| **Abilities & teleport** | 📂 Submenu | Super jump, no clip, explosive bullets and teleports. |
+| **Teleport** | 📂 Submenu | To the waypoint, forward, up or to exact coordinates. |
 
-### Player / Abilities & teleport
+### Player / Teleport
 
 | Feature | Type | Description |
 |---|---|---|
-| **Super jump** | 🔘 Toggle | Jumps as high as set below, with a soft landing. |
-| **Jump height** | 🔢 Value | How high the super jump goes, from 2 to 130 metres. *(range 1 to 15)* |
-| **No clip** | 🔘 Toggle | Fly through walls. D-pad right shows the buttons. |
-| **No clip speed** | 🔽 Choice | How fast you fly with no clip.<br>**Options:** Slow \| Normal \| Fast \| Very fast \| Max |
-| **Explosive bullets** | 🔽 Choice | Every shot explodes where it hits. Pick the kind of explosion.<br>**Options:** Off \| Grenade \| Sticky bomb \| Molotov \| Big fire \| Hi-octane \| Car \| Plane \| Petrol pump \| Train \| Tanker \| Truck \| Helicopter \| Boat \| Rocket \| Torpedo \| Dynamite \| Dynamite stack \| Lightning \| Firework \| Gas canister \| Lantern \| Smoke \| Tear gas \| Steam \| Flame jet \| Water jet \| Extinguisher \| Bird crap |
 | **Teleport to waypoint** | ▶️ Action | Takes you to the waypoint you set on the map. |
 | **Teleport forward 10 m** | ▶️ Action | Moves you 10 metres forward, but not through walls. |
 | **Teleport up 50 m** | ▶️ Action | Moves you 50 metres up into the air. |
-| **Possess nearest ped (exp)** | ▶️ Action | You control the nearest person. Experimental. |
-| **Possess nearest animal (exp)** | ▶️ Action | You control the nearest animal. Experimental. |
-| **Return to my character** | ▶️ Action | Ends the change, you are yourself again. |
+| **Places** | 📂 Submenu | Shops, police stations, homes and areas by name. |
 | **Coordinates** | 📂 Submenu | Teleport to exact coordinates and save places. |
 
-### Player / Abilities & teleport / Coordinates
+### Player / Teleport / Places
+
+| Feature | Type | Description |
+|---|---|---|
+| **Homes & safehouses** | 📂 Submenu | Jason's house, the safehouses and other homes. |
+| **Police stations** | 📂 Submenu | Police stations, highway patrol and the prison. |
+| **Gun & pawn shops** | 📂 Submenu | Gun shops, shooting ranges and pawn shops. |
+| **Barbers & salons** | 📂 Submenu | Barber shops and hair salons. |
+| **Clothing shops** | 📂 Submenu | Clothes, shoes and thrift stores. |
+| **Jewelers** | 📂 Submenu | Jewelry stores. |
+| **Tattoo shops** | 📂 Submenu | Tattoo parlours. |
+| **Gas stations & shops** | 📂 Submenu | Gas stations and their shops. |
+| **Food & bars** | 📂 Submenu | Cafes, diners, restaurants and bars. |
+| **Car workshops** | 📂 Submenu | Repair shops, customs and scrap yards. |
+| **Banks** | 📂 Submenu | Bank branches. |
+| **Hospitals** | 📂 Submenu | Hospitals and clinics. |
+| **Clubs** | 📂 Submenu | Night clubs and country clubs. |
+| **Cities & areas** | 📂 Submenu | Cities, neighborhoods and regions of Leonida. |
+
+### Player / Teleport / Coordinates
 
 | Feature | Type | Description |
 |---|---|---|
@@ -133,16 +154,18 @@ Complete list of every entry in **GrandTheftMenu** (as of **v0.8.2**, 2026-12-13
 
 | Feature | Type | Description |
 |---|---|---|
-| **Cash +$1K** | ▶️ Action | Adds $1,000 to your wallet. It holds $20,000 at most. |
-| **Cash +$10K** | ▶️ Action | Adds $10,000 to your wallet. It holds $20,000 at most. |
-| **Cash +$100K** | ▶️ Action | Fills up your wallet. It holds $20,000 at most. |
-| **Cash +$1M** | ▶️ Action | Fills up your wallet. It holds $20,000 at most. |
-| **Cash +$10M** | ▶️ Action | Fills up your wallet. It holds $20,000 at most. |
-| **Bank +$1K** | ▶️ Action | Adds $1,000 to your bank account, up to its limit. |
-| **Bank +$10K** | ▶️ Action | Adds $10,000 to your bank account, up to its limit. |
-| **Bank +$100K** | ▶️ Action | Adds $100,000 to your bank account, up to its limit. |
-| **Bank +$1M** | ▶️ Action | Adds $1 million to your bank account, up to its limit. |
-| **Bank +$10M** | ▶️ Action | Fills up your bank account, up to its limit. |
+| **Cash +$1K** | ▶️ Action | Puts $1,000 into your wallet, even if you have none yet. It holds $20,000 at most. |
+| **Cash +$5K** | ▶️ Action | Puts $5,000 into your wallet. It holds $20,000 at most. |
+| **Fill wallet** | ▶️ Action | Fills your wallet up to $20,000. |
+| **Bank +$1K** | ▶️ Action | Pays $1,000 into your bank account. Opens the account or raises its limit when needed. |
+| **Bank +$10K** | ▶️ Action | Pays $10,000 into your bank account. Opens the account or raises its limit when needed. |
+| **Bank +$100K** | ▶️ Action | Pays $100,000 into your bank account. Opens the account or raises its limit when needed. |
+| **Bank +$1M** | ▶️ Action | Pays $1 million into your bank account. The game's highest limit is $2 million. |
+| **Open bank account** | ▶️ Action | Opens the bank account and unlocks all its limits. |
+| **Stash +$1K** | ▶️ Action | Puts $1,000 into the stash in your safehouse. |
+| **Stash +$10K** | ▶️ Action | Puts $10,000 into the stash in your safehouse. |
+| **Stash +$100K** | ▶️ Action | Puts $100,000 into the stash in your safehouse. |
+| **Stash +$1M** | ▶️ Action | Puts $1 million into the stash in your safehouse. |
 
 ## 🚗 Vehicles
 
@@ -162,6 +185,7 @@ Complete list of every entry in **GrandTheftMenu** (as of **v0.8.2**, 2026-12-13
 | **Police & Service** | 📂 Submenu | Police cars with light bar and siren, also coast guard, army and taxis. |
 | **Emergency & Military** | 📂 Submenu | Fire brigade, ambulance, army and armoured vans. |
 | **Commercial & Utility** | 📂 Submenu | Trucks, vans and work vehicles. |
+| **Trains & Trailers** | 📂 Submenu | Train cars and trailers. Some may not drive or not appear. |
 | **Repair vehicle** | ▶️ Action | Repairs all damage. |
 | **Engine on** | ▶️ Action | Starts the engine. |
 | **Lock doors** | ▶️ Action | Nobody else can get in. |
@@ -258,13 +282,46 @@ Complete list of every entry in **GrandTheftMenu** (as of **v0.8.2**, 2026-12-13
 | **Take prisoners away** | ▶️ Action | Your prisoners are taken away and disappear. |
 | **Release prisoners** | ▶️ Action | Takes the handcuffs off and lets everybody go. |
 
+## ✨ Spawn Model
+
+| Feature | Type | Description |
+|---|---|---|
+| **Vehicles** | 📂 Submenu | The vehicle spawner. |
+| **People & animals** | 📂 Submenu | Every person and animal of the game, sorted like the Model Changer. |
+| **Objects** | 📂 Submenu | Every object of the game, sorted by kind: gas tanks, safes, vault gear, ramps and more. |
+| **Delete spawned models** | ▶️ Action | Removes the people, animals and objects you spawned here. |
+
+> *Vehicles* (PC: *Vehicle Spawner*) is the same spawner as under **Vehicles**; *People & animals* has the same lists as the **Model Changer**.
+
+### Spawn Model / Objects
+
+| Feature | Type | Description |
+|---|---|---|
+| **Popular objects** | 📂 Submenu | 88 objects. |
+| **Containers & junk** | 📂 Submenu | 1,177 objects. |
+| **Money, drugs & weapons** | 📂 Submenu | 589 objects. |
+| **Construction & industry** | 📂 Submenu | 545 objects. |
+| **Furniture** | 📂 Submenu | 1,024 objects. |
+| **Electronics** | 📂 Submenu | 405 objects. |
+| **Food & drink** | 📂 Submenu | 1,332 objects. |
+| **Lights** | 📂 Submenu | 627 objects. |
+| **Signs & flags** | 📂 Submenu | 1,095 objects. |
+| **Barriers & traffic** | 📂 Submenu | 201 objects. |
+| **Ramps & stunts** | 📂 Submenu | 121 objects. |
+| **Fences, walls & gates** | 📂 Submenu | 1,134 objects. |
+| **Doors & windows** | 📂 Submenu | 495 objects. |
+| **Water, beach & boats** | 📂 Submenu | 219 objects. |
+| **Sports & leisure** | 📂 Submenu | 216 objects. |
+| **Trees & plants** | 📂 Submenu | 1,523 objects. |
+| **Everything else** | 📂 Submenu | 4,314 objects. |
+
 ## 🛡️ Bodyguards
 
 | Feature | Type | Description |
 |---|---|---|
 | **Count** | 🔢 Value | How many bodyguards come, 7 at most. *(range 1 to 7)* |
-| **Model** | 🔽 Choice | Who your bodyguards are. *(with preview)*<br>**Options:** Armored SWAT \| Coast guard \| Coast guard tac \| Coast guard F \| Security \| Security F \| LPL security \| Priv security \| Bodyguard \| Penthouse sec \| Dirty cop \| Dirty cop 2 \| Dirty cop F \| Guardia \| Guardia F \| Cartel |
-| **Weapon** | 🔽 Choice | The weapon your bodyguards carry. *(with preview)*<br>**Options:** None \| Girardi ES9 \| AdB PD-90 \| Moreland 850 \| Duke 556 \| Kozlov KZ-59 \| AdB M350 |
+| **Model** | 🔽 Choice | Who your bodyguards are.<br>**Options:** Armored SWAT \| Coast guard \| Coast guard tac \| Coast guard F \| Security \| Security F \| LPL security \| Priv security \| Bodyguard \| Penthouse sec \| Dirty cop \| Dirty cop 2 \| Dirty cop F \| Guardia \| Guardia F \| Cartel |
+| **Weapon** | 🔽 Choice | The weapon your bodyguards carry.<br>**Options:** None \| Girardi ES9 \| AdB PD-90 \| Moreland 850 \| Duke 556 \| Kozlov KZ-59 \| AdB M350 |
 | **Invincible** | 🔘 Toggle | Your bodyguards cannot be hurt. |
 | **Defend me** | 🔘 Toggle | They fight whoever attacks you or whom you attack: fists against fists, guns once he draws one. |
 | **Can attack bodyguards** | 🔘 Toggle | You can attack your own bodyguards. Turn Invincible off to hurt them. |
@@ -285,6 +342,7 @@ Complete list of every entry in **GrandTheftMenu** (as of **v0.8.2**, 2026-12-13
 | **Police range (m)** | 🔢 Value | Up to which distance police is shown on map and minimap. *(range 50 to 1000)* |
 | **Weather** | 📂 Submenu | Change the weather and keep it. |
 | **Time** | 📂 Submenu | Set or stop the time of day. |
+| **Open all interiors** | 📂 Submenu | Go anywhere: closed places, locked doors, weapons indoors, teleports into interiors. |
 | **Traffic** | 📂 Submenu | How many cars are on the road. |
 | **Post effects** | 📂 Submenu | Colour filters, screen effects and fog. |
 | **Time scale %** | 🔢 Value | Slow motion: 100 is normal speed. *(range 10 to 100)* |
@@ -333,6 +391,16 @@ Complete list of every entry in **GrandTheftMenu** (as of **v0.8.2**, 2026-12-13
 | **-1 hour** | ▶️ Action | Moves the clock one hour back. |
 | **Freeze time** | 🔘 Toggle | The clock stands still. |
 
+### World / Open all interiors
+
+| Feature | Type | Description |
+|---|---|---|
+| **Open all interiors** | 🔘 Toggle | Go anywhere: closed places, locked doors, weapons indoors, teleports into interiors. |
+| **Unlock story places** | 🔘 Toggle | Clears the story's closed flag on 633 places. Use a separate save while it is on. |
+| **Unlock doors** | 🔘 Toggle | Locked doors near you open as you walk up to them. |
+| **Weapons indoors** | 🔘 Toggle | Weapons stay usable in clubs and safe places. |
+| **Teleport into an interior** | 📂 Submenu | 565 named interiors, A to Z. Works with the switch off too. |
+
 ### World / Traffic
 
 | Feature | Type | Description |
@@ -368,7 +436,7 @@ Complete list of every entry in **GrandTheftMenu** (as of **v0.8.2**, 2026-12-13
 
 | Feature | Type | Description |
 |---|---|---|
-| **Status: idle** | ▶️ Action | \| Shows what the mission replay is doing. |
+| **Status: idle** | ▶️ Action | Shows what the mission replay is doing. |
 | **Restore replayed mission** | ▶️ Action | Puts the story back to how it was before the replay. |
 | **Chapter 1** | 📂 Submenu | Missions of chapter 1. |
 | **Chapter 2** | 📂 Submenu | Missions of chapter 2. |
@@ -451,6 +519,9 @@ Complete list of every entry in **GrandTheftMenu** (as of **v0.8.2**, 2026-12-13
 |---|---|---|
 | **Warp Into Vehicle** | 🔘 Toggle | You sit in the new vehicle right away. |
 | **Delete Previous Vehicle** | 🔘 Toggle | Removes the last spawned vehicle when a new one comes. |
+| **Quick: Zorrusso** | ▶️ Action | Spawns the Zorrusso next to you. |
+| **Quick: Annihilator** | ▶️ Action | Spawns the Annihilator next to you. |
+| **Quick: Sanchez** | ▶️ Action | Spawns the Sanchez next to you. |
 | **Supercars** | 📂 Submenu | The fastest cars. |
 | **Sports** | 📂 Submenu | Sports gear, and sports cars in the spawner. |
 | **Muscle** | 📂 Submenu | American muscle cars. |
@@ -462,6 +533,7 @@ Complete list of every entry in **GrandTheftMenu** (as of **v0.8.2**, 2026-12-13
 | **Police & Service** | 📂 Submenu | Police cars with light bar and siren, also coast guard, army and taxis. |
 | **Emergency & Military** | 📂 Submenu | Fire brigade, ambulance, army and armoured vans. |
 | **Commercial & Utility** | 📂 Submenu | Trucks, vans and work vehicles. |
+| **Trains & Trailers** | 📂 Submenu | Train cars and trailers. Some may not drive or not appear. |
 
 ### Vice Extras / World & Weather
 
@@ -471,7 +543,7 @@ Complete list of every entry in **GrandTheftMenu** (as of **v0.8.2**, 2026-12-13
 | **Freeze Weather** | 🔘 Toggle | The weather no longer changes. This setting is saved. |
 | **Set Clock Hour (0-23)** | 🔢 Value | Sets the hour of the day. *(range 0 to 23)* |
 | **Freeze Time** | 🔘 Toggle | The clock stands still. This setting is saved. |
-| **Weather** | ℹ️ Info | \| The weather right now and the time of day. |
+| **Weather** | ℹ️ Info | \\| The weather right now and the time of day. |
 | **Rain / Snow** | ℹ️ Info | How strong rain and snow are right now. |
 
 ## 👁️ Info & Display
@@ -483,14 +555,14 @@ Complete list of every entry in **GrandTheftMenu** (as of **v0.8.2**, 2026-12-13
 | **Default menu buttons** | ▶️ Action | Back to L3 + R3 + L1 + R1 for opening and closing the menu. |
 | **Language** | 🔽 Choice | Language of this menu. Left and right switch it. |
 | **Refresh languages** | ▶️ Action | Looks for language files in /data/GTM/languages again. |
-| **Display Mode** | 🔽 Choice | Colours of this menu. Auto follows the HDR setting of the game. |
-| **Menu Size** | 🔽 Choice | Auto follows the game's picture size, Large is the usual size, Small half of it. |
-| **Menu Position** | 🔽 Choice | Left or right edge of the screen. |
+| **Display Mode** | 🔽 Choice | Colours of this menu. Auto follows the HDR setting of the game.<br>**Options:** Auto \| HDR10 \| SDR-RGBA \| SDR-BGRA |
+| **Menu Size** | 🔽 Choice | Auto follows the game's picture size, Large is the usual size, Small half of it.<br>**Options:** Auto \| Large \| Small |
+| **Menu Position** | 🔽 Choice | Left or right edge of the screen.<br>**Options:** Left \| Right |
 | **FPS Counter** | 🔘 Toggle | Shows the frames per second while the menu is closed. |
 | **FPS Position X** | 🔢 Value | Moves the FPS counter left or right. *(range 0 to 29)* |
 | **FPS Position Y** | 🔢 Value | Moves the FPS counter up or down. *(range 0 to 15)* |
-| **FPS Size** | 🔽 Choice | Size of the FPS counter. |
-| **FPS Style** | 🔽 Choice | Box with background, or just the number. |
+| **FPS Size** | 🔽 Choice | Size of the FPS counter.<br>**Options:** Small \| Medium \| Large |
+| **FPS Style** | 🔽 Choice | Box with background, or just the number.<br>**Options:** Box \| Number |
 | **Title** | ℹ️ Info | Game and version this menu is made for. |
 | **Ped** | ℹ️ Info | Memory address of your character, for troubleshooting. |
 | **Veh** | ℹ️ Info | Memory address of your vehicle, for troubleshooting. |
@@ -502,6 +574,104 @@ Complete list of every entry in **GrandTheftMenu** (as of **v0.8.2**, 2026-12-13
 ## 📚 Catalogs
 
 Everything you can spawn, equip or switch on straight from the menu. Click to expand.
+
+<details>
+<summary><b>Player / Teleport / Places / Homes & safehouses</b> (10)</summary>
+
+Boat House · Brian's Marina · Jason's House · Kingfishers Stilt House · Raul's Houseboat · San4San Stash House · Southside Trap House · Stash House · Watson Bay Safehouse - Shoeless Keys · Watson Bay Safehouse - Watson Bay
+
+</details>
+
+<details>
+<summary><b>Player / Teleport / Places / Police stations</b> (8)</summary>
+
+Dept. Of Corrections · Hamlet Police Dept. · Highway Patrol · Leonida State Prison - South Kelly County · Leonida State Prison - South Kelly County 2 · Leonida State Prison - South Kelly County 3 · Vice City Police Department · Vice-Dale Police Dept.
+
+</details>
+
+<details>
+<summary><b>Player / Teleport / Places / Gun & pawn shops</b> (26)</summary>
+
+Avery Pawn · Barrage Gun Supply · Biff's Gun Supply · Buck's Pawn Shop · Chuck's Tackle & Shot · Dorado Pawn Shop · Down Town Pawn · Ernesto's Pawn Shop · Griffin Range · Guns Aplenty · Hamlet Pawn Shop · Jackson Firearms · Pawn & Gun - Crosstown · Pawn & Gun - Port Gellhorn · Pawn City · Pawn Stash · Phil's Ammu-Nation · Prestige Firearms · Rodgers Ranch · Tactical Outlet Guns · Tequesta Guns · Vice City Firearms · Vice City Gun & Pawn · Vice City Pawn · White Sand Pawn · Zenon's Pawn Shop
+
+</details>
+
+<details>
+<summary><b>Player / Teleport / Places / Barbers & salons</b> (12)</summary>
+
+Brilliant Cuts · Cpt. Starlings Barber · Crosstown Cutz · Fabiola's Unisex Salon · Hair By Clair · Kurt's Barber Shop · L. S. Hair & Beauty · Onyx Salon · Pearl Hair Salon · Salon Belle · Salon Perez · Sara's Unisex Salon
+
+</details>
+
+<details>
+<summary><b>Player / Teleport / Places / Clothing shops</b> (9)</summary>
+
+Aline's Thrift Store · De'Luge Swimwear · Gellhorn Outfitters · Hamlet Thrift · Lisandra's Clothing · Moonstone Boutique · Suburban · We Have Shoes - Downtown · We Have Shoes - Port Gellhorn
+
+</details>
+
+<details>
+<summary><b>Player / Teleport / Places / Jewelers</b> (7)</summary>
+
+Ayoka Jewelers · Caliber Jewelry · Donovan Banks & Co. · Legendary Jewelry · Richardson Jewelry · Roval Jewelry · Victoria Lee Jeweler
+
+</details>
+
+<details>
+<summary><b>Player / Teleport / Places / Tattoo shops</b> (9)</summary>
+
+Black Spot Tattoo · Blood Sugar Tattoo · Dominion Ink · Electric Fang Tattoo · Freedom Tattoo · Hyper Ink · Inkomplete Tattoo · Layin' Ink · Twa Ponya Tattoo
+
+</details>
+
+<details>
+<summary><b>Player / Teleport / Places / Gas stations & shops</b> (50)</summary>
+
+247 - Little Cuba · 247 - Mount Kalaga National Park · 247 - Ocean Beach · 247 - Port Gellhorn · 247 - Shoeless Keys · 247 - South Leonard County · 247 - South Vice-Dale County · 247 - Stockyard · 247 - Waning Sands · 247 - West Vice-Dale County · 247 Gas Station - Emerald Springs · 247 Gas Station - Millport · Alpha Gas Station - Belville · Alpha Gas Station - Frogswater · Arrow Gasoline · Gas & General Store · Globe Oil + Hucks · Globe Oil + Randy's · Globe Oil - Crosstown · Globe Oil - Hamlet · Hugo's Quick-Mart · LTD Gas Station - Capri · LTD Gas Station - Hamlet · LTD Gas Station - Ocean Beach · RON Gas Station - Balsero · RON Gas Station - Balsero 2 · RON Gas Station - Decor District · RON Gas Station - Little Cuba · RON Gas Station - Oldby Island · RON Gas Station - Salton · RON Gas Station - Southside · Xero Gas + 247 · Xero Gas Station - Ambrosia · Xero Gas Station - Bobcat Key · Xero Gas Station - Buckskin Swamp · Xero Gas Station - Buckskin Swamp 2 · Xero Gas Station - Capri · Xero Gas Station - Crosstown · Xero Gas Station - Crude Islands · Xero Gas Station - Grassrivers · Xero Gas Station - Millport · Xero Gas Station - Rockridge · Xero Gas Station - Salton · Xero Gas Station - South Kelly County · Xero Gas Station - South Leonard County · Xero Gas Station - Southside · Xero Gas Station - Southwind · Xero Gas Station - Stockyard · Xero Gas Station - Tequesta · Xero Gas Station - Vinewood Beach
+
+</details>
+
+<details>
+<summary><b>Player / Teleport / Places / Food & bars</b> (23)</summary>
+
+Aleja's Cafe · Black Bear Cafe · Blend Coffee · Brewtiful Coffee Co · Bump & Grind · Burger Shot · Cafe Orquidea · Chez Lovelie · La Madre Cafeteria · Mamma Cita's Cafe - Vice City · Mamma Cita's Cafe - Vice City 2 · Mariana's Cafeteria · Marzoli Italian Cafe · Maximo Grill · Pizza Pete · Robusta Coffee · Rosita's Cuban Cafe · Safia Restaurant · Taco Bomb · Taco Jonudo · The Sweetie Pie Cafe · Volcano Coffee Co. · Yuma Taco
+
+</details>
+
+<details>
+<summary><b>Player / Teleport / Places / Car workshops</b> (24)</summary>
+
+Abandoned Garage · Buddy's Auto Scrap · Coastal Auto Care · Emilio's Auto Center · FUPO Auto Parts · Garage · Janjak's Garage · Leonida Auto World · Lowballers Customs · New Wave Customs · Nova Auto Repair · Qwick-Fix Autocare · Raceway Garage · Rideout Customs · Sky Garage · Status Auto Imports · Sunrise Autos · Superior Auto Parts · Vice Auto Customs · Victor's Autocare · Watkins Auto Parts · WM Boat Repairs · Wyman's Auto Salvage · Ziggy's Auto Shop
+
+</details>
+
+<details>
+<summary><b>Player / Teleport / Places / Banks</b> (17)</summary>
+
+Druthers State Bank · Fleeca Bank - Key Lento · Fleeca Bank - Ocean Beach · Fleeca Bank - Ocean Beach 2 · Fleeca Bank - Oldby Island · Fleeca Bank - Peacock Bay · Fleeca Bank - Salton · Fleeca Bank - Tequesta · Fleeca Bank - Vice City · Gibson Brothers Bank · Lombank - Ocean Beach · Lombank - Ocean Beach 2 · Lombank - Oldby Island · Lombank - Peacock Bay · Lombank - Tequesta · Lombank - Vice City · Sinfrontera Bank
+
+</details>
+
+<details>
+<summary><b>Player / Teleport / Places / Hospitals</b> (4)</summary>
+
+St. Vitus ICU · St. Vitus Medical - Penmarch Isle · St. Vitus Medical - Penmarch Isle 2 · Vice City Hospital
+
+</details>
+
+<details>
+<summary><b>Player / Teleport / Places / Clubs</b> (6)</summary>
+
+Capri Country Club · Delights Cabaret · Malibu Club · Mount Hailes Club · Shore Club · Thrillbilly Mud Club
+
+</details>
+
+<details>
+<summary><b>Player / Teleport / Places / Cities & areas</b> (92)</summary>
+
+Abismo Key · Ambrosia · Atlantic Island · Balsero · Bayside · Belpoint · Belville · Big Pine · Bluegrass · Bobcat Key · Bonanza · Buckskin Swamp · Capri · Casanova Island · Catalan Island · Catalan Key · Corsair Key · Crosstown · Crude Islands · Dalton Island · Decor District · Downtown · Draper Island · East Lummox County · Emerald Springs · Featherstone Islands · Flamingo Island · Frampton Islands · Frogswater · Gellhorn · Gloriana Key · Grassrivers · Grayson · Hamlet · Hyde Island · Key Lento · La Perle · Leaf Links · Leonida Keys · Little Cuba · Little Hardin Island · Manifest Canyon · Maroon Key · Mile Zero Air Station · Millport · Moreau · Mount Kalaga National Park · North Kelly County · North Leonard County · North Mariana County · Ocean Beach · Oldby Island · Panos Plaza · Peacock Bay · Peacock Estates · Pelican Valley · Penmarch Isle · Permit Keys · Port Gellhorn · Port Vice City · Rialto Islands · Riquezas Keys · Rockridge · Saint Attaway Islands · Salton · Salton Memorial Island · Sandbars · Sharktooth Island · Shoeless Keys · South Kelly County · South Leonard County · South Vice-Dale County · South West Lummox County · Southside · Southwind · Starfish Island · Stockyard · Tequesta · Tequesta Retreat · VCIA · Vespucci Island · Vice Beach · Vice City · Vinewood Beach · Waning Sands · Washington Beach · Washington Island · Watson Bay · Waxman Island · West Vice-Dale County · Wild Hog Point · Zephyr Islands
+
+</details>
 
 <details>
 <summary><b>Weapons / Give weapon / Pistols</b> (8)</summary>
@@ -595,13 +765,6 @@ LoadOut · loadout_default · Loadout 0x8DB35C42 · Loadout 0xADBC0C67 · fists_
 </details>
 
 <details>
-<summary><b>Vehicles</b> (3)</summary>
-
-Quick: Zorrusso · Quick: Annihilator · Quick: Sanchez
-
-</details>
-
-<details>
 <summary><b>Vehicles / Supercars</b> (10)</summary>
 
 Cheetah2 · eboost · emerus · furia · Infernus2 · italirsx · ragno · tempesta · thrax · zorrusso
@@ -637,16 +800,16 @@ Animus · Asterope2 · ChavosXS · declasse500 · devanity · emperor · erode �
 </details>
 
 <details>
-<summary><b>Vehicles / Bikes & Cycles</b> (24)</summary>
+<summary><b>Vehicles / Bikes & Cycles</b> (25)</summary>
 
-avarus · blazer4 · bmx · carbonrs · cliffhanger · cruiser · double · dzy200 · DZY80 · enduro · esskey · fcr · lectro · lombike · manchez · mobilityscooter · nightblade2 · Pulsebike · sanchez · scorcher · sfb1000 · sovereign107 · tribike · zombieb
+alvinov1 · avarus · blazer4 · bmx · carbonrs · cliffhanger · cruiser · double · dzy200 · DZY80 · enduro · esskey · fcr · lectro · lombike · manchez · mobilityscooter · nightblade2 · Pulsebike · sanchez · scorcher · sfb1000 · sovereign107 · tribike · zombieb
 
 </details>
 
 <details>
-<summary><b>Vehicles / Helicopters & Planes</b> (23)</summary>
+<summary><b>Vehicles / Helicopters & Planes</b> (22)</summary>
 
-annihilator · 216cstreamer · airbus · alvinov1 · buzzard · cargobob · dodo · duster · duster2 · jet · jet2 · lazer · mallard · mammatus · maverick · nimbus · polmav · seasparrow · shamal · supervolito · swift · valkyrie · volatus
+annihilator · 216cstreamer · airbus · buzzard · cargobob · dodo · duster · duster2 · jet · jet2 · lazer · mallard · mammatus · maverick · nimbus · polmav · seasparrow · shamal · supervolito · swift · valkyrie · volatus
 
 </details>
 
@@ -675,6 +838,20 @@ ambulance · AMBULANCE2 · APC · brigade · firetruk2 · RHINO · riot · stani
 <summary><b>Vehicles / Commercial & Utility</b> (55)</summary>
 
 airtug · aphid · Arcturus · BENSON · biff · Blast · Bogan · boxville · BULLDOZER · burrito · bus2 · bus2_dmg · bus2_frag · caddy · caddy2 · coach · crake · crane · crusher · digger · dump · Forklift · furrowTC2350 · ganado · golfcarthotrod · GUARDIANTX2 · hauler · journey · mb210 · moocher · mule · nimbe · packer · phantom3 · reclaimer · reclaimerclassic · rentalbus · ridgway · ripley · rubble · rumpo · shifter · shuttle · SPEEDO · spritz · taco · telehandler · tiptruck · towtruck · tractor2 · wastelander · wheelchair · wymankitcar · youga2 · yougaxl
+
+</details>
+
+<details>
+<summary><b>Vehicles / Trains & Trailers</b> (37)</summary>
+
+freight · freightcar · freightgrain · metrotrain2 · metromule · train · traincar2 · tankercar · airmule · trailers · trailersmall · trailerbox · trailercar · trailerfood · trailerfuel · trailerjetfuel · trailergooseneck · trailerlivestock · trailermotorbike · trailersmoker · trailertip · trailerboats1 · trailerboats2 · trailerboats3 · trailerboats4 · trailerboats5 · trailerbaggage1 · trailerbaggage2 · trailergenerator · traileradvert · traileruld1 · traileruld2 · trailerwyman · freighttrailer · quadtrailer · baletrailer · graintrailer
+
+</details>
+
+<details>
+<summary><b>Vehicles</b> (3)</summary>
+
+Quick: Zorrusso · Quick: Annihilator · Quick: Sanchez
 
 </details>
 
@@ -737,7 +914,7 @@ Kent Paul · Kenton Rees · Kevin Kueh · Kordell Grant · Lexy Campbell · Liz 
 <details>
 <summary><b>Model Changer / Street people</b> (47)</summary>
 
-Clb Meet F 00 · Clb Meet M 00 · Clb Meet M 01 · Clb Party F 00 · Clb Party M 00 · Clb Party M 01 · Clb Party M 02 · Clb Tower F 00 · Clb Tower F 01 · Clb Tower F 02 · Clb Tower M 00 · Clb Tower M 01 · Clb Tower M 02 · Clb Tower M 03 · F X Aa Activewear Casual Mixed Low 00 · F X Aa Activewear Casual Mixed Mid 00 · F X Aa Activewear Sport Mixed Mid 00 · F X Aa Genpoppoorrural Mixed Mixed Low · F X Aa Genpoppoorrural Mixed Mixed Low · F X Aa Genpoppoorrural Mixed Mixed Low · F X Aa Trailerpark Mixed Mixed Low 00 · F X Aa Urbanredneck Mixed Mixed Mid 00 · F X Aa Vagrant Mixed Mixed Low 00 · Int Plnsh F 00 · Int Plnsh M 00 · Int Plnsh M 01 · Int Plnsh M 02 · M M Fap 00 · M M Fap 01 · M M Fap 02 · M M Finalchapter 00 · M M Finalchapter Grd 00 · M M Finalchapter Ldr 00 · M M Koltandassoc 00 · M M Koltandassoc Grd 00 · M M Koltandassoc Ldr 00 · M X Aa Activewear Casual Mixed Low 00 · M X Aa Activewear Casual Mixed Mid 00 · M X Aa Activewear Sport Mixed Mid 00 · M X Aa Coastguardtacticallight 00 · M X Aa Emt 00 · M X Aa Ltf 00 · M X Aa Trailerpark Mixed Mixed Low 00 · M X Aa Urbanredneck Mixed Mixed Mid 00 · M X Aa Vagrant Mixed Mixed Low 00 · M X Aa Vicecityphony Mixed Mixed Mid 00 · M X Aa Vicecityphony Sports Mixed Mid 0
+Clb Meet F 00 · Clb Meet M 00 · Clb Meet M 01 · Clb Party F 00 · Clb Party M 00 · Clb Party M 01 · Clb Party M 02 · Clb Tower F 00 · Clb Tower F 01 · Clb Tower F 02 · Clb Tower M 00 · Clb Tower M 01 · Clb Tower M 02 · Clb Tower M 03 · F X Aa Activewear Casual Mixed Low 00 · F X Aa Activewear Casual Mixed Mid 00 · F X Aa Activewear Sport Mixed Mid 00 · F X Aa Genpoppoorrural Mixed Mixed Low  · F X Aa Genpoppoorrural Mixed Mixed Low  · F X Aa Genpoppoorrural Mixed Mixed Low  · F X Aa Trailerpark Mixed Mixed Low 00 · F X Aa Urbanredneck Mixed Mixed Mid 00 · F X Aa Vagrant Mixed Mixed Low 00 · Int Plnsh F 00 · Int Plnsh M 00 · Int Plnsh M 01 · Int Plnsh M 02 · M M Fap 00 · M M Fap 01 · M M Fap 02 · M M Finalchapter 00 · M M Finalchapter Grd 00 · M M Finalchapter Ldr 00 · M M Koltandassoc 00 · M M Koltandassoc Grd 00 · M M Koltandassoc Ldr 00 · M X Aa Activewear Casual Mixed Low 00 · M X Aa Activewear Casual Mixed Mid 00 · M X Aa Activewear Sport Mixed Mid 00 · M X Aa Coastguardtacticallight 00 · M X Aa Emt 00 · M X Aa Ltf 00 · M X Aa Trailerpark Mixed Mixed Low 00 · M X Aa Urbanredneck Mixed Mixed Mid 00 · M X Aa Vagrant Mixed Mixed Low 00 · M X Aa Vicecityphony Mixed Mixed Mid 00 · M X Aa Vicecityphony Sports Mixed Mid 0
 
 </details>
 
@@ -773,6 +950,13 @@ Mlm Ledr2 M 01 · Mlm Wrhs F 00 · Mlm Wrhs M 00 · Mom Flip F 00 · Mom Flip M 
 <summary><b>Model Changer / Mission & event characters 5/5</b> (93)</summary>
 
 Show Wans M 00 · Smglr Rp M 00 · Smgrb F 00 · Smgrb M 00 · Snach F 00 · Snach M 00 · Sraid F 00 · Sraid M 00 · Sraig F 00 · Sraig F 01 · Sraig M 00 · Srs Bybst F 00 · Srs Bybst M 00 · Srs Bybst M 01 · Srs Meet F 00 · Srs Meet M 00 · Srs Meet M 01 · Srs Ropes M 00 · Stahk M 00 · Stawc F 00 · Stawc M 00 · Stick F 00 · Stick M 00 · Stinf M 00 · Stlth M 00 · Stpnt F 00 · Stpnt M 00 · Stu Intro F 00 · Stu Intro M 00 · Stu Party F 00 · Stu Party M 00 · Stu Party M 01 · Stu Party M 02 · Stu Plane F 00 · Stu Plane M 00 · Stu Stadm F 00 · Stu Stadm F 01 · Stu Stadm M 00 · Stu Stadm M 01 · Stu Stn06 F 00 · Stu Stn06 M 00 · Stveh M 00 · Sunins F 00 · Sunins M 00 · Swevo M 00 · Targf M 00 · Targp M 00 · Taxi F 00 · Taxi M 00 · Tortr M 00 · Tortr M 01 · Tourp M 00 · Tower F 00 · Tower M 00 · Trapf M 00 · Trh Plane M 00 · Trh Plane M 01 · Tss M 00 · Tubed M 00 · Up Blfgdpr F 00 · Up Blfgdpr M 00 · Up Cldand M 00 · Up Gholcof M 00 · Up Gholrec M 00 · Up Gholrnt F 00 · Up Gholrnt M 00 · Up Hcguest F 00 · Up Hcguest M 00 · Up Hotpbph F 00 · Up Hotpbsl F 00 · Up Hotwdpl F 00 · Vinfl F 00 · Vnldr F 00 · Vnldr M 00 · Vnldr M 01 · Vnldr M 02 · Vrbow F 00 · Vrbow M 00 · Vrge F 00 · Vrge M 00 · Vrpo M 00 · Weedg F 00 · Weedg F 01 · Weedg M 00 · Weedg M 01 · Windw M 00 · Windw M 01 · Wpnex M 00 · Wpnex M 01 · Wpnex M 02 · Wrkvn F 00 · Wrkvn M 00 · Yards F 00
+
+</details>
+
+<details>
+<summary><b>World / Open all interiors / Teleport into an interior</b> (565)</summary>
+
+A Better You · A&L Surf Mart · A. C. Refinery · A. C. Warehouse · A. W. Condos · Abandoned Hangar · Abandoned Shed · Abandoned Site · ACPC · Aguilar Apts · Aichi · Ajax Gym · Albany Hotel · Aline's Thrift Store · All That Glitters · Alpha Gas Station · Alpha Tower · Ambrosia Liquors · Ambrosia Raceway Park · Andrews Antiques · Anglin Courthouse · Annabelle Hotel · Antiqui-Tease · Apollo Aggregates · Aqua Stadium · Arcadia Towers · Archipelago Apts · Ardler House · Au Courant · Augie's Accounting · August Lamar · Aural Expert · Aurum Condos · Autograph Aviation · Avery Allen & Co. · Avery Pawn · Ayoka Jewelers · B. E. Warehouse · Badger Data Center · Badger R&D Office · Bam1 Condos · Banner Hotel & Spa · Bargain World · Barnacle Beauties · Barrage Gun Supply · Basica Living · BAWSAQ · Bayou · Bayside Lofts Condos · Beach Please · Beach Rose Apts · Belville Electronics · Best Priced Electrics · Beta Audio · Bienvenidos · Biff's Gun Supply · Big Day Motel · Big House Storage · Big Shots · Billie's Gift Shop · Black Eagle · Black Spot Tattoo · Blanc & Giroux · Blessed Market · Blood Sugar Tattoo · Blue Hamlet · Boat House · Break Inn · Breakwater Yard · Brian's Marina · Brilliant Cuts · Brock's Antiques · Brooks Boatworks · Buck's Pawn Shop · Buddy's Auto Scrap · Bunch Farms · Burger Shot · C. Palms Condos · C. S. Shipping Co. · C.H.O. Appliances · Calder House · Caliber Jewelry · Calique · Caminos Associates · Camp Moonflower · Cane Grocery · Cappo Appliances · Capri Classic · Capri Country Club · Caribbean Cuisine · Carter Mining Co. · Casa de Empeno · Cash Flow Loans · CBA Independent · Cecilia's Mansion · Cell Phone Zone · Cell Tower · Cellerica Center · Chacey's · Chacey's Counter · Chatfield Storage · Chuck's Tackle & Shot · Clip & Fade · Coastal Auto Care · Coastal Souvenirs · Community Center · Compass Marine · Condatis · Cooper Shipping · Corked Wine Bank · Cospace · Cougar's Cave · Covgari · Cpt. O'Malley Marina · Cpt. Starlings Barber · Cross My Heart · Crosstown Cutz · D. B. Condos · Dale's Shopwell · Dam · Dankworth & Sons · De'Luge Swimwear · Delgado & Sons · Delights Cabaret · Dept. Of Corrections · Destroyed Warehouse · Dirt Merchants · Discount Liquors · Dive Supplies · Dock Coal Co. · Doigt d'Or · Dolos Exotic Rental · Dominion Ink · Donovan Banks & Co. · Dorado Pawn Shop · Down Town Pawn · Dr Froogal · Drip Drops · Driscoll Tower · Druthers State Bank · DTH Depot · Dutch Courage · Dynamix Fitness · Eager Beaver · Easy Electronics · Edin 99 Dollar Store · Electric Boulevard · Electric Fang Tattoo · Electronick · Elm Row Treatment · Emerald · Emerald Springs Store · Emilio's Auto Center · Eris · Ernesto's Pawn Shop · Eternity Apts · Euroform Automotive · Fabiola's Unisex Salon · Farmacia Tu Salud · Farmfix · Fast Cash · Fenestra Plaza · Fircroft Capital · Fire Station 35 · Fire Station 9 · First Pointe · Fleeca Bank · Flip Flop House · Florence & Co · Flying Whale · Food Court · Frank's Freight · Frank's Waffles · Freedom Tattoo · Fumigation House · FUPO Auto Parts · Gabriel Wexler · Galina Opera House · Game Horde · Gellhorn Drive-In · Gellhorn Outfitters · Gemini Tower · Gibson Brothers Bank · Gifts A GoGo · Globe Oil · Globe Oil + Hucks · Globe Oil + Randy's · Going Spare · Goliath Global · Gran Calidad En Boat Detailing · Grand Majestic · Grassrivers Center · Gray Storage · Grayson Motel · Griffin Range · Grime Fighters · Guard Station · Guns Aplenty · H J Edwards Airport · H. R. Plastic Surgery · H. S. Legal Services · Hair By Clair · Hamlet Car Wash · Hamlet Pawn Shop · Hamlet Pharmacy · Hamlet Police Dept. · Hamlet Storage · Hamlet Thrift · Hamlet Traders · Hangar Services Vice · Hank's Waffles · Harper Apts · Harrelson Building · Harrison Harbor · Hathaway Apts · Haymarket · Heath · Heathcliff Heights · High Tide Hotel · Hog Stars · Hoopla Construction · Hornback Farm · Hotel Sapphire · Hugo's Quick-Mart · Hyper Ink · IAA Black Site · ICEGEM · Illegal Campsite · Immaginazione · In House · Infinity Tower · Inkomplete Tattoo · International · Iron & Oak · Irons Building Supply · Island Dreams · J. F. Seaplane Base · Jack of Hearts · Jackson Firearms · Jacob's Tavern · Janjak's Garage · Jason's House · Jet Set Photography · Jia Luxury Condos · Jim's Mini Mart · Joyeria Empenos · Juice Loose · Juliet Terrance Apts · June Import & Export · Keep Safe Storage · Kensinger Tower · Key Lento Canoes & Kayaks · Key Lento Kahuna · Key Lento Mini-Mart · Keyline Painters · Killtelligence · Kingfishers Dock · Kingfishers Shack · Kingfishers Stilt House · Kingfishers Trailer · Kingpin Bowling · Kirkwood Distribution · Kowalski · Krystal Inc Electronics · Kurt's Barber Shop · L. S. Hair & Beauty · La Perle Coin Laundry · La Villette · Lado Del Rio Apts · Lagoon · Land of Plenty Farms · Larry's Lagoon · Layin' Ink · Ledford Motorcycles · Legendary Jewelry · Leonida Auto World · Leonida Carrier Ltd · Leonida Customs · Leonida Point · Leonida State Prison · Leonida Truck Stop · Leroy's · Levelheaded Co. · LIC Office · Limit Tower · Liquor Store · Lisandra's Clothing · Little Cuba Souvenirs · Lockup · Lombank · Los Bollos · Lost Mines Souvenirs · Lowballers Customs · LPL Building · LPL Substation · LTD Gas Station · Lucretia Law Group · Luxx Apollo Heights · Luxx Artemis Heights · M. Station Radar Base · Maison Estaque · Manatee Motel · Marbles · Marbles Counter · Marina Building · Maritime Court · Marlin Motors · Marshal's · Martez Empenos · Marvin's Marine · Maven · McClane Ventilation · McKittrick Farm · Megamundo · Meridian Apts · MID · Mile Zero Air Station · Montana Verde Apts · Moonstone Boutique · Mount Hailes Club · National Coast Guard · Nauticus Condos · Neo Paloma Apts · New Avalon Apts · New Quay Plaza · New Shores Apts · New Wave Customs · Nifty Threads · NINE1NINE · Nova Auto Repair · Ocala Court · Ocean Bay Apts · Ocean Beach Liquor · Olsen Paper Co. · One Eyed Willie's · One Stop Liquor · Onyx Salon · Oomph · Orlov Logistics · Ozius · P. B. Luxury Condos · Palmer Fisheries · Palmis Liquor · Paper Boys · Paradise RV Park · Paradise Taxi · Parking Lot · Parlor Apts · Paul Fisher & Sons · Pawn & Gun · Pawn City · Pawn Stash · Payday Loans Store · Peacock · Peacock Bay Condos · Pearl Hair Salon · Peewees · Peewees Counter · Pegassi Residences · Penny Haus · Pet Pep Veterinary · Phil's Ammu-Nation · Piker Financial Center · Pizza Pete · Plush · Pollo Diablo · Pollo Diablo Counter · Poppers Convenience · Port VC Offices · Port VC Terminal · Powell's Construction · Presidential Bunker · Prestige Firearms · Prince Minimarket · Private Residence · Promenade Bistro · Pronto Art · Psychic Fortune Teller · Quick Buck · Quick Buck Loans · Quick Picks Mini Mart · Quickscope · Qwick-Fix Autocare · R. Willis Jr. Supplies · Raceway Garage · Radio Station · Ramon's Groceries · Recovery Center · Redshaw's Store · Research Facility · Residential House · Rewind Video · Richardson Hunting · Richardson Jewelry · Rickie's Tires Co. · Rico Huxley Hotels · Rico's Convenience Store · Ride & Glide · Rideout Customs · Righto Cash & Carry · Rococo Rich · Rodgers Ranch · RON Gas Station · Rosita's Cuban Cafe · Roval Jewelry · Royal Bay Marina · Ruth & Tamar's Market · S. P. Construction · Saber Shipping · Safe Hands Storage · Sahara · Sahara Arena · Salon Belle · Salon Perez · Samuel's Carpentry · San4San Stash House · Sands Of Time · Sara's Unisex Salon · Sarena's Bargain Store · Schlott Construction · Sequoia Theater · Seville Tower · Shady Grove Mall · Shiloh Apts · Ship Shapes · Shore Club · ShoreFront · ShoreFront HQ · Simply Sound · Sinfrontera Bank · Sipster · Sixth & Harper · Skala · Ski Surgeon · Sky Garage · Slator Towing Inc · Slice City · Sound4Sound · South Shore Tower · Southside Storage · Southside Trap House · Spire Theatre · St. Vitus ICU · St. Vitus Medical · St. Vitus Treatment · Starlet Motel · Stash House · Status Auto Imports · Steven Construction · Stock 305 · Stockyard Speedshop · Stone Hills Sawmill · Store n' Bolt · Suburban · Sumerian · Sunlite Motel · Sunrise Autos · Sunrise Motel · Super Friki Inc. · Superior Auto Parts · Superprecios! Market · Tactical Outlet Guns · Tech Point · Telegraphe · Temner Technologies · Tequesta Guns · Tequesta Tides · The Borough Condos · The Fitz-Gerald · The Grain of Truth · The High Life Hotel · The Inked Mermaid · The Kimberley Hotel · The Rusty Anchor · The Siren's Chest · The Thirsty Wolf · The Vault · Three Sheets Liquor · Timeless Peculiars · Tisha-Wocka Market · Transport Security · Trawls Deep · Tropik Haze · Trotman's · Tucker's Citrus Farms · Twa Ponya Tattoo · Two Wheel Fury Motorsports · U.S. National Mail · Ubermacht Dealers · Uncle Jack's Liquor · Urban Edge · Urban Legendz · V. C. Boat Storage · V. C. Metro Station · Valdemar · Valentin's Cuisine · VC Heights Apts · VCIA · VCIA Allied Air Hangar · VCIA Concourse E · VCIA N. Terminal · VCIA N. Terminal D3 · VCIA N. Terminal D6 · VCIA Walkway · Velvet Palm Motel · Venture Apts · Venus Fitness · Vetiver Minimarket · Vice Auto Customs · Vice City Firearms · Vice City Gun & Pawn · Vice City Hall · Vice City Hospital · Vice City Oceanarium · Vice City Pawn · Vice Civic Center · Vice Noveltease · Vice Print · Vice Re:Designed · Vice Seven Condos · Vice Vinyl · Vice-Dale Police Dept. · Vice-Dale Water Dept. · Victor's Autocare · Victoria Lee Jeweler · Vista Al Mar Apts · W. Thacker Manor · Walker Farm · Warehouse · Wash Haus · Wash House · Washed Ashore · Waste Services · Waste Water Plant · Wasteland Off-Road · Water Control Plant · Waterway Coastal · Watkins Auto Parts · Watson Bay Safehouse · Waves · We Have Shoes · Wells Rosa · Whisler Motorsport · White Sand Pawn · Wild Hog Airfield · Wildland Zoo · Willie's Service Center · Wonder Whale · Woodhatch · Worn Out Warehouse · Wyman's Auto Salvage · Xero Gas + 247 · Xero Gas Station · XYZ Market · Y Hotel · Zak's Liquor · Zekes Gadgets · Zenith · Zenon's Pawn Shop · Ziggy's Auto Shop · 247 · 247 Gas Station · 2853 VCIA Building · 3rd Eye Psychic · 524 Offices
 
 </details>
 
@@ -853,9 +1037,6 @@ Other 1 · Other 2 · Other 3 · Other 4 · Other 5
 
 </details>
 
-
 > In game, the menu shows mission names in the game's language (they are read from the game).
 
-
-> The vehicle spawner under **Vice Extras** contains the same 288 vehicles as the one under **Vehicles**.
-
+> The vehicle spawner under **Vice Extras** contains the same vehicles as the one under **Vehicles**. The 15,105 objects are searchable in the game only by category and first letter.

@@ -105,7 +105,7 @@
   pointer-events: none;
 }
 .sc-card {
-  width: min(100%, 460px);
+  width: min(87%, 540px);
   padding: 18px;
   border-radius: 20px;
   transition: transform 0.4s var(--ease-out-expo), box-shadow 0.35s ease;
@@ -113,9 +113,9 @@
 }
 .sc-card-pic {
   position: relative;
-  aspect-ratio: 16 / 9;
+  aspect-ratio: 1.94;
   border-radius: 12px;
-  overflow: hidden;
+  overflow: visible;
   background:
     radial-gradient(70% 60% at 50% 80%, rgba(255, 24, 139, 0.3), transparent 70%),
     linear-gradient(180deg, rgba(255, 255, 255, 0.05), rgba(255, 255, 255, 0.01));
@@ -123,16 +123,16 @@
 }
 .sc-card-pic img {
   position: absolute;
-  inset: 6% 6% 4%;
-  width: 88%;
-  height: 90%;
+  left: 50%; top: 47%;
+  width: 124%; height: 126%; max-width: none;
   object-fit: contain;
-  filter: drop-shadow(0 16px 20px rgba(0, 0, 0, 0.6));
-  animation: sc-car-in 0.7s var(--ease-out-expo) both;
+  transform: translate(-50%, -50%);
+  filter: drop-shadow(0 16px 10px #060411a6);
+  animation: sc-car-in .65s var(--ease-out-expo) both;
 }
 @keyframes sc-car-in {
-  from { opacity: 0; transform: translateX(40px) scale(0.94); filter: blur(4px) drop-shadow(0 16px 20px rgba(0, 0, 0, 0.6)); }
-  to { opacity: 1; transform: none; }
+  from { opacity: 0; transform: perspective(800px) translate(-44%,-54%) rotateY(-12deg) scale(.94); }
+  to { opacity: 1; transform: translate(-50%,-50%); }
 }
 .sc-card-body {
   padding: 14px 6px 4px;

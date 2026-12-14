@@ -3,7 +3,6 @@ import { useLocale } from '../Locale.jsx'
 // the other way round), and the keys that drive the live menu on this page.
 import { usePlatform } from '../Platform.jsx'
 import { useState } from 'react'
-import { useLiveMenu } from '../live/LiveMenu.jsx'
 import Section from '../ui/Section.jsx'
 import Reveal from '../ui/Reveal.jsx'
 import { SiteIcon } from '../ui/icons.jsx'
@@ -169,7 +168,6 @@ export default function Controls() {
   const { pc } = usePlatform()
   const [row, setRow] = useState(-1)
   const [button, setButton] = useState(null)
-  const { openCategory } = useLiveMenu()
 
   const lit = new Set(row >= 0 ? ROWS[row].keys : button ? [button] : [])
   const rowLit = (i) => row === i || (button && ROWS[i].keys.includes(button))
@@ -221,12 +219,10 @@ export default function Controls() {
         <div className="ct-web-head">
           <span className="ct-web-icon"><SiteIcon name="keyboard" size={26} /></span>
           <div>
-            <h3>{tx("Try it on this page")}</h3>
+            <h3>{tx("Keyboard")}</h3>
             <p>{tx("The live menu at the top takes your keyboard (after a click on it), the mouse – or any controller you plug in.")}</p>
           </div>
-          <button type="button" className="btn btn-primary btn-sm" onClick={() => openCategory('Player')}>
-            <span className="dot-live" /> {tx("Use the live menu")}
-          </button>
+
         </div>
         <ul className="ct-web-keys">
           {WEB_KEYS.map((w) => (

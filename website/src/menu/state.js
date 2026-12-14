@@ -1,8 +1,7 @@
 // The menu's state, what changes it, and the model the panel draws. This is a port of
 // menu/src/menu_ui.cpp: BuildModel, Describe, ActionPrompt, the page stack and the key handling,
 // over the tables generated into menuData.js.
-import { PAGES, PREVIEWS, ROOTS, PC_PAGES, MODEL_PICTURES, GUARD_PICTURES, ITEM_PICTURES } from './menuData.js'
-import { PC_CATEGORIES, PC_QUICK_AIRCRAFT, pcVehicles } from './platform.js'
+import { PAGES, PREVIEWS, ROOTS, PC_ROOTS, PC_PAGES, MODEL_PICTURES, GUARD_PICTURES, ITEM_PICTURES } from './menuData.js'
 import { KEY_ROWS, DEFAULT_COMBO, PAD_INDEX, comboText } from './keyRows.js'
 import { LANGUAGES, describe, tr, trParts } from './lang.js'
 import { iconFor } from './iconRules.js'
@@ -15,37 +14,16 @@ const PASSIVE = new Set(['section', 'keys'])
 
 const top = (state) => state.stack[state.stack.length - 1]
 
-const pcRoots = ROOTS.filter(root => PC_CATEGORIES.includes(root.t))
-const pcSpawner = {
-  ...PAGES.spawner,
-  rows: PAGES.spawner.rows.map(row => row.veh === 'annihilator' ? { ...row, ...PC_QUICK_AIRCRAFT } : row),
-}
-
-const pcPages = Object.fromEntries(['veh_air', 'veh_boats', 'veh_commercialutility'].map(id => {
-  const page = PAGES[id]
-  const rows = pcVehicles(page.rows, id === 'veh_commercialutility', row => row.veh,
-    { k: 'spawn', t: 'voyager', veh: 'voyager' })
-  return [id, { ...page, rows }]
-}))
-
+// The PC menu has its own tables where it differs from the PS5 one (scripts/gen_menu_data.py).
 export function menuPage(pc, id) {
-  if (!pc) return PAGES[id]
-  if (id === 'spawner') return pcSpawner
-  return PC_PAGES[id] || pcPages[id] || PAGES[id]
-}
-
-const pcDescriptions = {
-  'Animal jump': 'Choose a normal jump, clear fences or jump very high.',
-  'Underwater vision': 'Choose how the world looks when diving as an animal.',
-  'Arrest button': 'Choose a controller button for the arrest action.',
-  'Jump height': 'Choose one of 15 jump heights from 2 to 130 metres.',
+  return (pc && PC_PAGES[id]) || PAGES[id]
 }
 
 export function menuDescription(pc, lang, page, label) {
   if (label === 'Change menu buttons') return lang === 'de'
     ? 'Wähle zwei bis vier Tasten und speichere die Kombination für diese Vorschau.'
     : 'Choose two to four buttons and save the combination for this preview.'
-  return (pc && pcDescriptions[label]) || describe(lang, page, label)
+  return describe(lang, page, label)
 }
 
 export function initialState(lang = 'de', pc = false) {
@@ -54,7 +32,7 @@ export function initialState(lang = 'de', pc = false) {
     open: true,
     combo: DEFAULT_COMBO,
     pc,
-    roots: pc ? pcRoots : ROOTS,
+    roots: pc ? PC_ROOTS : ROOTS,
     lang,
     cat: 0,
     stack: [{ page, selected: 0, keysOpen: {} }],
@@ -122,7 +100,8 @@ function makeRow(state, pageId, page, raw, index, inner) {
   }
   // Which group of explanations the row belongs to. menu_ui.cpp marks the rows that are not
   // explained by their page: a vehicle, a weapon and a model each have one line for all of them.
-  row.descPage = raw.veh ? '@vehicle'
+  row.descPage = raw.d ? raw.d
+    : raw.veh ? '@vehicle'
     : raw.ic === 'crosshair' ? '@weapon'
       : raw.ic === 'user' ? '@model'
         : page.t
@@ -143,7 +122,7 @@ export function visibleRows(state, pageId) {
     if (pageId === 'vehicle_items' && raw.k === 'section' && !out[0]?.on) return
     const row = makeRow(state, pageId, page, raw, index, false)
     out.push(row)
-    if (raw.k === 'fold' && row.on && PAGES[raw.p]) {
+    if (raw.k === 'fold' && row.on && menuPage(state.pc, raw.p)) {
       const inner = menuPage(state.pc, raw.p)
       inner.rows.forEach((childRaw, childIndex) => {
         out.push(makeRow(state, raw.p, inner, childRaw, childIndex, true))

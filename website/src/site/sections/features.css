@@ -122,50 +122,6 @@
   color: var(--color-dim);
   background: transparent;
 }
-.feat-try {
-  position: relative;
-  z-index: 2;
-  align-self: flex-start;
-  display: inline-flex;
-  align-items: center;
-  gap: 8px;
-  margin-top: auto;
-  padding: 8px 14px 8px 12px;
-  border-radius: 999px;
-  font-size: 13.5px;
-  font-weight: 800;
-  color: #fff;
-  cursor: pointer;
-  background: rgba(255, 24, 139, 0.12);
-  box-shadow: inset 0 0 0 1px rgba(255, 24, 139, 0.5);
-  transition: background-color 0.25s ease, box-shadow 0.3s ease, transform 0.25s var(--ease-out-expo);
-}
-.feat-examples + .feat-try {
-  margin-top: max(10px, auto);
-}
-.feat-try:hover {
-  background: rgba(255, 24, 139, 0.85);
-  box-shadow: inset 0 0 0 1px rgba(255, 200, 230, 0.9), 0 0 26px rgba(255, 24, 139, 0.6);
-  transform: translateY(-1px);
-}
-.feat-try-dot {
-  width: 7px;
-  height: 7px;
-  border-radius: 50%;
-  background: #ff188b;
-  box-shadow: 0 0 8px #ff188b;
-  animation: gtm-live-pulse 1.6s ease-in-out infinite;
-}
-.feat-try:hover .feat-try-dot {
-  background: #fff;
-  box-shadow: 0 0 8px #fff;
-}
-.feat-try-arrow {
-  transition: transform 0.35s var(--ease-spring);
-}
-.feat-try:hover .feat-try-arrow {
-  transform: translate(2px, -2px);
-}
 /* a slow neon glow in the card's corner */
 .feat-card-glow {
   position: absolute;
@@ -185,43 +141,35 @@
   opacity: 1;
 }
 
-/* the cars sliding past behind the vehicles card */
+/* The transparent render projects past the lower edge of the card. */
+.feat-cell.is-xl { margin-bottom: 30px; }
+.feat-cell.is-xl .feat-card { overflow: visible; }
+.feat-cell.is-xl .feat-card-glow { inset: 0; width: auto; aspect-ratio: auto; }
 .feat-strip {
   position: relative;
-  container-type: inline-size;
-  height: 150px;
-  margin: 8px -32px -32px;
-  overflow: hidden;
-  -webkit-mask: linear-gradient(90deg, transparent, #000 12%, #000 88%, transparent);
-  mask: linear-gradient(90deg, transparent, #000 12%, #000 88%, transparent);
-}
-.feat-strip::before {
-  content: "";
-  position: absolute;
-  left: 0;
-  right: 0;
-  bottom: 10px;
-  height: 2px;
-  background: linear-gradient(90deg, transparent, rgba(255, 24, 139, 0.6), transparent);
-  box-shadow: 0 0 12px rgba(255, 24, 139, 0.6);
+  margin: auto -24px -32px;
+  height: clamp(185px,24vw,310px);
+  perspective: 900px;
+  pointer-events: none;
+  background: radial-gradient(ellipse at 50% 86%, #ce1d7b55, transparent 62%);
 }
 .feat-strip img {
   position: absolute;
-  bottom: 4px;
-  left: 0;
-  height: 128px;
-  width: auto;
-  filter: drop-shadow(0 12px 18px rgba(0, 0, 0, 0.6));
-  animation: feat-drive 20s linear infinite;
-  animation-delay: calc(var(--i) * -4s);
+  left: 50%; top: 57%; width: min(111%, 620px); max-width: none;
+  height: 110%; object-fit: contain;
+  filter: drop-shadow(0 13px 10px #080510a8);
+  transform: translate(-50%, -50%) rotateY(-7deg);
+  animation: feat-pass 25s ease-in-out infinite;
+  animation-delay: calc(var(--i) * 5s - 2s);
+  opacity: 0;
 }
-@keyframes feat-drive {
-  from { transform: translateX(100cqw); }
-  to { transform: translateX(-110%); }
+@keyframes feat-pass {
+  0% { opacity:0; transform:translate(-45%,-52%) rotateY(-14deg) scale(.93); }
+  3%,17% { opacity:1; }
+  20%,100% { opacity:0; transform:translate(-55%,-47%) rotateY(5deg) scale(1.05); }
 }
-@media (min-width: 1060px) {
-  .feat-strip { height: 190px; }
-  .feat-strip img { height: 160px; }
+@media (prefers-reduced-motion:reduce) {
+  .feat-strip img:first-child { opacity: 1; }
 }
 
 /* --- the explorer ---------------------------------------------------------------------------- */
@@ -621,8 +569,7 @@
 @media (prefers-reduced-motion: reduce) {
   .feat-strip img,
   .fx-row,
-  .fx-catalog,
-  .feat-try-dot {
+  .fx-catalog {
     animation: none !important;
   }
 }
