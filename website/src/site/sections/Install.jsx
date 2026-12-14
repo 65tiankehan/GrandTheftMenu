@@ -46,7 +46,7 @@ const pcSteps = tx => [
     title: 'Choose your runner',
     body: <>
       <p>{tx("Run the installer and select the folder for your runner.")} <code className="site-code">{PC.installer}</code></p>
-      <p>LarpCity → <b>series-x.cmd + bin</b> · Vodka → <b>vodka.exe</b></p>
+      <p>LarpCity, larp-amd, Gimzzy → <b>bin/</b><br />Vodka, vodka-rdna, MiniXS → <b>.exe</b></p>
       <p className="in-note">{tx("The installer checks file hashes and saves replaced files under GTM-backups. Run it again to update.")}</p>
     </>,
   },
@@ -255,7 +255,7 @@ export default function Install() {
       id="install"
       eyebrow={tx("Installation")}
       title={pc ? tx("Install on Windows") : tx("Install on PS5")}
-      intro={pc ? tx("Use the same installer for LarpCity and Vodka.") : tx("Use the loader for automatic startup with ViceTuner.")}
+      intro={pc ? tx("One installer for all listed PC ports.") : tx("Use the loader for automatic startup with ViceTuner.")}
       aside={(
         <a href={pc ? DOCS.pc : DOCS.installation} target="_blank" rel="noreferrer noopener" className="btn btn-ghost btn-sm">
           {tx("Full guide")} <SiteIcon name="external" size={16} />

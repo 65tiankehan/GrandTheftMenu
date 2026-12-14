@@ -17,13 +17,13 @@ export function PlatformProvider({ children }) {
   }, [])
 
   function select(next) {
+    const url = new URL(location.href)
+    url.searchParams.set('platform', next)
+    history.replaceState(history.state, '', url)
     if (next === platform) return
     // Highlights and the grid have different heights. Keep the current section in view.
     const section = [...document.querySelectorAll('main > section')].find(el => el.getBoundingClientRect().bottom > 95)
     if (section) anchor.current = { section, top: section.getBoundingClientRect().top }
-    const url = new URL(location.href)
-    url.searchParams.set('platform', next)
-    history.replaceState(history.state, '', url)
     setPlatform(next)
   }
 

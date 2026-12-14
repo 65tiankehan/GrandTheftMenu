@@ -281,7 +281,6 @@
   "Installation": "Установка",
   "Install on Windows": "Установка на Windows",
   "Install on PS5": "Установка на PS5",
-  "Use the same installer for LarpCity and Vodka.": "Используйте тот же инсталлятор для LarpCity и Vodka.",
   "Use the loader for automatic startup with ViceTuner.": "Используйте погрузчик для автоматического запуска с ViceTuner.",
   "Full guide": "Полное руководство",
   "Troubleshooting & questions": "Устранение неполадок и вопросы",
@@ -408,5 +407,10 @@
   "Slider": "Слайдер",
   "Submenu": "Субменю",
   "Info": "Инфо",
-  "Check the game version (**01.002.001**). Send the loader **before** starting the game, and wait until story mode has fully loaded.": "Проверьте версию игры (01.002.001). Отправьте загрузчик перед началом игры и подождите, пока сюжетный режим полностью загрузится."
+  "Check the game version (**01.002.001**). Send the loader **before** starting the game, and wait until story mode has fully loaded.": "Проверьте версию игры (01.002.001). Отправьте загрузчик перед началом игры и подождите, пока сюжетный режим полностью загрузится.",
+  "Welcome to **Leonida**": "Добро пожаловать в **Леониду**",
+  "Choose your platform": "Выбери платформу",
+  "Don't Get Powerful": "Не ищи силу",
+  "Be Powerful!": "Будь силой!",
+  "One installer for all listed PC ports.": "Один установщик для всех перечисленных ПК-портов."
 }

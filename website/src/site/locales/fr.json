@@ -271,7 +271,6 @@
   "How to send the file": "Comment envoyer le fichier",
   "Install on Windows": "Installation sur Windows",
   "Install on PS5": "Installation sur PS5",
-  "Use the same installer for LarpCity and Vodka.": "Utilisez le même installateur pour LarpCity et Vodka.",
   "Use the loader for automatic startup with ViceTuner.": "Utilisez le chargeur pour démarrer automatiquement avec ViceTuner.",
   "Full guide": "Guide complet",
   "Troubleshooting & questions": "Dépannage & questions",
@@ -394,5 +393,10 @@
   "Choice": "Choix",
   "Submenu": "Sous-menu",
   "Info": "Informations",
-  "Check the game version (**01.002.001**). Send the loader **before** starting the game, and wait until story mode has fully loaded.": "Vérifiez la version du jeu (01.002.001). Envoyez le chargeur avant de commencer le jeu, et attendez que le mode story ait été complètement chargé."
+  "Check the game version (**01.002.001**). Send the loader **before** starting the game, and wait until story mode has fully loaded.": "Vérifiez la version du jeu (01.002.001). Envoyez le chargeur avant de commencer le jeu, et attendez que le mode story ait été complètement chargé.",
+  "Welcome to **Leonida**": "Bienvenue à **Leonida**",
+  "Choose your platform": "Choisis ta plateforme",
+  "Don't Get Powerful": "Ne cherche pas le pouvoir",
+  "Be Powerful!": "Incarne-le !",
+  "One installer for all listed PC ports.": "Un seul installateur pour tous les ports PC indiqués."
 }

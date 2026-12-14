@@ -14,6 +14,30 @@ Since v0.8.0 every release contains one package for PS5 (`GTM_v…_PS5.zip`) and
 
 ---
 
+## 🏷️ v0.8.5 — 2026-12-14
+
+**Interiors, model spawning and changes to movement, money and the shoulder camera**
+
+### 🎮💻 PS5 and PC
+
+- ✨ **Spawn Model** adds people, animals and objects, including gas tanks and vault props. The vehicle spawner also lists trains and trailers.
+- ✨ **Teleport** adds named destinations, shops and interiors. Waypoint travel waits for ground and returns you to the starting point if it cannot find a landing.
+- 🔧 **Money** has separate wallet, bank and house stash actions, including opening a bank account and filling an empty wallet.
+- 🔧 **Movement and camera** changes cover sprint speed, collision while using no clip, and shoulder switching with a drawn firearm. Unarmed walking uses the game camera.
+- 🔧 **Police backup** changes how officers arrive and escort prisoners.
+
+### 🎮 PS5
+
+- 🔧 **ViceTuner 2.3.1** adds frame generation settings and updates the overlay for Smooth 2x and 3x. Its controller shortcuts are disabled.
+
+### 💻 PC
+
+- 🔧 **Installer** accepts the runner folder, its bin folder or the executable for LarpCity, Vodka, larp-amd, Gimzzy, MiniXS and vodka-rdna.
+- 🔧 **GTM Host** and controller handling have been updated. The host uses the runner's mods directory.
+- ⚠️ **Testing** covers installation layouts and host logic. In-game verification is still pending for the four additional ports and the revised gameplay features.
+
+---
+
 ## 🏷️ v0.8.2 — 2026-12-13
 
 **Police work, shoulder swap on foot, police cars and Chinese**

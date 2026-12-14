@@ -15,12 +15,12 @@
 
 Player, weapons, vehicles, animals, missions, weather and more, right in the game with your controller.
 Native 4K interface, picture previews and a built-in **ViceTuner** for FPS, 120 Hz and frame generation.
-**New in v0.8.2:** police work with arrests and backup, shoulder swap on foot, police cars and Chinese menu language.
+**New in v0.8.5** · Spawn people and objects, visit shops and interiors, manage wallet, bank and stash balances, and switch shoulders with a drawn firearm.
 
 [![Latest version](https://img.shields.io/github/v/release/APOTHEKKER/GrandTheftMenu?style=for-the-badge&label=Version&color=e4167a)](https://github.com/APOTHEKKER/GrandTheftMenu/releases/latest)
 [![Downloads](https://img.shields.io/github/downloads/APOTHEKKER/GrandTheftMenu/total?style=for-the-badge&label=Downloads&color=2ea44f)](https://github.com/APOTHEKKER/GrandTheftMenu/releases)
 [![Platform](https://img.shields.io/badge/PS5-Jailbreak-003791?style=for-the-badge&logo=playstation&logoColor=white)](docs/INSTALLATION.md)
-[![PC](https://img.shields.io/badge/PC-LarpCity%20·%20Vodka%20·%20Larp-107c10?style=for-the-badge&logo=windows&logoColor=white)](docs/PC.md)
+[![PC](https://img.shields.io/badge/PC-6%20runner%20layouts-107c10?style=for-the-badge&logo=windows&logoColor=white)](docs/PC.md)
 [![Game version](https://img.shields.io/badge/GTA%20VI-01.002.001%20·%20PPSA38500-8957e5?style=for-the-badge)](docs/INSTALLATION.md#-requirements)
 [![Mode](https://img.shields.io/badge/Story%20mode-only-f39c12?style=for-the-badge)](#%EF%B8%8F-important)
 [![Languages](https://img.shields.io/badge/Languages-EN%20·%20DE%20·%20中文-0aa?style=for-the-badge)](#-languages)
@@ -72,11 +72,10 @@ Get the files from **[Releases](https://github.com/APOTHEKKER/GrandTheftMenu/rel
 
 | File | What for |
 |---|---|
-| 🎮 **`GTM_v0.8.2_PS5.zip`** ⭐ | **PS5.** `GTM_Loader.elf` (recommended, with ViceTuner), `GTM.elf` (menu only) and a short guide |
-| 💻 **`GTM_v0.8.2_PC-XBOX.zip`** ⭐ | **PC.** The menu, GTM Host and the installer for LarpCity and Vodka – see [docs/PC.md](docs/PC.md) |
+| 🎮 **`GTM_v0.8.5_PS5.zip`** ⭐ | **PS5.** `GTM_Loader.elf` (recommended, with ViceTuner), `GTM.elf` (menu only) and a short guide |
+| 💻 **`GTM_v0.8.5_PC-XBOX.zip`** ⭐ | **PC.** The menu, GTM Host and the installer for six Windows runners – see [docs/PC.md](docs/PC.md) |
 | 🎮 `GTM_Loader.elf` · `GTM.elf` | The PS5 files on their own, ready to send |
 | 💻 `GTM_PC_Installer.bat` | The PC installer on its own: downloads the newest PC package by itself |
-| `GTM_v0.8.2_PC-XBOX-host-source.zip` | Source code of GTM Host (GPL-3.0). You do not need it to play |
 | `SHA256SUMS.txt` | Checksums of all files |
 
 ---
@@ -94,12 +93,12 @@ Get the files from **[Releases](https://github.com/APOTHEKKER/GrandTheftMenu/rel
 
 ## 💻 PC version
 
-GrandTheftMenu also runs on Windows: the **Xbox Series build of GTA VI (1.0.2.1)** under **[LarpCity](https://github.com/larpcity/larp/releases)** or its fork **Vodka**. Same menu, same look, same preview card, with keyboard or controller. **ScriptHook VI is no longer needed.**
+GrandTheftMenu also runs on Windows: the **Xbox Series build of GTA VI (1.0.2.1)** under **[LarpCity](https://github.com/larpcity/larp/releases)** and **Vodka**. The installer also recognizes **larp-amd**, **Gimzzy**, **MiniXS** and **vodka-rdna**. Same menu, same look, same preview card, with keyboard or controller. **ScriptHook VI is no longer needed.**
 
 | | |
 |---|---|
-| ✅ **Runs under** | LarpCity · Vodka · Xbox Series build **1.0.2.1** |
-| ⚡ **Install** | Unpack **`GTM_v0.8.2_PC-XBOX.zip`**, double-click **`GTM_PC_Installer.bat`** and select your LarpCity or Vodka folder |
+| ✅ **Runs under** | Xbox Series build **1.0.2.1** |
+| ⚡ **Install** | Unpack **`GTM_v0.8.5_PC-XBOX.zip`**, double-click **`GTM_PC_Installer.bat`** and select your runner folder or executable |
 | ⌨️ **Open the menu** | **`F5`** · `Q` / `E` category · arrows · `Enter` · `Esc` back |
 | 🎮 **Controller** | **L3 + R3 + L1 + R1** (Xbox: LS + RS + LB + RB) |
 | 🧍 **Included** | Player, Weapons, Money, Vehicles (spawner with 287 vehicles), Model Changer, Bodyguards, World, Missions (experimental) |

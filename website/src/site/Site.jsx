@@ -4,6 +4,7 @@ import { useEffect } from 'react'
 import { LiveMenuProvider } from './live/LiveMenu.jsx'
 import { PlatformProvider } from './Platform.jsx'
 import { LocaleProvider } from './Locale.jsx'
+import PlatformEntry from './PlatformEntry.jsx'
 import Nav from './sections/Nav.jsx'
 import Hero from './sections/Hero.jsx'
 import Features from './sections/Features.jsx'
@@ -50,7 +51,7 @@ function usePageEffects() {
   }, [])
 }
 
-export default function Site() {
+function SiteContent() {
   usePageEffects()
   // The initial fragment can be resolved before React has mounted its section.
   useEffect(() => {
@@ -66,26 +67,32 @@ export default function Site() {
     return () => { cancelled = true }
   }, [])
   return (
+    <LiveMenuProvider>
+      <div className="site-bg" aria-hidden="true" />
+      <div className="site-spotlight" aria-hidden="true" />
+      <div className="site-grain" aria-hidden="true" />
+      <div className="site-progress" aria-hidden="true" />
+      <Nav />
+      <main id="top" className="relative z-[2]">
+        <Hero />
+        <Features />
+        <Showcase />
+        <Download />
+        <Install />
+        <Controls />
+        <Changelog />
+        <Credits />
+      </main>
+      <Footer />
+    </LiveMenuProvider>
+  )
+}
+
+export default function Site() {
+  return (
     <PlatformProvider>
       <LocaleProvider>
-        <LiveMenuProvider>
-          <div className="site-bg" aria-hidden="true" />
-          <div className="site-spotlight" aria-hidden="true" />
-          <div className="site-grain" aria-hidden="true" />
-          <div className="site-progress" aria-hidden="true" />
-          <Nav />
-          <main id="top" className="relative z-[2]">
-            <Hero />
-            <Features />
-            <Showcase />
-            <Download />
-            <Install />
-            <Controls />
-            <Changelog />
-            <Credits />
-          </main>
-          <Footer />
-        </LiveMenuProvider>
+        <PlatformEntry><SiteContent /></PlatformEntry>
       </LocaleProvider>
     </PlatformProvider>
   )

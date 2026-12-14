@@ -2,7 +2,7 @@
 
 # 💻 GrandTheftMenu for PC
 
-The GrandTheftMenu mod menu on Windows, for the **Xbox Series build of GTA VI (1.0.2.1)** running under **LarpCity** or **Vodka**. Both have been tested and work.
+The GrandTheftMenu mod menu on Windows, for the **Xbox Series build of GTA VI (1.0.2.1)** running under **LarpCity**, **VODKA**, **larp-amd**, **MiniXS**, **vodka-rdna** or **Gimzzy LARP**. Earlier builds were tested in-game with LarpCity and VODKA. For v0.8.5 the installer has been checked against the six runner layouts. Gameplay on the four additional ports still needs verification.
 
 [⬅️ Back to overview](../README.md) &nbsp;·&nbsp; [All features](FEATURES.md) &nbsp;·&nbsp; [Changelog](../CHANGELOG.md) &nbsp;·&nbsp; [Credits](../CREDITS.md)
 
@@ -11,7 +11,7 @@ The GrandTheftMenu mod menu on Windows, for the **Xbox Series build of GTA VI (1
 ---
 
 > [!IMPORTANT]
-> **There is no GTA VI PC release from Rockstar.** The PC version of GrandTheftMenu runs on the **Xbox Series executable (`game_scarlett_master.exe`, version 1.0.2.1)**, which **LarpCity** and **Vodka** run on Windows. You need your own legal copy of the game.
+> **There is no GTA VI PC release from Rockstar.** The PC version of GrandTheftMenu runs on the **Xbox Series executable (`game_scarlett_master.exe`, version 1.0.2.1)**, which these runners load on Windows. You need your own legal copy of the game.
 > **Story mode only. Stay offline.** Use it at your own risk and back up your save games first.
 
 ## ✅ Requirements
@@ -19,7 +19,7 @@ The GrandTheftMenu mod menu on Windows, for the **Xbox Series build of GTA VI (1
 | | |
 |---|---|
 | 💿 **Game** | GTA VI **Xbox Series build 1.0.2.1** (`game_scarlett_master.exe`, build stamp `1794606036`) |
-| 🧩 **Runner** | **[LarpCity](https://github.com/larpcity/larp/releases)** (tested with v1.3.1-rc.4) or its fork **Vodka** |
+| 🧩 **Runner** | **[LarpCity](https://github.com/larpcity/larp/releases)** (tested with v1.3.1-rc.4), **[larp-amd](https://github.com/iceboerg00/larp-amd)**, **[VODKA](https://github.com/skuza-oss/vodka)** (tested), **[vodka-rdna](https://github.com/VGLALALA/vodka-rdna)**, **[MiniXS](https://github.com/Androtim/MiniXS)** or **Gimzzy LARP** |
 | 🖥️ **System** | Windows 10 or 11, 64-bit, DirectX 12 |
 | 🕹️ **Input** | Keyboard, Xbox controller, DualSense or DualShock 4 |
 
@@ -32,7 +32,9 @@ The GrandTheftMenu mod menu on Windows, for the **Xbox Series build of GTA VI (1
 
 1. Download **`GTM_v…_PC-XBOX.zip`** from the **[latest release](https://github.com/APOTHEKKER/GrandTheftMenu/releases/latest)** and unpack **all** of it into a folder.
 2. Close the game and double-click **`GTM_PC_Installer.bat`**.
-3. Select your **LarpCity folder** (the one with `series-x.cmd` and `bin`) or your **Vodka folder** (the one with `vodka.exe`). You can also drag the folder onto the installer.
+3. Select your **runner folder**, its `bin` folder or its executable – for example the LarpCity folder (with `series-x.cmd` and `bin`), the larp-amd or Gimzzy folder (`bin\larp.exe`), the VODKA or vodka-rdna folder (`vodka.exe`) or the MiniXS folder (`MiniXS.exe`). You can also drag the folder or executable onto the installer.
+
+The installer finds the layout itself: LarpCity, larp-amd and Gimzzy keep `mods` next to `bin`; VODKA, vodka-rdna and MiniXS keep it next to the executable. A fork with a different executable name works too when exactly one executable is in the folder (or in `bin`).
 
 The installer then
 
@@ -52,14 +54,16 @@ Run it again for every update. **Only the installer file?** `GTM_PC_Installer.ba
 Copy the contents of the ZIP's **`payload`** folder into the runner's **`mods`** folder:
 
 ```
-LarpCity folder\                  Vodka folder\
-├─ bin\larp.exe                   ├─ vodka.exe
+LarpCity/larp-amd/Gimzzy\         VODKA/vodka-rdna/MiniXS\
+├─ bin\larp.exe                   ├─ vodka.exe (or MiniXS.exe)
 └─ mods\                          └─ mods\
    ├─ GTM_Host.dll                   ├─ GTM_Host.dll
    └─ GTM\                           └─ GTM\
       └─ plugins\                      └─ plugins\
          └─ GTM_PC.asi                    └─ GTM_PC.asi
 ```
+
+The `mods` folder always sits next to `bin` or next to the executable.
 
 If ScriptHook VI is still installed, remove it first: `bin\xinput1_4.dll` and the folder `bin\shvi`. Two loaders at once do not work.
 

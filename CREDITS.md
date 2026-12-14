@@ -14,7 +14,7 @@ GrandTheftMenu would not exist without these projects and their developers. **Th
 
 | Project | By | What GrandTheftMenu uses |
 |---|---|---|
-| **[ViceTuner](https://github.com/HSgod/ps5-fpsunlocker-gta6)** (ps5-fpsunlocker-gta6) | [HSgod](https://github.com/HSgod) | **Included** in `GTM_Loader.elf` (version 2.2.0): FPS unlock, 120 Hz, frame generation, VRR, FOV, ultrawide, weather fix. The menu talks to its web interface, which was slightly adapted for that; its L1 + R1 + D-pad down 30 FPS shortcut is switched off ([changes & source](vicetuner-patch/)). License: GPL-3.0 |
+| **[ViceTuner](https://github.com/HSgod/ViceTuner)** (ps5-fpsunlocker-gta6) | [HSgod](https://github.com/HSgod) | **Included** in `GTM_Loader.elf` (version 2.3.1): FPS unlock, 120 Hz, frame generation, VRR, FOV, ultrawide, weather fix. The menu talks to its web interface, which was slightly adapted for that; its L1 + R1 + D-pad shortcuts are switched off ([changes & source](vicetuner-patch/)). License: GPL-3.0 |
 | **[Vice Mod Menu PS5](https://github.com/Kuroosh/vice-mod-menu-ps5)** | [Kuroosh](https://github.com/Kuroosh) | The base of the menu: injector, overlay, vehicle spawner, config |
 | **[Vice Suite](https://github.com/voidgrain/vice-suite)** | [voidgrain](https://github.com/voidgrain) | Model for the glass design of the interface (layout, icons, animations). License: CC BY-NC-SA |
 | **[VI-Patch](https://github.com/ZiZc3/VI-Patch)** | [ZiZc3](https://github.com/ZiZc3) | Patch data of the groups under *Patches* (first person, freecam, gyro aim, hidden settings and more) |
@@ -24,9 +24,9 @@ GrandTheftMenu would not exist without these projects and their developers. **Th
 
 | Project | By | Role |
 |---|---|---|
-| **[ScriptHook VI](https://github.com/modpapi/scripthook-vi)** | [modpapi](https://github.com/modpapi) and contributors | **Parts included** in `GTM_Host.dll` (since v0.8.0): support for the Xbox build, calling conventions, DirectX 12 overlay and native data, adapted for our own loader. `GTM_Host.dll` is therefore GPL-3.0-or-later; its source comes with every release. You no longer need to install ScriptHook VI. Its NativeDB names the game functions the menu calls (data CC BY 4.0) |
+| **[ScriptHook VI](https://github.com/modpapi/scripthook-vi)** | [modpapi](https://github.com/modpapi) and contributors | **Not included.** Earlier PC hosts adapted parts of it. The current `GTM_Host.dll` is a separate implementation (MinHook and Dear ImGui remain). Do not install ScriptHook VI beside GTM. |
 | **[Dear ImGui](https://github.com/ocornut/imgui)** · **[MinHook](https://github.com/TsudaKageyu/minhook)** | Omar Cornut · Tsuda Kageyu | **Included** in `GTM_Host.dll`: drawing and hooks. Licenses: MIT · BSD-2-Clause |
-| **[LarpCity](https://github.com/larpcity/larp)** | the LarpCity developers | **Required, not included.** Runs the Xbox Series build of GTA VI on Windows. The PC version also supports its fork **Vodka** by skuza |
+| **[LarpCity](https://github.com/larpcity/larp)** · **[larp-amd](https://github.com/iceboerg00/larp-amd)** · **[VODKA](https://github.com/skuza-oss/vodka)** · **[vodka-rdna](https://github.com/VGLALALA/vodka-rdna)** · **[MiniXS](https://github.com/Androtim/MiniXS)** | the LarpCity developers · iceboerg00 · skuza · VGLALALA · Androtim | **Required, not included.** Run the Xbox Series build of GTA VI on Windows. The PC version uses their `mods` folder; Gimzzy LARP lives on its author's Discord |
 | **Americas PC Menu** | the Americas developers | Reference for the Xbox build: memory layout of the inventory and money, entity and player addresses. Facts only, no code. License: GPL-3.0-or-later |
 | **[Kerosene](https://github.com/ACDevkit/Kerosene)** | ACDevkit and contributors | Reference for Xbox build addresses (entity lookup, map icons). License: MIT |
 | **gta6master** · **[vicehook](https://github.com/0x000NULL/vicehook)** · **[gta6-mod-sdk](https://github.com/KillianG/gta6-mod-sdk)** | gta6master contributors · Ethan Aldrich · [KillianG](https://github.com/KillianG) | Further references for the Xbox build. License: MIT |
@@ -36,8 +36,9 @@ GrandTheftMenu would not exist without these projects and their developers. **Th
 | Source | What for |
 |---|---|
 | **[rage.tools](https://rage.tools)** · [ragetools/vi-data](https://github.com/ragetools/vi-data), vi-natives, vi-scripting | Pictures and data of vehicles, weapons and characters in the preview, vehicle names, police map icons; on PC also the vehicle list of the Xbox build, native argument counts and handling field offsets |
-| **[scripthook-vi](https://github.com/modpapi/scripthook-vi)** by [modpapi](https://github.com/modpapi) | NativeDB: names and checks of the game's functions (natives). License: GPL-3.0 |
+| Menu headers `natives.hpp` plus the Xbox EXE | Native names, 64-bit hashes and catalog RVAs for the PC host |
 | **[Nunito Sans](https://fonts.google.com/specimen/Nunito+Sans)** | Interface font. License: SIL Open Font License 1.1 |
+| **IMZ Map Editor 1.0.2** | Object catalogue for Spawn Model. The packages include the IMZ MIT license. |
 | **[Noto Sans SC](https://github.com/google/fonts/tree/main/ofl/notosanssc)** | Chinese letters of the menu. License: SIL Open Font License 1.1 |
 | **[Sofia Sans Extra Condensed](https://fonts.google.com/specimen/Sofia+Sans+Extra+Condensed)** | Font of the button bar. License: SIL Open Font License 1.1 |
 

@@ -26,7 +26,7 @@ const PC_FILES = [
     pattern: /^GTM_v[\d.]+_PC-XBOX\.zip$/i,
     title: 'Menu + GTM Host + installer',
     text: 'Extract the complete ZIP and run the included installer with the game closed. It uses the files in the package, so setup works offline.',
-    points: ['LarpCity and Vodka', 'No ScriptHook VI required', 'Keyboard and controller support'],
+    points: [PC.runners, 'No ScriptHook VI required', 'Keyboard and controller support'],
     action: 'Download PC (XBOX) ZIP',
   },
 ]
@@ -51,7 +51,7 @@ const PS5_FILES = [
 const PC_REQUIREMENTS = [
   { icon: 'monitor', title: 'Windows 10 or 11', text: '64-bit with DirectX 12' },
   { icon: 'tag', title: 'GTA VI · Xbox Series ' + PC.version, text: 'Your own copy of game_scarlett_master.exe' },
-  { icon: 'cpu', title: 'LarpCity or Vodka', text: 'Installed and running the supported game build' },
+  { icon: 'cpu', title: PC.runners, text: 'Installed and running the supported game build' },
   { icon: 'keyboard', title: 'Keyboard or controller', text: 'Xbox, DualSense or DualShock 4' },
 ]
 

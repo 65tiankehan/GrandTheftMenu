@@ -78,6 +78,64 @@ export const FEATURES_VERSION = {
 
 export const CHANGELOG = [
  {
+  "version": "v0.8.5",
+  "date": "2026-12-14",
+  "title": "Interiors, model spawning and changes to movement, money and the shoulder camera",
+  "groups": [
+   {
+    "title": "PS5 and PC (XBOX)",
+    "items": [
+     {
+      "kind": "new",
+      "text": "**Spawn Model** adds people, animals and objects, including gas tanks and vault props. The vehicle spawner also lists trains and trailers."
+     },
+     {
+      "kind": "new",
+      "text": "**Teleport** adds named destinations, shops and interiors. Waypoint travel waits for ground and returns you to the starting point if it cannot find a landing."
+     },
+     {
+      "kind": "changed",
+      "text": "**Money** has separate wallet, bank and house stash actions, including opening a bank account and filling an empty wallet."
+     },
+     {
+      "kind": "changed",
+      "text": "**Movement and camera** changes cover sprint speed, collision while using no clip, and shoulder switching with a drawn firearm. Unarmed walking uses the game camera."
+     },
+     {
+      "kind": "changed",
+      "text": "**Police backup** changes how officers arrive and escort prisoners."
+     }
+    ]
+   },
+   {
+    "title": "PS5",
+    "items": [
+     {
+      "kind": "changed",
+      "text": "**ViceTuner 2.3.1** adds frame generation settings and updates the overlay for Smooth 2x and 3x. Its controller shortcuts are disabled."
+     }
+    ]
+   },
+   {
+    "title": "PC (XBOX)",
+    "items": [
+     {
+      "kind": "changed",
+      "text": "**Installer** accepts the runner folder, its bin folder or the executable for LarpCity, Vodka, larp-amd, Gimzzy, MiniXS and vodka-rdna."
+     },
+     {
+      "kind": "changed",
+      "text": "**GTM Host** and controller handling have been updated. The host uses the runner's mods directory."
+     },
+     {
+      "kind": "known",
+      "text": "**Testing** covers installation layouts and host logic. In-game verification is still pending for the four additional ports and the revised gameplay features."
+     }
+    ]
+   }
+  ]
+ },
+ {
   "version": "v0.8.2",
   "date": "2026-12-13",
   "title": "Police work, shoulder swap on foot, police cars and Chinese",
@@ -775,9 +833,9 @@ export const CREDITS = [
   ],
   "rows": [
    [
-    "**[ViceTuner](https://github.com/HSgod/ps5-fpsunlocker-gta6)** (ps5-fpsunlocker-gta6)",
+    "**[ViceTuner](https://github.com/HSgod/ViceTuner)** (ps5-fpsunlocker-gta6)",
     "[HSgod](https://github.com/HSgod)",
-    "**Included** in `GTM_Loader.elf` (version 2.2.0): FPS unlock, 120 Hz, frame generation, VRR, FOV, ultrawide, weather fix. The menu talks to its web interface, which was slightly adapted for that; its L1 + R1 + D-pad down 30 FPS shortcut is switched off ([changes & source](https://github.com/APOTHEKKER/GrandTheftMenu/tree/main/vicetuner-patch/)). License: GPL-3.0"
+    "**Included** in `GTM_Loader.elf` (version 2.3.1): FPS unlock, 120 Hz, frame generation, VRR, FOV, ultrawide, weather fix. The menu talks to its web interface, which was slightly adapted for that; its L1 + R1 + D-pad shortcuts are switched off ([changes & source](https://github.com/APOTHEKKER/GrandTheftMenu/tree/main/vicetuner-patch/)). License: GPL-3.0"
    ],
    [
     "**[Vice Mod Menu PS5](https://github.com/Kuroosh/vice-mod-menu-ps5)**",
@@ -812,7 +870,7 @@ export const CREDITS = [
    [
     "**[ScriptHook VI](https://github.com/modpapi/scripthook-vi)**",
     "[modpapi](https://github.com/modpapi) and contributors",
-    "**Parts included** in `GTM_Host.dll` (since v0.8.0): support for the Xbox build, calling conventions, DirectX 12 overlay and native data, adapted for our own loader. `GTM_Host.dll` is therefore GPL-3.0-or-later; its source comes with every release. You no longer need to install ScriptHook VI. Its NativeDB names the game functions the menu calls (data CC BY 4.0)"
+    "**Not included.** Earlier PC (XBOX) hosts adapted parts of it. The current `GTM_Host.dll` is a separate implementation (MinHook and Dear ImGui remain). Do not install ScriptHook VI beside GTM."
    ],
    [
     "**[Dear ImGui](https://github.com/ocornut/imgui)** · **[MinHook](https://github.com/TsudaKageyu/minhook)**",
@@ -820,9 +878,9 @@ export const CREDITS = [
     "**Included** in `GTM_Host.dll`: drawing and hooks. Licenses: MIT · BSD-2-Clause"
    ],
    [
-    "**[LarpCity](https://github.com/larpcity/larp)**",
-    "the LarpCity developers",
-    "**Required, not included.** Runs the Xbox Series build of GTA VI on Windows. The PC (XBOX) version also supports its fork **Vodka** by skuza"
+    "**[LarpCity](https://github.com/larpcity/larp)** · **[larp-amd](https://github.com/iceboerg00/larp-amd)** · **[VODKA](https://github.com/skuza-oss/vodka)** · **[vodka-rdna](https://github.com/VGLALALA/vodka-rdna)** · **[MiniXS](https://github.com/Androtim/MiniXS)**",
+    "the LarpCity developers · iceboerg00 · skuza · VGLALALA · Androtim",
+    "**Required, not included.** Run the Xbox Series build of GTA VI on Windows. The PC (XBOX) version uses their `mods` folder; Gimzzy LARP lives on its author's Discord"
    ],
    [
     "**Americas PC Menu**",
@@ -853,12 +911,16 @@ export const CREDITS = [
     "Pictures and data of vehicles, weapons and characters in the preview, vehicle names, police map icons; on PC (XBOX) also the vehicle list of the Xbox build, native argument counts and handling field offsets"
    ],
    [
-    "**[scripthook-vi](https://github.com/modpapi/scripthook-vi)** by [modpapi](https://github.com/modpapi)",
-    "NativeDB: names and checks of the game's functions (natives). License: GPL-3.0"
+    "Menu headers `natives.hpp` plus the Xbox EXE",
+    "Native names, 64-bit hashes and catalog RVAs for the PC (XBOX) host"
    ],
    [
     "**[Nunito Sans](https://fonts.google.com/specimen/Nunito+Sans)**",
     "Interface font. License: SIL Open Font License 1.1"
+   ],
+   [
+    "**IMZ Map Editor 1.0.2**",
+    "Object catalogue for Spawn Model. The packages include the IMZ MIT license."
    ],
    [
     "**[Noto Sans SC](https://github.com/google/fonts/tree/main/ofl/notosanssc)**",
@@ -5157,49 +5219,49 @@ export const RELEASES_FALLBACK = [
   "assets": [
    {
     "digest": "sha256:76c2a4c21d86aeaf9a76fc5aff5ba920bf062575da8422211f675405d83a8213",
-    "downloads": 0,
+    "downloads": 83,
     "name": "GTM.elf",
     "size": 25272408,
     "url": "https://github.com/APOTHEKKER/GrandTheftMenu/releases/download/v0.8.2/GTM.elf"
    },
    {
     "digest": "sha256:67807b875880bd1415f8b3d2b3d2077622d975387ff0f7041b31c74ebb101046",
-    "downloads": 0,
+    "downloads": 85,
     "name": "GTM_Loader.elf",
     "size": 25893112,
     "url": "https://github.com/APOTHEKKER/GrandTheftMenu/releases/download/v0.8.2/GTM_Loader.elf"
    },
    {
     "digest": "sha256:3a0542e1b9d58f8c5530aebdb2e29bf54e3cba4037b68e0008c361d7b494a595",
-    "downloads": 0,
+    "downloads": 63,
     "name": "GTM_PC_Installer.bat",
     "size": 12745,
     "url": "https://github.com/APOTHEKKER/GrandTheftMenu/releases/download/v0.8.2/GTM_PC_Installer.bat"
    },
    {
     "digest": "sha256:1fe17c29ead1f906ff4088b9a91fdac9b10896aac0921f178d05b661238b5a1a",
-    "downloads": 0,
+    "downloads": 58,
     "name": "GTM_v0.8.2_PC-XBOX-host-source.zip",
     "size": 2933503,
     "url": "https://github.com/APOTHEKKER/GrandTheftMenu/releases/download/v0.8.2/GTM_v0.8.2_PC-XBOX-host-source.zip"
    },
    {
     "digest": "sha256:e815036c5691583459a21135cdb01a47fb65345f18bfa4f72c002b73ca2a8a73",
-    "downloads": 0,
+    "downloads": 1168,
     "name": "GTM_v0.8.2_PC-XBOX.zip",
     "size": 19644682,
     "url": "https://github.com/APOTHEKKER/GrandTheftMenu/releases/download/v0.8.2/GTM_v0.8.2_PC-XBOX.zip"
    },
    {
     "digest": "sha256:2a05d3d85c9cb5c9cf8d32da6e6f2565a1c77e3eaf39c9e08ddef67686f13380",
-    "downloads": 0,
+    "downloads": 285,
     "name": "GTM_v0.8.2_PS5.zip",
     "size": 38448448,
     "url": "https://github.com/APOTHEKKER/GrandTheftMenu/releases/download/v0.8.2/GTM_v0.8.2_PS5.zip"
    },
    {
     "digest": "sha256:f0f48c278a2670d76fa210981ae702ea1eb3468eb7fddc4f05131a46d6af068c",
-    "downloads": 0,
+    "downloads": 184,
     "name": "SHA256SUMS.txt",
     "size": 517,
     "url": "https://github.com/APOTHEKKER/GrandTheftMenu/releases/download/v0.8.2/SHA256SUMS.txt"
@@ -5215,49 +5277,49 @@ export const RELEASES_FALLBACK = [
   "assets": [
    {
     "digest": "sha256:9b1feb8e1989b3183029979599e92ed2e1ac76d99794917e744821ed69c9db4a",
-    "downloads": 119,
+    "downloads": 126,
     "name": "GTM.elf",
     "size": 24665736,
     "url": "https://github.com/APOTHEKKER/GrandTheftMenu/releases/download/v0.8.0/GTM.elf"
    },
    {
     "digest": "sha256:e8a7cf9a4f74dd29c349119b7e19cbbadd26185f7fb655a80731fb9934efbaff",
-    "downloads": 140,
+    "downloads": 148,
     "name": "GTM_Loader.elf",
     "size": 25286904,
     "url": "https://github.com/APOTHEKKER/GrandTheftMenu/releases/download/v0.8.0/GTM_Loader.elf"
    },
    {
     "digest": "sha256:3a0542e1b9d58f8c5530aebdb2e29bf54e3cba4037b68e0008c361d7b494a595",
-    "downloads": 76,
+    "downloads": 113,
     "name": "GTM_PC_Installer.bat",
     "size": 12745,
     "url": "https://github.com/APOTHEKKER/GrandTheftMenu/releases/download/v0.8.0/GTM_PC_Installer.bat"
    },
    {
     "digest": "sha256:8793a9507cf6767c4d9e093933ae67e56522677f1ca4b27aade1d037eb58d2d4",
-    "downloads": 52,
+    "downloads": 74,
     "name": "GTM_v0.8.0_PC-XBOX-host-source.zip",
     "size": 1925050,
     "url": "https://github.com/APOTHEKKER/GrandTheftMenu/releases/download/v0.8.0/GTM_v0.8.0_PC-XBOX-host-source.zip"
    },
    {
     "digest": "sha256:ceb69dbb7129cc21da080f338922b4d4da518f760864c04dc46c17eab7ae056a",
-    "downloads": 907,
+    "downloads": 1742,
     "name": "GTM_v0.8.0_PC-XBOX.zip",
     "size": 19158692,
     "url": "https://github.com/APOTHEKKER/GrandTheftMenu/releases/download/v0.8.0/GTM_v0.8.0_PC-XBOX.zip"
    },
    {
     "digest": "sha256:e5fe5b1fc6da906271a88cb7e0b1e8a27edfbeb5112788497f13b6f8e259154c",
-    "downloads": 453,
+    "downloads": 489,
     "name": "GTM_v0.8.0_PS5.zip",
     "size": 38002785,
     "url": "https://github.com/APOTHEKKER/GrandTheftMenu/releases/download/v0.8.0/GTM_v0.8.0_PS5.zip"
    },
    {
     "digest": "sha256:2b9c5c69e170f7dbf15657a603a19a81dd3a317628af089af16929c77bdcd53b",
-    "downloads": 116,
+    "downloads": 124,
     "name": "SHA256SUMS.txt",
     "size": 517,
     "url": "https://github.com/APOTHEKKER/GrandTheftMenu/releases/download/v0.8.0/SHA256SUMS.txt"
@@ -5294,21 +5356,21 @@ export const RELEASES_FALLBACK = [
    },
    {
     "digest": "sha256:7058907515a64791d6e212e207bed950f280fe5a0c95a0ab25ddfdb7f30844a4",
-    "downloads": 87,
+    "downloads": 136,
     "name": "GTM_PC_Installer.bat",
     "size": 10672,
     "url": "https://github.com/APOTHEKKER/GrandTheftMenu/releases/download/v0.7.1/GTM_PC_Installer.bat"
    },
    {
     "digest": "sha256:bed53e2dec028c2d046c1463f18691282b7495bbc73e3cb558489ba938baa436",
-    "downloads": 12,
+    "downloads": 14,
     "name": "ScriptHookVI-fixed-source.zip",
     "size": 5760685,
     "url": "https://github.com/APOTHEKKER/GrandTheftMenu/releases/download/v0.7.1/ScriptHookVI-fixed-source.zip"
    },
    {
     "digest": "sha256:0841a5536c90ae9682bca91b8742725ac74bf50acdc8de491d049ce5e715510b",
-    "downloads": 16,
+    "downloads": 18,
     "name": "ScriptHookVI-fixed.dll",
     "size": 1272832,
     "url": "https://github.com/APOTHEKKER/GrandTheftMenu/releases/download/v0.7.1/ScriptHookVI-fixed.dll"
@@ -5331,14 +5393,14 @@ export const RELEASES_FALLBACK = [
   "assets": [
    {
     "digest": "sha256:b5213761eeef63a264842f751e748600672846a7426a243dd45b9f741d1f4470",
-    "downloads": 1927,
+    "downloads": 2394,
     "name": "GTM.elf",
     "size": 24608872,
     "url": "https://github.com/APOTHEKKER/GrandTheftMenu/releases/download/v0.7.0/GTM.elf"
    },
    {
     "digest": "sha256:910b864fd7e0343a383fc87d72da79a16db73b31b652026c65c060e3bbbfd186",
-    "downloads": 2,
+    "downloads": 3,
     "name": "GTM_Loader.elf",
     "size": 25237752,
     "url": "https://github.com/APOTHEKKER/GrandTheftMenu/releases/download/v0.7.0/GTM_Loader.elf"
@@ -5354,21 +5416,21 @@ export const RELEASES_FALLBACK = [
   "assets": [
    {
     "digest": "sha256:b203186f0010b428a154d1871154a25c043ecfef1b2e7e38b576c9a64d01b61b",
-    "downloads": 12,
+    "downloads": 17,
     "name": "GTM_PC.asi",
     "size": 23508480,
     "url": "https://github.com/APOTHEKKER/GrandTheftMenu/releases/download/pc-v0.1.1/GTM_PC.asi"
    },
    {
     "digest": "sha256:7058907515a64791d6e212e207bed950f280fe5a0c95a0ab25ddfdb7f30844a4",
-    "downloads": 1,
+    "downloads": 2,
     "name": "GTM_PC_Installer.bat",
     "size": 10672,
     "url": "https://github.com/APOTHEKKER/GrandTheftMenu/releases/download/pc-v0.1.1/GTM_PC_Installer.bat"
    },
    {
     "digest": "sha256:bed53e2dec028c2d046c1463f18691282b7495bbc73e3cb558489ba938baa436",
-    "downloads": 2,
+    "downloads": 4,
     "name": "ScriptHookVI-fixed-source.zip",
     "size": 5760685,
     "url": "https://github.com/APOTHEKKER/GrandTheftMenu/releases/download/pc-v0.1.1/ScriptHookVI-fixed-source.zip"
@@ -5382,7 +5444,7 @@ export const RELEASES_FALLBACK = [
    },
    {
     "digest": "sha256:d3d652e24d0d32654a775e899454c61ad948343ea7e4988a4f1571e95d983521",
-    "downloads": 13,
+    "downloads": 18,
     "name": "SHA256SUMS.txt",
     "size": 353,
     "url": "https://github.com/APOTHEKKER/GrandTheftMenu/releases/download/pc-v0.1.1/SHA256SUMS.txt"
@@ -5398,7 +5460,7 @@ export const RELEASES_FALLBACK = [
   "assets": [
    {
     "digest": "sha256:b203186f0010b428a154d1871154a25c043ecfef1b2e7e38b576c9a64d01b61b",
-    "downloads": 16,
+    "downloads": 29,
     "name": "GTM_PC.asi",
     "size": 23508480,
     "url": "https://github.com/APOTHEKKER/GrandTheftMenu/releases/download/pc-v0.1.0/GTM_PC.asi"
@@ -5412,7 +5474,7 @@ export const RELEASES_FALLBACK = [
    },
    {
     "digest": "sha256:8656a71cf17cd886c8b0d9b29670723d3091f3add00c66d45e879a9245ef6a42",
-    "downloads": 13,
+    "downloads": 26,
     "name": "SHA256SUMS.txt",
     "size": 164,
     "url": "https://github.com/APOTHEKKER/GrandTheftMenu/releases/download/pc-v0.1.0/SHA256SUMS.txt"

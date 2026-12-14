@@ -5,7 +5,7 @@ import { useEffect, useState } from 'react'
 import { PREVIEWS } from '../../menu/menuData.js'
 import { usePlatform } from '../Platform.jsx'
 import { CATALOGS, STATS } from '../content/generated.js'
-import { VICETUNER_PORT, VICETUNER_URL } from '../content/links.js'
+import { PC, VICETUNER_PORT, VICETUNER_URL } from '../content/links.js'
 import { useLiveMenu } from '../live/LiveMenu.jsx'
 import Section from '../ui/Section.jsx'
 import Reveal, { useInView } from '../ui/Reveal.jsx'
@@ -280,7 +280,7 @@ function InterfaceSpotlight() {
   const { undock, mode } = useLiveMenu()
   const { pc } = usePlatform()
   const cards = pc ? [
-    { icon: 'monitor', title: 'Windows', text: 'Use LarpCity or Vodka with the supported Xbox Series build.' },
+    { icon: 'monitor', title: 'Windows', text: PC.runners },
     { icon: 'keyboard', title: 'Keyboard', text: 'Press F5 in story mode. Navigate with the arrow keys and switch categories with Q and E.' },
     { icon: 'gamepad', title: 'Controller', text: 'Play with an Xbox controller, DualSense or DualShock 4.' },
     { icon: 'globe', title: 'English', text: 'The PC (XBOX) menu is available in English. German is available on PS5.' },

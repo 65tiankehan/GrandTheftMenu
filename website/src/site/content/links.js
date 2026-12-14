@@ -4,7 +4,7 @@ export const REPO_URL = `https://github.com/${REPO}`
 export const RELEASES_URL = `${REPO_URL}/releases`
 export const LATEST_URL = `${REPO_URL}/releases/latest`
 export const ISSUES_URL = `${REPO_URL}/issues`
-export const PC = { version: '1.0.2.1', installer: 'GTM_PC_Installer.bat' }
+export const PC = { version: '1.0.2.1', installer: 'GTM_PC_Installer.bat', runners: 'LarpCity, Vodka, larp-amd, Gimzzy, MiniXS, vodka-rdna' }
 export const DOCS = {
   pc: `${REPO_URL}/blob/main/docs/PC.md`,
   installation: `${REPO_URL}/blob/main/docs/INSTALLATION.md`,
@@ -13,7 +13,7 @@ export const DOCS = {
   credits: `${REPO_URL}/blob/main/CREDITS.md`,
   vicetunerPatch: `${REPO_URL}/tree/main/vicetuner-patch`,
 }
-export const VICETUNER_URL = 'https://github.com/HSgod/ps5-fpsunlocker-gta6'
+export const VICETUNER_URL = 'https://github.com/HSgod/ViceTuner'
 export const GAME = { version: '01.002.001', titleId: 'PPSA38500' }
 export const ELF_PORT = 9021
 export const VICETUNER_PORT = 6160

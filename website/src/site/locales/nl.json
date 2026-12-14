@@ -270,7 +270,6 @@
   "Installation": "Installatie",
   "Install on Windows": "Installeren op Windows",
   "Install on PS5": "Installeren op PS5",
-  "Use the same installer for LarpCity and Vodka.": "Gebruik dezelfde installatie voor LarpCity en Vodka.",
   "Use the loader for automatic startup with ViceTuner.": "Gebruik de lader voor automatisch opstarten met ViceTuner.",
   "Full guide": "Volledige gids",
   "Troubleshooting & questions": "Problemen oplossen & vragen",
@@ -388,5 +387,10 @@
   "title ID": "titel ID",
   "Toggle": "Schakelen",
   "Choice": "Keuze",
-  "Check the game version (**01.002.001**). Send the loader **before** starting the game, and wait until story mode has fully loaded.": "Controleer de spelversie (01.002.001). Stuur de lader voordat u het spel start, en wacht tot de verhaalmodus volledig geladen is."
+  "Check the game version (**01.002.001**). Send the loader **before** starting the game, and wait until story mode has fully loaded.": "Controleer de spelversie (01.002.001). Stuur de lader voordat u het spel start, en wacht tot de verhaalmodus volledig geladen is.",
+  "Welcome to **Leonida**": "Welkom in **Leonida**",
+  "Choose your platform": "Kies je platform",
+  "Don't Get Powerful": "Word niet machtig",
+  "Be Powerful!": "Wees machtig!",
+  "One installer for all listed PC ports.": "Eén installatieprogramma voor alle vermelde pc-ports."
 }

@@ -16,7 +16,7 @@ $ProgressPreference = 'SilentlyContinue'
 
 $repo = 'APOTHEKKER/GrandTheftMenu'
 $headers = @{ 'User-Agent' = 'GTM-PC-Installer'; 'Accept' = 'application/vnd.github+json' }
-$files = @('GTM\plugins\GTM_PC.asi', 'GTM\COPYING.txt', 'GTM\ImGui-LICENSE.txt', 'GTM\MinHook-LICENSE.txt', 'GTM_Host.dll')
+$files = @('GTM\plugins\GTM_PC.asi', 'GTM\ImGui-LICENSE.txt', 'GTM\MinHook-LICENSE.txt', 'GTM\NotoSansSC-OFL.txt', 'GTM\IMZ-LICENSE.txt', 'GTM_Host.dll')
 $knownProxy = 'D0DC566F7B29346BC190E65A1F2931B33A8E17753E24918E65D61D1B85BCAFCF'
 $script:stage = 0
 
@@ -87,6 +87,30 @@ function Get-ReleasePayload([string]$folder) {
     return $payload
 }
 
+function Resolve-GtmRunner([string]$path) {
+    $selected = Get-Item -LiteralPath $path -ErrorAction Stop
+    if (!$selected.PSIsContainer) {
+        if ($selected.Extension -ine '.exe') { throw 'Select a runner executable or its folder.' }
+        $exe = $selected
+    } else {
+        $dirs = @($selected.FullName)
+        if ($selected.Name -ine 'bin') { $dirs += Join-Path $selected.FullName 'bin' }
+        $known = @('larp.exe','larp-amd.exe','Gimzzy.exe','GimzzyLarp.exe','vodka.exe','vodka-rdna.exe','MiniXS.exe','victory-amd.exe')
+        $candidates = @(foreach ($dir in $dirs) {
+            if (Test-Path -LiteralPath $dir -PathType Container) {
+                Get-ChildItem -LiteralPath $dir -File -Filter '*.exe'
+            }
+        })
+        $matchesByName = @($candidates | Where-Object { $known -contains $_.Name })
+        if ($matchesByName.Count -eq 1) { $exe = $matchesByName[0] }
+        elseif ($candidates.Count -eq 1) { $exe = $candidates[0] }
+        else { throw 'Select the runner executable. The folder contains no unique runner.' }
+    }
+    $bin = $exe.Directory.FullName
+    $root = if ($exe.Directory.Name -ieq 'bin') { $exe.Directory.Parent.FullName } else { $bin }
+    return @{ Exe = $exe.FullName; Bin = $bin; Root = $root; Name = $exe.BaseName }
+}
+
 function Select-Runner {
     $folder = $env:GTM_ARG
     if (!$folder) {
@@ -97,31 +121,21 @@ function Select-Runner {
             try {
                 Add-Type -AssemblyName System.Windows.Forms
                 $dialog = New-Object System.Windows.Forms.FolderBrowserDialog
-                $dialog.Description = 'Select your LarpCity or VODKA folder'
+                $dialog.Description = 'Select the folder of your runner: LarpCity, larp-amd, VODKA, vodka-rdna, MiniXS or Gimzzy'
                 try {
                     if ($dialog.ShowDialog() -eq [System.Windows.Forms.DialogResult]::OK) { $folder = $dialog.SelectedPath }
                 } finally { $dialog.Dispose() }
             } catch { Say "   Folder picker unavailable. Enter the path below." 'Yellow' }
         }
-        if (!$folder) { $folder = Read-Host 'Runner folder' }
+        if (!$folder) { $folder = Read-Host 'Runner folder or executable' }
     }
     $folder = "$folder".Trim().Trim('"').Trim()
     if (!$folder -or !(Test-Path -LiteralPath $folder)) { throw "Folder or runner not found: $folder" }
-    $directory = (Get-Item -LiteralPath $folder -Force)
-    if (!$directory.PSIsContainer) {
-        if ($directory.Name -notin @('larp.exe','vodka.exe')) { throw 'Select the runner folder or its executable.' }
-        $directory = $directory.Directory
+    $runner = Resolve-GtmRunner $folder
+    if ($runner.Name -ieq 'victory-amd') {
+        throw 'This runner requires the separate VIctory installer.'
     }
-    $choices = @()
-    foreach ($candidate in @('vodka.exe','larp.exe','bin\larp.exe','bin\vodka.exe')) {
-        $path = Join-Path $directory.FullName $candidate
-        if (Test-Path -LiteralPath $path -PathType Leaf) { $choices += $path }
-    }
-    if ($choices.Count -ne 1) { throw 'Select a folder containing a single LarpCity or VODKA runner.' }
-    $exe = Get-Item -LiteralPath $choices[0]
-    $root = $exe.Directory.FullName
-    if ($exe.Name -eq 'larp.exe' -and $exe.Directory.Name -eq 'bin') { $root = $exe.Directory.Parent.FullName }
-    return @{ Exe = $exe.FullName; Bin = $exe.Directory.FullName; Root = $root; Name = $exe.BaseName }
+    return $runner
 }
 
 function Assert-RunnerClosed($runner) {
@@ -148,7 +162,7 @@ $created = [Collections.Generic.List[string]]::new()
 $moved = [Collections.Generic.List[object]]::new()
 $complete = $false
 try {
-    Step 'Select LarpCity or VODKA'
+    Step 'Select your runner'
     $runner = Select-Runner
     Assert-RunnerClosed $runner
     Say "   $($runner.Exe)" 'Green'
