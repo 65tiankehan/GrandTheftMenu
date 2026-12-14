@@ -1,3 +1,4 @@
+import { useId, useState } from 'react'
 import { useLocale } from '../Locale.jsx'
 // The people and projects GrandTheftMenu stands on, from CREDITS.md.
 import { CREDITS } from '../content/generated.js'
@@ -54,19 +55,28 @@ function FoundationCard({ row, index }) {
 
 function CompactGroup({ group, delay }) {
   const { tx } = useLocale()
+  const [open, setOpen] = useState(false)
+  const id = useId()
   return (
-    <Reveal delay={delay} className={`cr-compact glass-card ${group.columns.length > 2 ? 'cr-full' : ''}`}>
-      <h3>{tx(group.title)}</h3>
-      <ul>
-        {group.rows.map((row, i) => (
-          <li key={i}>
-            <span className="cr-compact-name"><Md>{row[0]}</Md></span>
-            {row.slice(1).map((text, index) => (
-              <span className="cr-compact-use" key={index}><Md>{text}</Md></span>
+    <Reveal delay={delay} className={`cr-compact glass-card ${group.columns.length > 2 ? 'cr-full' : ''} ${open ? 'is-open' : ''}`}>
+      <button type="button" className="cr-toggle" aria-expanded={open} aria-controls={id} onClick={() => setOpen((o) => !o)}>
+        <h3>{tx(group.title)}</h3>
+        <SiteIcon name="chevronDown" size={20} />
+      </button>
+      <div id={id} className="cr-fold" data-open={open} inert={!open}>
+        <div>
+          <ul>
+            {group.rows.map((row, i) => (
+              <li key={i}>
+                <span className="cr-compact-name"><Md>{row[0]}</Md></span>
+                {row.slice(1).map((text, index) => (
+                  <span className="cr-compact-use" key={index}><Md>{text}</Md></span>
+                ))}
+              </li>
             ))}
-          </li>
-        ))}
-      </ul>
+          </ul>
+        </div>
+      </div>
     </Reveal>
   )
 }

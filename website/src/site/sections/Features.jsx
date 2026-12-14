@@ -16,7 +16,7 @@ import './features.css'
 
 // Two categories have no line in the README's overview; these say the same thing in its voice.
 const EXTRA_SUMMARY = {
-  'Vice Extras': 'The extras of the Vice Mod Menu base: player, **wanted level & police**, weapons, vehicles with their own spawner, world & weather',
+  'Vice Extras': 'The extras of the menu: player, **wanted level & police**, weapons, vehicles with their own spawner, world & weather',
   'Info & Display': 'Language (**English, German & Chinese**), your own menu buttons, display mode, FPS counter and live game info',
 }
 

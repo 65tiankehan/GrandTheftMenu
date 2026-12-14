@@ -415,7 +415,7 @@
   "Experimental mission replay. Back up your save before trying it.": "Повторяйте экспериментальную миссию, подкрепляйте свои сбережения перед тем, как попробовать.",
   "Top up your bank balance or cash. Characters without a wallet receive deposits in the bank.": "Заполните свой банковский баланс или наличные. Персонажи без кошелька получают депозиты в банке.",
   "Spawn **287 vehicles** with preview cards. Repair or tune your ride and try the experimental handling editor.": "Спаун 287 автомобилей с картами предварительного просмотра. Почините или настройте свою поездку и попробуйте редактор экспериментальной обработки.",
-  "The extras of the Vice Mod Menu base: player, **wanted level & police**, weapons, vehicles with their own spawner, world & weather": "Дополнительная информация о базе меню Vice Mod: игрок, разыскиваемый уровень и полиция, оружие, транспортные средства со своим собственным нерестилителем, мир и погода",
+  "The extras of the menu: player, **wanted level & police**, weapons, vehicles with their own spawner, world & weather": "Дополнительная информация о меню: игрок, разыскиваемый уровень и полиция, оружие, транспортные средства со своим собственным нерестилителем, мир и погода",
   "Language (**English & German**), your own menu buttons, display mode, FPS counter and live game info": "Язык (английский и немецкий), собственные кнопки меню, режим отображения, счетчик FPS и информация о живой игре",
   "title ID": "Название: ID",
   "Toggle": "переключаться",
@@ -432,5 +432,9 @@
   "Spawn Model": "Создать модель",
   "Put people, animals, vehicles and **15,000+ objects** in front of you": "Ставьте перед собой людей, животных, машины и **более 15 000 объектов**",
   "Weather (14 types), time, traffic, wanted level, **police on the map** like in GTA V, **377 visual effects**, **open all interiors** and 565 interior teleports": "Погода (14 видов), время, трафик, уровень розыска, **полиция на карте** как в GTA V, **377 визуальных эффектов**, **открытие всех интерьеров** и 565 телепортов в интерьеры",
-  "Vice Extras": "Vice Extras"
+  "Vice Extras": "Vice Extras",
+  "Mute music": "Выключить музыку",
+  "Unmute music": "Включить музыку",
+  "Music volume": "Громкость музыки",
+  "Databases": "Базы данных"
 }

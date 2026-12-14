@@ -408,7 +408,7 @@
   "Experimental mission replay. Back up your save before trying it.": "Repetición de la misión experimental. Retrocedan su ahorro antes de intentarlo.",
   "Top up your bank balance or cash. Characters without a wallet receive deposits in the bank.": "Sube el saldo bancario o efectivo. Los personajes sin billetera reciben depósitos en el banco.",
   "Spawn **287 vehicles** with preview cards. Repair or tune your ride and try the experimental handling editor.": "Arrojó 287 vehículos con tarjetas de vista previa. Reparar o sintonizar su viaje y probar el editor de manipulación experimental.",
-  "The extras of the Vice Mod Menu base: player, **wanted level & police**, weapons, vehicles with their own spawner, world & weather": "Los extras de la base del menú Vice Mod: jugador, nivel buscado \" policía, armas, vehículos con su propio toldo, mundo \" tiempo",
+  "The extras of the menu: player, **wanted level & police**, weapons, vehicles with their own spawner, world & weather": "Los extras del menú: jugador, nivel buscado \" policía, armas, vehículos con su propio toldo, mundo \" tiempo",
   "Language (**English & German**), your own menu buttons, display mode, FPS counter and live game info": "Idioma (inglés > alemán), sus propios botones de menú, modo de visualización, contador FPS y información en vivo del juego",
   "title ID": "Título ID",
   "Choice": "Elección",
@@ -421,5 +421,9 @@
   "Spawn Model": "Generar modelo",
   "Put people, animals, vehicles and **15,000+ objects** in front of you": "Pon delante de ti personas, animales, vehículos y **más de 15.000 objetos**",
   "Weather (14 types), time, traffic, wanted level, **police on the map** like in GTA V, **377 visual effects**, **open all interiors** and 565 interior teleports": "Clima (14 tipos), hora, tráfico, nivel de búsqueda, **policía en el mapa** como en GTA V, **377 efectos visuales**, **abrir todos los interiores** y 565 teletransportes a interiores",
-  "Vice Extras": "Extras Vice"
+  "Vice Extras": "Extras Vice",
+  "Mute music": "Silenciar música",
+  "Unmute music": "Activar música",
+  "Music volume": "Volumen de la música",
+  "Databases": "Bases de datos"
 }

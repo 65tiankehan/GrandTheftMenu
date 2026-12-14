@@ -111,6 +111,7 @@ function EditionCard({ choice, selected, onChoose }) {
           <span className="edition-label">
             <b>{name}<span className="edition-patch">{patch}</span></b>
             <small>{detail}</small>
+            <span className="edition-tip" aria-hidden="true">{detail}</span>
           </span>
           <span className="edition-arrow"><SiteIcon name="arrowRight" size={21} /></span>
         </span>

@@ -1,0 +1,35 @@
+.wm {
+  position: relative;
+  display: inline-block;
+  white-space: pre;
+}
+.wm-size { visibility: hidden; }
+.wm-live {
+  position: absolute;
+  left: 0;
+  top: 0;
+  white-space: pre;
+}
+.wm-p {
+  color: #b35cff;
+}
+.wm-cursor {
+  display: inline-block;
+  width: 0.08em;
+  height: 0.85em;
+  margin-left: 0.08em;
+  vertical-align: -0.06em;
+  background: var(--color-accent);
+  animation: wm-blink 0.9s steps(2, start) infinite;
+}
+@keyframes wm-blink {
+  to { visibility: hidden; }
+}
+.wm-sr {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+}

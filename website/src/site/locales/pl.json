@@ -408,7 +408,7 @@
   "Experimental mission replay. Back up your save before trying it.": "Eksperymentalna powtórka misji. Backup swój save przed wypróbowaniem go.",
   "Top up your bank balance or cash. Characters without a wallet receive deposits in the bank.": "Dopełnij swój bilans bankowy lub gotówką. Znaki bez portfela otrzymują depozyty w banku.",
   "Spawn **287 vehicles** with preview cards. Repair or tune your ride and try the experimental handling editor.": "Spawn 287 pojazdów z podglądem kart. Napraw lub dostroić swoją jazdę i spróbuj eksperymentalny edytor obsługi.",
-  "The extras of the Vice Mod Menu base: player, **wanted level & police**, weapons, vehicles with their own spawner, world & weather": "Dodatki z bazy Vice Mod Menu: gracz, poszukiwany poziom i policja, broń, pojazdy z własnym spawner, świat & pogoda",
+  "The extras of the menu: player, **wanted level & police**, weapons, vehicles with their own spawner, world & weather": "Dodatki z menu: gracz, poszukiwany poziom i policja, broń, pojazdy z własnym spawner, świat & pogoda",
   "Language (**English & German**), your own menu buttons, display mode, FPS counter and live game info": "Język (angielski i niemiecki), własne przyciski menu, tryb wyświetlania, licznik FPS i informacje o grze na żywo",
   "title ID": "Tytuł ID",
   "Toggle": "Przełączanie",
@@ -425,5 +425,9 @@
   "Spawn Model": "Przywołaj model",
   "Put people, animals, vehicles and **15,000+ objects** in front of you": "Postaw przed sobą ludzi, zwierzęta, pojazdy i **ponad 15 000 obiektów**",
   "Weather (14 types), time, traffic, wanted level, **police on the map** like in GTA V, **377 visual effects**, **open all interiors** and 565 interior teleports": "Pogoda (14 rodzajów), czas, ruch, poziom poszukiwania, **policja na mapie** jak w GTA V, **377 efektów wizualnych**, **otwarcie wszystkich wnętrz** i 565 teleportów do wnętrz",
-  "Vice Extras": "Dodatki Vice"
+  "Vice Extras": "Dodatki Vice",
+  "Mute music": "Wycisz muzykę",
+  "Unmute music": "Włącz muzykę",
+  "Music volume": "Głośność muzyki",
+  "Databases": "Bazy danych"
 }

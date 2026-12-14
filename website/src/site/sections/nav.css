@@ -35,20 +35,28 @@
   justify-self: start;
 }
 .site-nav-brand {
+  position: relative;
   display: flex;
   align-items: center;
-  gap: 8px;
+  gap: clamp(16px, 1.6vw, 28px);
 }
+/* The logo is taller than the bar and hangs over its lower edge; the stacked shadows give it depth. */
 .site-nav-brand img {
-  width: 86px;
-  height: 72px;
-  object-fit: contain;
-  filter: drop-shadow(0 0 10px rgba(255, 24, 139, 0.35));
-  transition: transform 0.5s var(--ease-spring), filter 0.4s ease;
+  position: relative;
+  z-index: 2;
+  width: clamp(104px, 9vw, 132px);
+  height: auto;
+  margin: -30px 0 -46px;
+  transform-style: preserve-3d;
+  filter:
+    drop-shadow(1px 1px 0 #2b0a36)
+    drop-shadow(2px 2px 0 #1d0626)
+    drop-shadow(3px 3px 0 #12041a)
+    drop-shadow(0 8px 14px rgba(0, 0, 0, 0.5));
+  transition: transform 0.6s var(--ease-spring), filter 0.4s ease;
 }
 .site-nav-brand:hover img {
-  transform: rotate(-6deg) scale(1.08);
-  filter: drop-shadow(0 0 16px rgba(255, 24, 139, 0.8));
+  transform: perspective(700px) rotateY(-5deg) rotateX(2deg) scale(1.02);
 }
 .site-nav-name {
   font-family: var(--font-display);
@@ -199,7 +207,7 @@
 @media (min-width: 1200px) and (max-width: 1439px) {
   .site-nav-name { font-size: 26px; letter-spacing: .025em; }
   .site-nav-brand { gap: 4px; }
-  .site-nav-brand img { width: 70px; }
+  .site-nav-brand img { width: 96px; }
   .site-nav-links a { font-size: 15px; padding-inline: 5px; }
 }
 @media (min-width: 1700px) and (max-width: 1839px) {
@@ -230,7 +238,7 @@
 @media (max-width: 940px) {
   .site-nav .bug-button span { display: none; }
   .site-nav-brand { gap: 4px; }
-  .site-nav-brand img { width: 68px; height: 58px; }
+  .site-nav-brand img { width: 88px; }
   .site-nav-name { font-size: 24px; }
 }
 @media (max-width: 680px) {
@@ -238,14 +246,14 @@
 }
 @media (max-width: 620px) {
   .site-nav-inner { padding-inline: 8px; gap: 5px; }
-  .site-nav-brand img { width: 58px; height: 54px; }
+  .site-nav-brand img { width: 74px; }
   .site-nav .platform-switch button { padding: 0 6px; gap: 4px; }
   .site-nav .bug-button, .lang-select { padding-inline: 7px; }
   .site-nav-actions { gap: 5px; }
 }
 @media (max-width: 430px) {
   .site-nav-inner { padding-inline: 6px; gap: 4px; }
-  .site-nav-brand img { width: 50px; }
+  .site-nav-brand img { width: 62px; margin: -18px 0 -26px; }
   .site-nav-actions { gap: 4px; }
   .site-nav .bug-button, .site-nav-burger { width: 34px; padding: 0; }
   .site-nav .platform-switch button { padding: 0 4px; }

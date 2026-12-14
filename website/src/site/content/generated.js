@@ -968,16 +968,6 @@ export const CREDITS = [
     "**Included** in `GTM_Loader.elf` (version 2.3.1): FPS unlock, 120 Hz, frame generation, VRR, FOV, ultrawide, weather fix. The menu talks to its web interface, which was slightly adapted for that; its L1 + R1 + D-pad shortcuts are switched off ([changes & source](https://github.com/APOTHEKKER/GrandTheftMenu/tree/main/vicetuner-patch/)). License: GPL-3.0"
    ],
    [
-    "**[Vice Mod Menu PS5](https://github.com/Kuroosh/vice-mod-menu-ps5)**",
-    "[Kuroosh](https://github.com/Kuroosh)",
-    "The base of the menu: injector, overlay, vehicle spawner, config"
-   ],
-   [
-    "**[Vice Suite](https://github.com/voidgrain/vice-suite)**",
-    "[voidgrain](https://github.com/voidgrain)",
-    "Model for the glass design of the interface (layout, icons, animations). License: CC BY-NC-SA"
-   ],
-   [
     "**[VI-Patch](https://github.com/ZiZc3/VI-Patch)**",
     "[ZiZc3](https://github.com/ZiZc3)",
     "Patch data of the groups under *Patches* (first person, freecam, gyro aim, hidden settings and more)"
@@ -1059,6 +1049,47 @@ export const CREDITS = [
    [
     "**[Sofia Sans Extra Condensed](https://fonts.google.com/specimen/Sofia+Sans+Extra+Condensed)**",
     "Font of the button bar. License: SIL Open Font License 1.1"
+   ]
+  ]
+ },
+ {
+  "title": "Databases",
+  "columns": [
+   "Database"
+  ],
+  "rows": [
+   [
+    "[gtabase.com/de/gta-6](https://www.gtabase.com/de/gta-6/)"
+   ],
+   [
+    "[gta6.gg/overview](https://gta6.gg/overview/)"
+   ],
+   [
+    "[gta6.gg/natives](https://gta6.gg/natives/)"
+   ],
+   [
+    "[allgta6mods.com](https://allgta6mods.com/)"
+   ],
+   [
+    "[gta6map.io/de](https://gta6map.io/de)"
+   ],
+   [
+    "[jeanropke.github.io/GTAVIMap](https://jeanropke.github.io/GTAVIMap/)"
+   ],
+   [
+    "[map.stateofleonida.net](https://map.stateofleonida.net/)"
+   ],
+   [
+    "[meowdb.com/gta6](https://meowdb.com/gta6)"
+   ],
+   [
+    "[metaforge.app/gta-6/database](https://metaforge.app/gta-6/database)"
+   ],
+   [
+    "[gtadb.net/gta-6](https://gtadb.net/gta-6)"
+   ],
+   [
+    "[rage.tools](https://rage.tools/)"
    ]
   ]
  },
@@ -6646,21 +6677,21 @@ export const RELEASES_FALLBACK = [
   "assets": [
    {
     "digest": "sha256:2634bbd2b9aad345bb0d29eb60c9055bb91d2e46e00a3e3f09a8a362fee7d2b6",
-    "downloads": 3,
+    "downloads": 5,
     "name": "GTM.elf",
     "size": 28522280,
     "url": "https://github.com/APOTHEKKER/GrandTheftMenu/releases/download/v0.8.6/GTM.elf"
    },
    {
     "digest": "sha256:94c59ed7c562acf9b0fcb337ff00677ed5ba90200eb0346d7b8273cfa67c0f33",
-    "downloads": 3,
+    "downloads": 10,
     "name": "GTM_Loader.elf",
     "size": 29153528,
     "url": "https://github.com/APOTHEKKER/GrandTheftMenu/releases/download/v0.8.6/GTM_Loader.elf"
    },
    {
     "digest": "sha256:fd844b804fe7ee28e745d3b2912afd16f7802634cc6795baf743259b888caef8",
-    "downloads": 4,
+    "downloads": 8,
     "name": "GTM_PC_Installer.bat",
     "size": 30058,
     "url": "https://github.com/APOTHEKKER/GrandTheftMenu/releases/download/v0.8.6/GTM_PC_Installer.bat"

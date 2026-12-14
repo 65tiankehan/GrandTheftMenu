@@ -31,7 +31,7 @@ export default function Footer() {
 
         <div className="ft-cols">
           <div className="ft-brand">
-            <img src={`${import.meta.env.BASE_URL}ui/logo.png`} alt="GrandTheftMenu" width={120} height={102} />
+            <img src={`${import.meta.env.BASE_URL}ui/logo-v2.webp`} alt="GrandTheftMenu" width={150} height={150} />
             <p>{tx("The mod menu for GTA VI on PC (XBOX) and PS5 – story mode only.")}</p>
           </div>
           <nav aria-label={tx("Sections")}>

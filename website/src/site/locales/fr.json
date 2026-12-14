@@ -402,7 +402,7 @@
   "Experimental mission replay. Back up your save before trying it.": "Rejouer une mission expérimentale, sauvegarder votre épargne avant de l'essayer.",
   "Top up your bank balance or cash. Characters without a wallet receive deposits in the bank.": "Remplissez votre solde bancaire ou de l'argent comptant. Les personnages sans portefeuille reçoivent des dépôts dans la banque.",
   "Spawn **287 vehicles** with preview cards. Repair or tune your ride and try the experimental handling editor.": "Spawn 287 véhicules avec des cartes de prévisualisation. Réparez ou accordez votre conduite et essayez l'éditeur de manipulation expérimentale.",
-  "The extras of the Vice Mod Menu base: player, **wanted level & police**, weapons, vehicles with their own spawner, world & weather": "Les extras de la base de menu Vice Mod: joueur, niveau recherché & police, armes, véhicules avec leur propre géniteur, monde et météo",
+  "The extras of the menu: player, **wanted level & police**, weapons, vehicles with their own spawner, world & weather": "Les extras du menu: joueur, niveau recherché & police, armes, véhicules avec leur propre géniteur, monde et météo",
   "Language (**English & German**), your own menu buttons, display mode, FPS counter and live game info": "Langue (anglais et allemand), vos propres boutons de menu, mode d'affichage, compteur FPS et live game info",
   "title ID": "ID du titre",
   "Toggle": "Basculer",
@@ -419,5 +419,9 @@
   "Put people, animals, vehicles and **15,000+ objects** in front of you": "Placez devant vous des personnes, des animaux, des véhicules et **plus de 15 000 objets**",
   "Weather (14 types), time, traffic, wanted level, **police on the map** like in GTA V, **377 visual effects**, **open all interiors** and 565 interior teleports": "Météo (14 types), heure, circulation, niveau de recherche, **police sur la carte** comme dans GTA V, **377 effets visuels**, **ouverture de tous les intérieurs** et 565 téléportations intérieures",
   "Vice Extras": "Extras Vice",
-  "Missions": "Missions"
+  "Missions": "Missions",
+  "Mute music": "Couper la musique",
+  "Unmute music": "Réactiver la musique",
+  "Music volume": "Volume de la musique",
+  "Databases": "Bases de données"
 }

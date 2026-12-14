@@ -405,7 +405,7 @@
   "Experimental mission replay. Back up your save before trying it.": "Experimentelle Missionswiederholung. Sichere zuerst deinen Spielstand.",
   "Top up your bank balance or cash. Characters without a wallet receive deposits in the bank.": "Fülle dein Konto oder Bargeld auf. Bei Figuren ohne Geldbörse geht der Betrag aufs Konto.",
   "Spawn **287 vehicles** with preview cards. Repair or tune your ride and try the experimental handling editor.": "287 Fahrzeuge mit Vorschaukarten. Repariere und tune dein Fahrzeug oder teste den experimentellen Handling-Editor.",
-  "The extras of the Vice Mod Menu base: player, **wanted level & police**, weapons, vehicles with their own spawner, world & weather": "Die Extras der Vice Mod Menübasis: Spieler, gesuchtes Level & Polizei, Waffen, Fahrzeuge mit eigenem Spawner, Welt & Wetter",
+  "The extras of the menu: player, **wanted level & police**, weapons, vehicles with their own spawner, world & weather": "Die Extras des Menüs: Spieler, gesuchtes Level & Polizei, Waffen, Fahrzeuge mit eigenem Spawner, Welt & Wetter",
   "Language (**English & German**), your own menu buttons, display mode, FPS counter and live game info": "Sprache (Englisch & Deutsch), eigene Menü-Buttons, Anzeigemodus, FPS-Zähler und Live Game Info",
   "title ID": "Titel ID",
   "Toggle": "Umschalter",
@@ -424,5 +424,9 @@
   "Weather (14 types), time, traffic, wanted level, **police on the map** like in GTA V, **377 visual effects**, **open all interiors** and 565 interior teleports": "Wetter (14 Arten), Zeit, Verkehr, Fahndungslevel, **Polizei auf der Karte** wie in GTA V, **377 visuelle Effekte**, **alle Innenräume öffnen** und 565 Innenraum-Teleports",
   "Patches": "Patches",
   "Vice Extras": "Vice Extras",
-  "Info & Display": "Info & Anzeige"
+  "Info & Display": "Info & Anzeige",
+  "Mute music": "Musik stummschalten",
+  "Unmute music": "Musik einschalten",
+  "Music volume": "Musiklautstärke",
+  "Databases": "Datenbanken"
 }

@@ -3,6 +3,7 @@ import { LanguageSelect, useLocale } from '../Locale.jsx'
 import { useEffect, useState } from 'react'
 import { PlatformSwitch } from '../Platform.jsx'
 import { REPO_URL } from '../content/links.js'
+import Wordmark from '../ui/Wordmark.jsx'
 import { GitHubMark, SiteIcon } from '../ui/icons.jsx'
 import './nav.css'
 
@@ -69,10 +70,8 @@ export default function Nav() {
       <div className="site-nav-inner">
         <div className="site-nav-identity">
           <a href="#top" className="site-nav-brand" onClick={() => setOpen(false)} aria-label={"GrandTheftMenu – " + tx("Back to top")}>
-            <img src={`${import.meta.env.BASE_URL}ui/logo.png`} alt="" width={86} height={72} draggable={false} />
-            <span className="site-nav-name">
-              Grand<b>Theft</b>Menu
-            </span>
+            <img src={`${import.meta.env.BASE_URL}ui/logo-v2.webp`} alt="" width={132} height={132} draggable={false} />
+            <Wordmark />
           </a>
           <a href={REPO_URL} target="_blank" rel="noreferrer noopener" className="site-nav-icon" aria-label={tx("GitHub repository")}>
             <GitHubMark size={20} />

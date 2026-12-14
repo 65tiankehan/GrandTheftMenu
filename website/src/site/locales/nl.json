@@ -398,7 +398,7 @@
   "Experimental mission replay. Back up your save before trying it.": "Een herhaling van een experimentele missie.",
   "Top up your bank balance or cash. Characters without a wallet receive deposits in the bank.": "Uw banksaldo of contant geld bijvullen. Tekens zonder portemonnee ontvangen stortingen op de bank.",
   "Spawn **287 vehicles** with preview cards. Repair or tune your ride and try the experimental handling editor.": "Spawn 287 voertuigen met preview kaarten. Reparatie of tune uw rit en probeer de experimentele handling editor.",
-  "The extras of the Vice Mod Menu base: player, **wanted level & police**, weapons, vehicles with their own spawner, world & weather": "De extra's van de Vice Mod Menu basis: speler, gezocht niveau & politie, wapens, voertuigen met hun eigen spawner, wereld en weer",
+  "The extras of the menu: player, **wanted level & police**, weapons, vehicles with their own spawner, world & weather": "De extra's van het menu: speler, gezocht niveau & politie, wapens, voertuigen met hun eigen spawner, wereld en weer",
   "Language (**English & German**), your own menu buttons, display mode, FPS counter and live game info": "Taal (Engels & Duits), eigen menuknoppen, weergavemodus, FPS-teller en live game info",
   "title ID": "titel ID",
   "Toggle": "Schakelen",
@@ -413,5 +413,9 @@
   "Put people, animals, vehicles and **15,000+ objects** in front of you": "Zet mensen, dieren, voertuigen en **meer dan 15.000 objecten** voor je neer",
   "Weather (14 types), time, traffic, wanted level, **police on the map** like in GTA V, **377 visual effects**, **open all interiors** and 565 interior teleports": "Weer (14 soorten), tijd, verkeer, gezocht-niveau, **politie op de kaart** zoals in GTA V, **377 visuele effecten**, **alle interieurs openen** en 565 interieur-teleports",
   "Patches": "Patches",
-  "Vice Extras": "Vice Extras"
+  "Vice Extras": "Vice Extras",
+  "Mute music": "Muziek dempen",
+  "Unmute music": "Muziek aanzetten",
+  "Music volume": "Muziekvolume",
+  "Databases": "Databases"
 }

@@ -408,7 +408,7 @@
   "Experimental mission replay. Back up your save before trying it.": "Deneysel görev yeniden oyna. Onu denemeden önce kurtarmanızı geri edin.",
   "Top up your bank balance or cash. Characters without a wallet receive deposits in the bank.": "Banka bakiyeniz veya nakit. Bir cüzdan olmadan karakterler bankada depozito alır.",
   "Spawn **287 vehicles** with preview cards. Repair or tune your ride and try the experimental handling editor.": "Spawn 287 aracı önbellek kartları ile. sürüşünüzü tamir edin ve deneysel işleme editörü deneyin.",
-  "The extras of the Vice Mod Menu base: player, **wanted level & police**, weapons, vehicles with their own spawner, world & weather": "Vice Mod Menu üssünün ekstraları: oyuncu, seviye ve polis, silah, araçları kendi spawner, dünya ve hava durumu ile",
+  "The extras of the menu: player, **wanted level & police**, weapons, vehicles with their own spawner, world & weather": "Menünün ekstraları: oyuncu, seviye ve polis, silah, araçları kendi spawner, dünya ve hava durumu ile",
   "Language (**English & German**), your own menu buttons, display mode, FPS counter and live game info": "Dil (İngilizce & Almanca), kendi menü düğmeleri, ekran modu, FPS sayacı ve canlı oyun bilgileri",
   "title ID": "Oyun kimliği",
   "Toggle": "Anahtar",
@@ -426,5 +426,9 @@
   "Put people, animals, vehicles and **15,000+ objects** in front of you": "Önüne insanlar, hayvanlar, araçlar ve **15.000’den fazla nesne** koy",
   "Weather (14 types), time, traffic, wanted level, **police on the map** like in GTA V, **377 visual effects**, **open all interiors** and 565 interior teleports": "Hava (14 tür), saat, trafik, aranma seviyesi, GTA V’deki gibi **haritada polis**, **377 görsel efekt**, **tüm iç mekânları açma** ve 565 iç mekân ışınlaması",
   "Vice Extras": "Vice Extras",
-  "Info & Display": "Bilgi ve ekran"
+  "Info & Display": "Bilgi ve ekran",
+  "Mute music": "Müziği sessize al",
+  "Unmute music": "Müziği aç",
+  "Music volume": "Müzik sesi",
+  "Databases": "Veritabanları"
 }

@@ -15,8 +15,6 @@ GrandTheftMenu would not exist without these projects and their developers. **Th
 | Project | By | What GrandTheftMenu uses |
 |---|---|---|
 | **[ViceTuner](https://github.com/HSgod/ViceTuner)** (ps5-fpsunlocker-gta6) | [HSgod](https://github.com/HSgod) | **Included** in `GTM_Loader.elf` (version 2.3.1): FPS unlock, 120 Hz, frame generation, VRR, FOV, ultrawide, weather fix. The menu talks to its web interface, which was slightly adapted for that; its L1 + R1 + D-pad shortcuts are switched off ([changes & source](vicetuner-patch/)). License: GPL-3.0 |
-| **[Vice Mod Menu PS5](https://github.com/Kuroosh/vice-mod-menu-ps5)** | [Kuroosh](https://github.com/Kuroosh) | The base of the menu: injector, overlay, vehicle spawner, config |
-| **[Vice Suite](https://github.com/voidgrain/vice-suite)** | [voidgrain](https://github.com/voidgrain) | Model for the glass design of the interface (layout, icons, animations). License: CC BY-NC-SA |
 | **[VI-Patch](https://github.com/ZiZc3/VI-Patch)** | [ZiZc3](https://github.com/ZiZc3) | Patch data of the groups under *Patches* (first person, freecam, gyro aim, hidden settings and more) |
 | **LeonidaLoader / LeonidaMenu** (v0.4b – v0.6) | the Leonida developers | The main reference for reverse engineering: story detection, mission replay, Model Changer & story swap, animal attack, giving weapons, money, teleport |
 
@@ -41,6 +39,26 @@ GrandTheftMenu would not exist without these projects and their developers. **Th
 | **IMZ Map Editor 1.0.2** | Object catalogue for Spawn Model. The packages include the IMZ MIT license. |
 | **[Noto Sans SC](https://github.com/google/fonts/tree/main/ofl/notosanssc)** | Chinese letters of the menu. License: SIL Open Font License 1.1 |
 | **[Sofia Sans Extra Condensed](https://fonts.google.com/specimen/Sofia+Sans+Extra+Condensed)** | Font of the button bar. License: SIL Open Font License 1.1 |
+
+## 🗄️ Databases
+
+Databases we use as sources for the menu's data:
+
+| Database |
+|---|
+| [gtabase.com/de/gta-6](https://www.gtabase.com/de/gta-6/) |
+| [gta6.gg/overview](https://gta6.gg/overview/) |
+| [gta6.gg/natives](https://gta6.gg/natives/) |
+| [allgta6mods.com](https://allgta6mods.com/) |
+| [gta6map.io/de](https://gta6map.io/de) |
+| [jeanropke.github.io/GTAVIMap](https://jeanropke.github.io/GTAVIMap/) |
+| [map.stateofleonida.net](https://map.stateofleonida.net/) |
+| [meowdb.com/gta6](https://meowdb.com/gta6) |
+| [metaforge.app/gta-6/database](https://metaforge.app/gta-6/database) |
+| [gtadb.net/gta-6](https://gtadb.net/gta-6) |
+| [rage.tools](https://rage.tools/) |
+
+---
 
 ## 🛠️ Tools
 
