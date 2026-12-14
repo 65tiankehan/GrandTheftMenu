@@ -5,6 +5,7 @@ import { LiveMenuProvider } from './live/LiveMenu.jsx'
 import { PlatformProvider } from './Platform.jsx'
 import { LocaleProvider } from './Locale.jsx'
 import PlatformEntry from './PlatformEntry.jsx'
+import MusicPlayer from './ui/MusicPlayer.jsx'
 import Toaster from './ui/Toaster.jsx'
 import Nav from './sections/Nav.jsx'
 import Hero from './sections/Hero.jsx'
@@ -95,6 +96,7 @@ export default function Site() {
     <PlatformProvider>
       <LocaleProvider>
         <PlatformEntry><SiteContent /></PlatformEntry>
+        <MusicPlayer />
       </LocaleProvider>
     </PlatformProvider>
   )
