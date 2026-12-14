@@ -41,7 +41,7 @@ The installer then
 - checks every file with SHA-256,
 - puts `GTM_Host.dll` into the runner's `mods` folder and `GTM_PC.asi` into `mods\GTM\plugins`,
 - moves an old **ScriptHook VI** installation made by our previous installer out of the way,
-- saves everything it replaces under **`GTM-backups`** in the runner folder and restores it if something goes wrong.
+- restores everything if something goes wrong, and asks whether to keep a backup of replaced files under **`GTM-backups`** in the runner folder (Enter = no).
 
 Run it again for every update. **Only the installer file?** `GTM_PC_Installer.bat` also works without the ZIP: it downloads the newest package from this repository by itself.
 

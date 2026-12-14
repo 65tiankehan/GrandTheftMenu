@@ -14,6 +14,26 @@ Since v0.8.0 every release contains one package for PS5 (`GTM_v…_PS5.zip`) and
 
 ---
 
+## 🏷️ v0.8.6 — 2026-12-14
+
+**PC: money works again, new installer**
+
+### 💻 PC
+
+- 🐛 **Money**: every money button answered *The game refused it* in v0.8.5. Wallet, bank, stash and *Open bank account* work again (checked in the game with LarpCity).
+- 🔧 **Bank**: once the checking account has reached the game's limit for your story progress, the money goes into the savings account. The bank balance counts both.
+- ✨ **New installer**: start screen, it also searches subfolders for your runner, and it asks whether to keep a backup of the files it replaces.
+
+### 🎮 PS5
+
+- The PS5 files are the same as in v0.8.5.
+
+### ⚠️ Known
+
+- PS5: *Bank +…* may answer *The game refused it* once the checking account is full. The change for this is not in the PS5 files yet.
+
+---
+
 ## 🏷️ v0.8.5 — 2026-12-14
 
 **Open all interiors, Spawn Model, teleport destinations, rebuilt money, movement, shoulder camera and police backup**

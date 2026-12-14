@@ -15,7 +15,7 @@
 
 Player, weapons, vehicles, animals, missions, weather and more, right in the game with your controller.
 Native 4K interface, picture previews and a built-in **ViceTuner** for FPS, 120 Hz and frame generation.
-**New in v0.8.5** · Spawn people and objects, visit shops and interiors, manage wallet, bank and stash balances, and switch shoulders with a drawn firearm.
+**New in v0.8.6** · Money works again on PC, and the PC installer is new.
 
 [![Latest version](https://img.shields.io/github/v/release/APOTHEKKER/GrandTheftMenu?style=for-the-badge&label=Version&color=e4167a)](https://github.com/APOTHEKKER/GrandTheftMenu/releases/latest)
 [![Downloads](https://img.shields.io/github/downloads/APOTHEKKER/GrandTheftMenu/total?style=for-the-badge&label=Downloads&color=2ea44f)](https://github.com/APOTHEKKER/GrandTheftMenu/releases)
@@ -73,8 +73,8 @@ Get the files from **[Releases](https://github.com/APOTHEKKER/GrandTheftMenu/rel
 
 | File | What for |
 |---|---|
-| 🎮 **`GTM_v0.8.5_PS5.zip`** ⭐ | **PS5.** `GTM_Loader.elf` (recommended, with ViceTuner), `GTM.elf` (menu only) and a short guide |
-| 💻 **`GTM_v0.8.5_PC-XBOX.zip`** ⭐ | **PC.** The menu, GTM Host and the installer for six Windows runners – see [docs/PC.md](docs/PC.md) |
+| 🎮 **`GTM_v0.8.6_PS5.zip`** ⭐ | **PS5.** `GTM_Loader.elf` (recommended, with ViceTuner), `GTM.elf` (menu only) and a short guide |
+| 💻 **`GTM_v0.8.6_PC-XBOX.zip`** ⭐ | **PC.** The menu, GTM Host and the installer for six Windows runners – see [docs/PC.md](docs/PC.md) |
 | 🎮 `GTM_Loader.elf` · `GTM.elf` | The PS5 files on their own, ready to send |
 | 💻 `GTM_PC_Installer.bat` | The PC installer on its own: downloads the newest PC package by itself |
 | `SHA256SUMS.txt` | Checksums of all files |
@@ -99,7 +99,7 @@ GrandTheftMenu also runs on Windows: the **Xbox Series build of GTA VI (1.0.2.1)
 | | |
 |---|---|
 | ✅ **Runs under** | Xbox Series build **1.0.2.1** |
-| ⚡ **Install** | Unpack **`GTM_v0.8.5_PC-XBOX.zip`**, double-click **`GTM_PC_Installer.bat`** and select your runner folder or executable |
+| ⚡ **Install** | Unpack **`GTM_v0.8.6_PC-XBOX.zip`**, double-click **`GTM_PC_Installer.bat`** and select your runner folder or executable |
 | ⌨️ **Open the menu** | **`F5`** · `Q` / `E` category · arrows · `Enter` · `Esc` back |
 | 🎮 **Controller** | **L3 + R3 + L1 + R1** (Xbox: LS + RS + LB + RB) |
 | 🧍 **Included** | Player, Weapons, Money, Vehicles (spawner with 287 vehicles), Model Changer, Bodyguards, World, Missions (experimental) |
