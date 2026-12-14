@@ -1,53 +1,73 @@
-import { useState } from 'react'
+import { useEffect, useRef, useState } from 'react'
 import { useLocale } from '../Locale.jsx'
 import './spotlights.css'
 
-function Cruiser() {
+// The arrest photo (public/ui/arrest.webp, 1024 x 1024). The overlays are placed in percent of
+// the photo: the light bar on the car roof, the officer's cigarette and his mouth.
+function ArrestScene() {
   return (
-    <svg className="cruiser" viewBox="0 0 600 360" aria-hidden="true">
-      <defs>
-        <linearGradient id="hood" x2="0" y2="1">
-          <stop stopColor="#8291c2"/><stop offset=".34" stopColor="#283558"/><stop offset="1" stopColor="#070818"/>
-        </linearGradient>
-        <linearGradient id="glass">
-          <stop stopColor="#2365c2"/><stop offset=".52" stopColor="#111128"/><stop offset="1" stopColor="#a62858"/>
-        </linearGradient>
-      </defs>
-      <ellipse cx="300" cy="298" rx="257" ry="25" fill="#030411"/>
-      <g className="patrol-body">
-        <path fill="#060815" stroke="#969cc9" strokeWidth="3" d="M92 288V168L145 126 186 63Q300 47 414 63L455 126 508 168V288L460 293V280H140V293Z"/>
-        <path fill="url(#glass)" d="M158 128 191 70Q300 56 409 70L442 128Z"/>
-        <path fill="#eaeeff" opacity=".17" d="M199 70L143 150H184L247 66H262L203 150H215L278 64Z"/>
-        <path fill="url(#hood)" d="M91 166L151 126H449L509 166 480 185H120Z"/>
-        <path fill="#121324" d="M180 133H420L394 153H206Z"/>
-        <path fill="#030411" d="M174 176H426L401 217H199Z"/>
-        {[184,193,202,211].map(y => <path key={y} stroke="#404664" strokeWidth="3" d={`M204 ${y}h192`}/>)}
-        <path fill="url(#hood)" d="M88 215L176 220 202 231H398L424 220 512 215V262L465 271H135L88 262Z"/>
-        <text x="300" y="257" fontWeight="900" fontSize="26" letterSpacing="7" textAnchor="middle" fill="white">POLICE</text>
-        {['blue','red'].map((side,i) => (
-          <g key={side} transform={i ? 'translate(600 0) scale(-1 1)' : undefined}>
-            <path fill="#14152c" stroke="#8d94b2" d="M151 127L127 101H84Q76 126 109 126Z"/>
-            <path fill="#edf8ff" className="headlamp" d="M98 174L174 180 189 205 113 198Z"/>
-            <path stroke="#effaff" strokeWidth="5" d="M110 239l49 6"/>
-            <g className={side + ' siren'}>
-              <rect x="202" width="95" y="42" height="14" rx="4"/>
-              <rect x="220" y="40" width="57" height="6" fill="white"/>
-              <path d="M112 156L215 129H258L168 146Z" opacity=".65"/>
-              <rect x="229" y="191" width="39" height="8" rx="2"/>
-              <path opacity=".6" d="M68 314L232 305 184 329 35 340Z"/>
-            </g>
-          </g>
-        ))}
-      </g>
-    </svg>
+    <div className="arrest">
+      <img className="arrest-photo" src={import.meta.env.BASE_URL + 'ui/arrest.webp'} alt=""
+        width={1024} height={1024} loading="lazy" decoding="async" draggable={false} />
+      <span className="arrest-spill blue" />
+      <span className="arrest-spill red" />
+      <span className="arrest-bar blue" />
+      <span className="arrest-bar red" />
+      <svg className="arrest-filters" width="0" height="0" aria-hidden="true">
+        <filter id="arrest-smoke-filter" x="-60%" y="-60%" width="220%" height="220%">
+          <feTurbulence type="fractalNoise" baseFrequency="0.03 0.08" numOctaves="2" seed="4" />
+          <feDisplacementMap in="SourceGraphic" scale="16" xChannelSelector="R" yChannelSelector="G" />
+          <feGaussianBlur stdDeviation="1.1" />
+        </filter>
+      </svg>
+      <span className="arrest-ember" />
+      <span className="arrest-smoke from-tip">
+        <i /><i /><i /><i /><i />
+      </span>
+      <span className="arrest-smoke from-mouth">
+        <i /><i /><i />
+      </span>
+    </div>
   )
+}
+
+// Tilts the photo toward the pointer, as on the platform cards, and only animates while visible.
+function usePatrolMotion() {
+  const card = useRef(null)
+  useEffect(() => {
+    const el = card.current
+    const still = window.matchMedia('(prefers-reduced-motion: reduce)').matches
+    const io = new IntersectionObserver(([e]) => el.classList.toggle('is-live', e.isIntersecting), { threshold: 0.15 })
+    io.observe(el)
+    if (still) return () => io.disconnect()
+    const move = (event) => {
+      if (event.pointerType === 'touch') return
+      const box = el.getBoundingClientRect()
+      const x = Math.max(0, Math.min(1, (event.clientX - box.left) / box.width))
+      const y = Math.max(0, Math.min(1, (event.clientY - box.top) / box.height))
+      el.style.setProperty('--tilt-x', (0.5 - y) * 6 + 'deg')
+      el.style.setProperty('--tilt-y', (x - 0.5) * 8 + 'deg')
+      el.style.setProperty('--drift', (0.5 - x) * 3 + '%')
+    }
+    const leave = () => ['--tilt-x', '--tilt-y', '--drift'].forEach((v) => el.style.removeProperty(v))
+    el.addEventListener('pointermove', move)
+    el.addEventListener('pointerleave', leave)
+    return () => {
+      io.disconnect()
+      el.removeEventListener('pointermove', move)
+      el.removeEventListener('pointerleave', leave)
+    }
+  }, [])
+  return card
 }
 
 export function Patrol() {
   const { tx } = useLocale()
+  const card = usePatrolMotion()
   return (
-    <article className="patrol" id="police">
-      <div className="patrol-art" aria-hidden="true"><Cruiser /></div>
+    <article className="patrol" id="police" ref={card}>
+      <div className="patrol-art" aria-hidden="true" />
+      <div className="arrest-stage" aria-hidden="true"><ArrestScene /></div>
       <div className="sc-copy">
         <span className="sc-kicker"><strong>{tx('New')}</strong> {tx('Model Changer')}</span>
         <h3 className="sc-title">{tx('Good cop.')} <span>{tx('Bad cop.')}</span></h3>

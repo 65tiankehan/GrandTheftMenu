@@ -1,7 +1,6 @@
 .patrol, .sky-view {
   position: relative;
   isolation: isolate;
-  overflow: hidden;
   border-radius: 28px;
   border: 1px solid #ffffff30;
   background: #0a0b20;
@@ -10,7 +9,7 @@
   padding: clamp(24px, 4vw, 62px);
   margin-bottom: 24px;
 }
-.patrol .sc-copy { width: 49%; gap: 14px; }
+.patrol .sc-copy { position: relative; z-index: 1; width: 44%; gap: 14px; }
 .patrol .sc-kicker { color: #eeeaff; flex-wrap: wrap; }
 .patrol strong { color: white; background: #e31065; border-radius: 6px; padding: 5px 10px; }
 .patrol .sc-title { color: #71ceff; font-size: clamp(42px, 5vw, 76px); }
@@ -20,29 +19,127 @@
   position: absolute;
   inset: 0 0 0 35%;
   z-index: -1;
-  background: linear-gradient(90deg,#0a0b20,transparent 45%),linear-gradient(#1b115e90,#ff296242 65%,#08091c 72%),url('/ui/bay.webp') center / cover;
+  border-radius: 0 27px 27px 0;
+  background: linear-gradient(90deg,#0a0b20,transparent 45%),linear-gradient(#1b115e90,#ff296242 65%,#08091c 72%),url('/ui/bay.webp') calc(50% + var(--drift, 0%)) center / cover;
+  transition: background-position 0.6s var(--ease-out-expo);
 }
-.patrol-art::before, .patrol-art::after {
-  content: '';
+/* The photo stands on the card's lower edge and is taller than the card: the officer's cap, the
+   suspect and the light bar rise out over the top edge. The stage clips only below and to the right. */
+.arrest-stage {
   position: absolute;
   inset: 0;
-  background: radial-gradient(ellipse at 48% 30%, #116cfed6, transparent 55%);
-  animation: beacon 2.4s ease-in-out infinite alternate;
+  perspective: 1100px;
+  clip-path: inset(-60% 0 0 -20% round 0 0 27px 0);
+  pointer-events: none;
 }
-.patrol-art::after {
-  background: radial-gradient(ellipse at 83% 30%,#ff124ba6,transparent 50%);
-  animation-direction: alternate-reverse;
-  z-index: -1;
+.arrest {
+  position: absolute;
+  right: 0;
+  bottom: -6%;
+  height: 158%;
+  aspect-ratio: 1;
+  container-type: size;
+  transform: rotateX(var(--tilt-x, 0deg)) rotateY(var(--tilt-y, 0deg));
+  transform-origin: 60% 60%;
+  transition: transform 0.6s var(--ease-out-expo), opacity 0.9s ease, translate 1.1s var(--ease-out-expo);
+  opacity: 0;
+  translate: 6% 0;
 }
-.cruiser { position: absolute; width: 82%; right: 0; bottom: 1%; max-height: 97%; overflow: visible; }
-.patrol-body { animation: suspension 2.7s ease-in-out alternate infinite; }
-.headlamp { filter: drop-shadow(0 0 9px #8ddfff); }
-.siren { fill: currentColor; filter: drop-shadow(0 0 10px currentColor) drop-shadow(0 0 22px currentColor); animation: beacon 1.2s ease-in-out infinite alternate; }
-.siren.blue { color: #148cff; }
-.siren.red { color: #ff164b; animation-direction: alternate-reverse; }
-@keyframes beacon { from { opacity: .31 } to { opacity: 1 } }
-@keyframes suspension { to { transform: translateY(4px) } }
-.sky-view { aspect-ratio: 1.55; }
+.patrol.is-live .arrest { opacity: 1; translate: 0 0; }
+.arrest-photo {
+  display: block;
+  width: 100%;
+  height: 100%;
+  filter: drop-shadow(0 18px 30px #000c);
+}
+.arrest > span { position: absolute; pointer-events: none; }
+.arrest-filters { position: absolute; }
+
+/* Light bar: always glowing, blue and red pulse against each other like a real bar. */
+.arrest-bar {
+  top: 47.2%;
+  height: 2.4%;
+  border-radius: 40%;
+  mix-blend-mode: screen;
+  filter: blur(3px);
+}
+.arrest-bar.blue { left: 76.2%; width: 13.8%; background: #5fb6ff; box-shadow: 0 0 14px 6px #1f7dffcc, 0 0 40px 16px #1466ff88; }
+.arrest-bar.red { left: 95.2%; width: 5%; background: #ff6a7c; box-shadow: 0 0 14px 6px #ff1a3dcc, 0 0 40px 16px #ff123d88; }
+.arrest-spill {
+  top: 28%;
+  width: 44%;
+  height: 46%;
+  border-radius: 50%;
+  mix-blend-mode: screen;
+}
+.arrest-spill.blue { left: 61%; background: radial-gradient(closest-side, #1d77ff8c, #1d77ff26 55%, transparent); }
+.arrest-spill.red { left: 78%; background: radial-gradient(closest-side, #ff1d4a73, #ff1d4a1c 55%, transparent); }
+.patrol.is-live .arrest-bar.blue,
+.patrol.is-live .arrest-spill.blue { animation: lightbar 1.1s linear infinite; }
+.patrol.is-live .arrest-bar.red,
+.patrol.is-live .arrest-spill.red { animation: lightbar 1.1s linear -0.55s infinite; }
+@keyframes lightbar {
+  0%, 44%, 100% { opacity: 0.55; }
+  6%, 16% { opacity: 1; }
+  11% { opacity: 0.7; }
+}
+
+/* The cigarette: every 9 s the officer takes a drag. The ember lights up, then smoke rises from
+   the tip and he breathes it out. */
+.arrest-ember {
+  left: 45.2%;
+  top: 34.2%;
+  width: 1.6%;
+  aspect-ratio: 1;
+  border-radius: 50%;
+  background: radial-gradient(closest-side, #fff4c2, #ff8a1e 45%, #ff3d0060 75%, transparent);
+  mix-blend-mode: screen;
+  opacity: 0.35;
+}
+.patrol.is-live .arrest-ember { animation: ember 9s ease-in-out infinite; }
+@keyframes ember {
+  0%, 100% { opacity: 0.35; transform: scale(1); }
+  4% { opacity: 1; transform: scale(1.7); box-shadow: 0 0 1cqw .25cqw #ff6a0099; }
+  14% { opacity: 1; transform: scale(1.45); box-shadow: 0 0 .8cqw .2cqw #ff6a0077; }
+  22% { opacity: 0.5; transform: scale(1.1); }
+}
+/* Smoke: soft puffs, bent into wisps by one shared turbulence filter. Sizes in photo widths (cqw). */
+.arrest-smoke { filter: url(#arrest-smoke-filter); }
+.arrest-smoke.from-tip { left: 40%; top: 11%; width: 12%; height: 24%; }
+.arrest-smoke.from-mouth { left: 43%; top: 22%; width: 16%; height: 14%; }
+.arrest-smoke i {
+  position: absolute;
+  left: 50%;
+  bottom: 0;
+  width: 1.7cqw;
+  height: 2.8cqw;
+  margin-left: -0.85cqw;
+  border-radius: 50%;
+  background: radial-gradient(closest-side, #f4f5f9f0, #dde2ec8c 60%, transparent);
+  opacity: 0;
+}
+.from-mouth i { left: 5%; bottom: 21%; }
+.patrol.is-live .from-tip i { animation: smoke-tip 9s ease-out infinite; }
+.patrol.is-live .from-mouth i { animation: smoke-mouth 9s ease-out infinite; }
+.from-tip i:nth-child(2) { animation-delay: 0.3s !important; }
+.from-tip i:nth-child(3) { animation-delay: 0.6s !important; }
+.from-tip i:nth-child(4) { animation-delay: 0.9s !important; }
+.from-tip i:nth-child(5) { animation-delay: 1.2s !important; }
+.from-mouth i:nth-child(2) { animation-delay: 0.15s !important; }
+.from-mouth i:nth-child(3) { animation-delay: 0.3s !important; }
+@keyframes smoke-tip {
+  0%, 3% { opacity: 0; transform: translate(0, 0) scale(0.5); }
+  6% { opacity: 0.9; }
+  20% { opacity: 0.55; transform: translate(-1.2cqw, -11cqw) scale(2.2, 3) rotate(18deg); }
+  30%, 100% { opacity: 0; transform: translate(0.8cqw, -19cqw) scale(3.2, 4.2) rotate(35deg); }
+}
+@keyframes smoke-mouth {
+  0%, 15% { opacity: 0; transform: translate(0, 0) scale(0.6); }
+  17% { opacity: 0.9; }
+  27% { opacity: 0.5; transform: translate(5cqw, -2.5cqw) scale(3.4, 2) rotate(-25deg); }
+  36%, 100% { opacity: 0; transform: translate(9cqw, -6cqw) scale(5, 3) rotate(-40deg); }
+}
+.sky-view { aspect-ratio: 1.55; overflow: hidden; }
 .sky-photo, .sky-rain { position: absolute; inset: 0; }
 .sky-photo {
   background: url('/ui/bay.webp') center / cover;
@@ -68,13 +165,14 @@
 .sky-options button:hover { background:#ffffff26; }
 .sky-options button[aria-pressed=true] { background:#cf1267; }
 @media (max-width: 760px) {
-  .patrol { padding-bottom: 58%; }
   .patrol .sc-copy { width: 100%; }
   .patrol-art { inset: auto 0 0; aspect-ratio: 1.64; background-image: linear-gradient(#0a0b20,transparent 50%,#08091c 80%),url('/ui/bay.webp'); }
-  .cruiser { width: 90%; right:5%; }
-  .patrol-art::before,.patrol-art::after { mask: linear-gradient(transparent,black 40%); }
+  .patrol { padding-bottom: 80%; }
+  .patrol-art { border-radius: 0 0 27px 27px; }
+  .arrest { height: auto; width: 104%; right: -4%; bottom: -5%; }
 }
 @media (prefers-reduced-motion: reduce) {
-  .patrol-art::before,.patrol-art::after,.patrol-body,.siren,.sky-rain { animation:none; }
+  .patrol .arrest, .patrol .arrest > span, .patrol .arrest i, .sky-rain { animation: none !important; transition: none; }
+  .arrest { opacity: 1; translate: 0 0; }
   .sky-photo { transition:none; }
 }
