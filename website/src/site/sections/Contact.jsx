@@ -64,7 +64,7 @@ export default function Contact() {
     >
       <div className="contact-grid">
         <Reveal className="contact-about">
-          <p>{tx('GrandTheftMenu is a hobby project – no studio, no team, just me and a lot of late nights.')}</p>
+          <p>{tx("Hi, I'm Maurice – 24, from Germany, and Grand Theft Menu is my hobby project: no studio, no team, just me and a lot of late nights.")}</p>
           <p>{tx('Found a bug, have an idea or just want to say hi? Send me a message.')}</p>
           <div className="contact-links">
             <a className="btn btn-ghost btn-sm" href={REPO_URL} target="_blank" rel="noreferrer noopener">
