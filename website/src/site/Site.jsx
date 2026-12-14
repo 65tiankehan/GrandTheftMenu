@@ -5,6 +5,7 @@ import { LiveMenuProvider } from './live/LiveMenu.jsx'
 import { PlatformProvider } from './Platform.jsx'
 import { LocaleProvider } from './Locale.jsx'
 import PlatformEntry from './PlatformEntry.jsx'
+import Toaster from './ui/Toaster.jsx'
 import Nav from './sections/Nav.jsx'
 import Hero from './sections/Hero.jsx'
 import Features from './sections/Features.jsx'
@@ -84,6 +85,7 @@ function SiteContent() {
         <Credits />
       </main>
       <Footer />
+      <Toaster />
     </LiveMenuProvider>
   )
 }

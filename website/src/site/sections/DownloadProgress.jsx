@@ -1,10 +1,17 @@
 import { useLocale } from '../Locale.jsx'
 import { useCallback, useEffect, useRef, useState } from 'react'
 import { RELEASES_FALLBACK } from '../content/generated.js'
+import { REPO_URL } from '../content/links.js'
 import { SiteIcon } from '../ui/icons.jsx'
+import { notify } from '../ui/toast.js'
 
 const bundled = RELEASES_FALLBACK.find(r => !r.prerelease)?.assets || []
 const busy = phase => ['connecting', 'receiving', 'checking'].includes(phase)
+
+// The toast that confirms a download, with the way to the star.
+function confirm(title, name, text) {
+  notify({ title, name, text, action: { label: 'Give a star', href: REPO_URL, external: true } })
+}
 
 function save(blob, name) {
   const url = URL.createObjectURL(blob)
@@ -30,6 +37,7 @@ export function useDownload() {
     if (!copy) {
       // A newer release may appear between site builds. Only the browser can track it.
       setJob({ phase: 'external', asset })
+      confirm('Download started', asset.name, statuses.external)
       window.location.assign(asset.url)
       return
     }
@@ -59,6 +67,7 @@ export function useDownload() {
         if (current.current !== xhr) return
         save(blob, asset.name)
         update('ready', blob.size, blob)
+        confirm('Download complete', asset.name, statuses.ready)
       } catch {
         update('failed')
       }

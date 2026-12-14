@@ -32,21 +32,23 @@
   display: flex;
   align-items: center;
   gap: clamp(8px, 1vw, 18px);
-  justify-self: start;
+  justify-self: stretch;
 }
 .site-nav-brand {
   position: relative;
   display: flex;
   align-items: center;
   gap: clamp(16px, 1.6vw, 28px);
+  --logo: clamp(104px, 9vw, 132px);
 }
-/* The logo is taller than the bar and hangs over its lower edge; the stacked shadows give it depth. */
+/* The logo is taller than the bar: it starts 4px under the window edge and hangs over the lower
+   edge only. The stacked shadows give it depth. */
 .site-nav-brand img {
   position: relative;
   z-index: 2;
-  width: clamp(104px, 9vw, 132px);
+  width: var(--logo);
   height: auto;
-  margin: -30px 0 -46px;
+  margin: 0 0 calc(var(--nav-h) - var(--logo) - 8px);
   transform-style: preserve-3d;
   filter:
     drop-shadow(1px 1px 0 #2b0a36)
@@ -118,21 +120,63 @@
   gap: 8px;
 }
 
-.site-nav-icon {
-  display: grid;
-  place-items: center;
+.gh {
+  position: relative;
+  flex: none;
   width: 40px;
+  height: 40px;
+  margin-left: auto;
+}
+.gh-pill {
+  position: absolute;
+  top: 0;
+  right: 0;
+  z-index: 3;
+  display: flex;
+  align-items: center;
   height: 40px;
   border-radius: 11px;
   color: rgba(242, 241, 247, 0.8);
   box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.12);
-  transition: color 0.2s ease, box-shadow 0.25s ease, transform 0.25s ease;
+  transition: color 0.2s ease, box-shadow 0.25s ease, background-color 0.25s ease;
 }
-.site-nav-icon:hover {
+.gh-link {
+  display: flex;
+  align-items: center;
+  height: 40px;
+  padding: 0 10px;
+  border-radius: 11px;
+}
+.gh-label,
+.gh-star {
+  overflow: hidden;
+  white-space: nowrap;
+  opacity: 0;
+  transition: max-width 0.35s var(--ease-out-expo), width 0.35s var(--ease-out-expo), margin 0.35s var(--ease-out-expo), opacity 0.2s ease;
+}
+.gh-label { max-width: 0; font-size: 14px; font-weight: 800; }
+.gh-star {
+  display: grid;
+  place-items: center;
+  width: 0;
+  height: 32px;
+  border-radius: 8px;
   color: #fff;
-  transform: translateY(-1px);
+  background: #e5173f;
+  box-shadow: 0 0 14px #e5173f88;
+}
+.gh-star svg { fill: currentColor; }
+.gh-star:hover { filter: brightness(1.2); }
+.gh:hover .gh-pill,
+.gh:focus-within .gh-pill {
+  color: #fff;
+  background: #140b1ef2;
   box-shadow: inset 0 0 0 1px rgba(255, 24, 139, 0.7), 0 0 18px rgba(255, 24, 139, 0.3);
 }
+.gh:hover .gh-label,
+.gh:focus-within .gh-label { max-width: 70px; margin-right: 8px; opacity: 1; }
+.gh:hover .gh-star,
+.gh:focus-within .gh-star { width: 32px; margin-left: 4px; opacity: 1; }
 .site-nav-burger {
   display: none;
   place-items: center;
@@ -188,10 +232,14 @@
 
 .site-nav-drawer .site-nav-mobile-github { display: none; }
 @media (max-width: 479px) {
-  .site-nav-icon { display: none; }
+  .gh { display: none; }
   .site-nav-drawer .site-nav-mobile-github { display: flex; }
 }
 @media (max-width: 1699px) {
+  /* Below this width the unfolded GitHub button lies over the name, so the name steps back. */
+  .site-nav-name { transition: opacity 0.2s ease; }
+  .site-nav-identity:has(.gh:hover) .site-nav-name,
+  .site-nav-identity:has(.gh:focus-within) .site-nav-name { opacity: 0.12; }
   .site-nav-links a:last-child { display: none; }
   .site-nav-actions { gap: 6px; }
 }
@@ -207,7 +255,7 @@
 @media (min-width: 1200px) and (max-width: 1439px) {
   .site-nav-name { font-size: 26px; letter-spacing: .025em; }
   .site-nav-brand { gap: 4px; }
-  .site-nav-brand img { width: 96px; }
+  .site-nav-brand { --logo: 96px; }
   .site-nav-links a { font-size: 15px; padding-inline: 5px; }
 }
 @media (min-width: 1700px) and (max-width: 1839px) {
@@ -218,7 +266,6 @@
 }
 @media (min-width: 1200px) and (max-width: 1249px) {
   .site-nav-name { letter-spacing: .01em; }
-  .site-nav-icon { width: 34px; }
   .site-nav-identity { gap: 5px; }
   .site-nav-links a { padding-inline: 4px; }
 }
@@ -238,7 +285,7 @@
 @media (max-width: 940px) {
   .site-nav .bug-button span { display: none; }
   .site-nav-brand { gap: 4px; }
-  .site-nav-brand img { width: 88px; }
+  .site-nav-brand { --logo: 88px; }
   .site-nav-name { font-size: 24px; }
 }
 @media (max-width: 680px) {
@@ -246,14 +293,14 @@
 }
 @media (max-width: 620px) {
   .site-nav-inner { padding-inline: 8px; gap: 5px; }
-  .site-nav-brand img { width: 74px; }
+  .site-nav-brand { --logo: 74px; }
   .site-nav .platform-switch button { padding: 0 6px; gap: 4px; }
   .site-nav .bug-button, .lang-select { padding-inline: 7px; }
   .site-nav-actions { gap: 5px; }
 }
 @media (max-width: 430px) {
   .site-nav-inner { padding-inline: 6px; gap: 4px; }
-  .site-nav-brand img { width: 62px; margin: -18px 0 -26px; }
+  .site-nav-brand { --logo: 62px; }
   .site-nav-actions { gap: 4px; }
   .site-nav .bug-button, .site-nav-burger { width: 34px; padding: 0; }
   .site-nav .platform-switch button { padding: 0 4px; }

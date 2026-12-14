@@ -1,0 +1,77 @@
+/* Under the top bar on the right: clear of the download panel (bottom right) and the music button
+   (bottom left). */
+.toaster {
+  position: fixed;
+  z-index: 75;
+  top: calc(var(--nav-h) + 14px);
+  right: max(14px, env(safe-area-inset-right));
+  width: min(360px, 100vw - 28px);
+  pointer-events: none;
+}
+.toast {
+  display: grid;
+  grid-template-columns: auto 1fr auto;
+  gap: 12px;
+  align-items: start;
+  padding: 14px 12px 14px 14px;
+  pointer-events: auto;
+  color: #fff;
+  border: 1px solid color-mix(in srgb, var(--color-accent) 55%, transparent);
+  border-radius: 18px;
+  background: linear-gradient(125deg, #2c1029f7, #0b0917fa 76%);
+  box-shadow: 0 16px 50px #000a, 0 0 26px #ff188b26;
+  animation: toast-in 0.45s var(--ease-out-expo);
+}
+@keyframes toast-in {
+  from { opacity: 0; transform: translateX(28px) scale(0.96); }
+  to { opacity: 1; transform: none; }
+}
+.toast-icon {
+  display: grid;
+  place-items: center;
+  width: 36px;
+  height: 36px;
+  border-radius: 11px;
+  color: var(--color-accent);
+  background: #ff188b1f;
+}
+.toast-icon.is-check { color: #42ebc6; background: #42ebc61f; }
+.toast-body { display: flex; flex-direction: column; gap: 2px; min-width: 0; }
+.toast-body b {
+  font-family: var(--font-display);
+  font-weight: 800;
+  font-size: 20px;
+  line-height: 1.1;
+  text-transform: uppercase;
+  letter-spacing: 0.02em;
+}
+.toast-body em { font-style: normal; font-size: 13px; font-weight: 700; overflow-wrap: anywhere; }
+.toast-body span { font-size: 14px; color: #f2f1f7b8; }
+.toast-action {
+  display: inline-flex;
+  align-self: start;
+  align-items: center;
+  gap: 6px;
+  margin-top: 8px;
+  padding: 7px 12px;
+  border-radius: 10px;
+  font-size: 13px;
+  font-weight: 800;
+  background: var(--color-accent);
+  box-shadow: 0 0 16px #ff188b55;
+  transition: filter 0.2s ease, transform 0.25s var(--ease-out-expo);
+}
+.toast-action:hover { filter: brightness(1.12); transform: translateY(-1px); }
+.toast-close {
+  display: grid;
+  place-items: center;
+  width: 28px;
+  height: 28px;
+  border-radius: 8px;
+  cursor: pointer;
+  color: #f2f1f7a0;
+}
+.toast-close:hover { color: #fff; background: #ffffff1c; }
+@media (prefers-reduced-motion: reduce) {
+  .toast { animation: none; }
+}

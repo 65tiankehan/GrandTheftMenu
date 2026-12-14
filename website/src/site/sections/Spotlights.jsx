@@ -46,7 +46,7 @@ function Cruiser() {
 export function Patrol() {
   const { tx } = useLocale()
   return (
-    <article className="patrol">
+    <article className="patrol" id="police">
       <div className="patrol-art" aria-hidden="true"><Cruiser /></div>
       <div className="sc-copy">
         <span className="sc-kicker"><strong>{tx('New')}</strong> {tx('Model Changer')}</span>

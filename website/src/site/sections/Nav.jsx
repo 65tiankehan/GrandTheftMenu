@@ -4,6 +4,7 @@ import { useEffect, useState } from 'react'
 import { PlatformSwitch } from '../Platform.jsx'
 import { REPO_URL } from '../content/links.js'
 import Wordmark from '../ui/Wordmark.jsx'
+import { notify } from '../ui/toast.js'
 import { GitHubMark, SiteIcon } from '../ui/icons.jsx'
 import './nav.css'
 
@@ -45,6 +46,30 @@ function useScrollSpy(ids) {
 
 const IDS = NAV_LINKS.map(l => l.id)
 
+// GitHub cannot be starred from another site, so the star opens the repository and says where to click.
+function starHint() {
+  notify({ icon: 'star', title: 'One more click', text: 'Press "Star" at the top right of the GitHub page.' })
+}
+
+// Unfolds to the left on hover or focus, so the GitHub mark stays under the pointer.
+function GitHubButton() {
+  const { tx } = useLocale()
+  return (
+    <div className="gh">
+      <div className="gh-pill">
+        <a href={REPO_URL} target="_blank" rel="noreferrer noopener" className="gh-star" onClick={starHint}
+          aria-label={tx('Star on GitHub')} title={tx('Star on GitHub')}>
+          <SiteIcon name="star" size={17} />
+        </a>
+        <a href={REPO_URL} target="_blank" rel="noreferrer noopener" className="gh-link" aria-label={tx("GitHub repository")}>
+          <span className="gh-label">GitHub</span>
+          <GitHubMark size={20} />
+        </a>
+      </div>
+    </div>
+  )
+}
+
 export default function Nav() {
   const { tx } = useLocale()
   const [scrolled, setScrolled] = useState(false)
@@ -73,9 +98,7 @@ export default function Nav() {
             <img src={`${import.meta.env.BASE_URL}ui/logo-v2.webp`} alt="" width={132} height={132} draggable={false} />
             <Wordmark />
           </a>
-          <a href={REPO_URL} target="_blank" rel="noreferrer noopener" className="site-nav-icon" aria-label={tx("GitHub repository")}>
-            <GitHubMark size={20} />
-          </a>
+          <GitHubButton />
         </div>
 
         <nav className="site-nav-links" aria-label={tx("Sections")}>
@@ -110,6 +133,10 @@ export default function Nav() {
         ))}
         <a className="site-nav-mobile-github" href={REPO_URL} target="_blank" rel="noreferrer noopener" onClick={() => setOpen(false)}>
           GitHub <GitHubMark size={18} />
+        </a>
+        <a className="site-nav-mobile-github" href={REPO_URL} target="_blank" rel="noreferrer noopener"
+          onClick={() => { setOpen(false); starHint() }}>
+          {tx('Star on GitHub')} <SiteIcon name="star" size={18} />
         </a>
       </div>
     </header>
