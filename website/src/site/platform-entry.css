@@ -335,8 +335,13 @@
   background: radial-gradient(circle at var(--light-x, 50%) var(--light-y, 0%), var(--glow, transparent), transparent 60%);
   transition: border-color .3s;
 }
-.entry-option:focus-visible .edition-scenery {
+/* Both platform cards carry the same outer rim; keyboard focus makes it a touch stronger. */
+.entry-option .edition-scenery {
   outline: 2px solid var(--rim);
+  outline-offset: 1.4cqw;
+}
+.entry-option:focus-visible .edition-scenery {
+  outline: 3px solid var(--accent);
   outline-offset: 1.4cqw;
 }
 .edition-control {

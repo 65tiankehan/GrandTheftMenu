@@ -4,6 +4,8 @@ export const REPO_URL = `https://github.com/${REPO}`
 export const RELEASES_URL = `${REPO_URL}/releases`
 export const LATEST_URL = `${REPO_URL}/releases/latest`
 export const ISSUES_URL = `${REPO_URL}/issues`
+// The contact form falls back to copy/GitHub while this is empty; set a mailbox to send by mail.
+export const CONTACT_EMAIL = ''
 export const PC = { version: '1.0.2.1', installer: 'GTM_PC_Installer.bat', runners: 'LarpCity, Vodka, larp-amd, Gimzzy, MiniXS, vodka-rdna' }
 export const DOCS = {
   pc: `${REPO_URL}/blob/main/docs/PC.md`,

@@ -2,7 +2,7 @@
 import { useEffect, useState } from 'react'
 import { useInView } from './Reveal.jsx'
 
-export default function CountUp({ to, duration = 1600, delay = 0, className = '', suffix = '' }) {
+export default function CountUp({ to, duration = 1600, delay = 0, className = '', suffix = '', format }) {
   const [ref, inView] = useInView({ threshold: 0.4 })
   const [value, setValue] = useState(0)
   useEffect(() => {
@@ -23,5 +23,5 @@ export default function CountUp({ to, duration = 1600, delay = 0, className = ''
     raf = requestAnimationFrame(tick)
     return () => cancelAnimationFrame(raf)
   }, [inView, to, duration, delay])
-  return <span ref={ref} className={className}>{value.toLocaleString('en-US')}{suffix}</span>
+  return <span ref={ref} className={className}>{format ? format(value) : value.toLocaleString('en-US')}{suffix}</span>
 }

@@ -15,6 +15,7 @@ export const NAV_LINKS = [
   { id: 'install', label: 'Install' },
   { id: 'controls', label: 'Controls' },
   { id: 'changelog', label: 'Changelog' },
+  { id: 'contact', label: 'Contact' },
   { id: 'credits', label: 'Credits' },
 ]
 

@@ -15,6 +15,8 @@ import Download from './sections/Download.jsx'
 import Install from './sections/Install.jsx'
 import Controls from './sections/Controls.jsx'
 import Changelog from './sections/Changelog.jsx'
+import Stats from './sections/Stats.jsx'
+import Contact from './sections/Contact.jsx'
 import Credits from './sections/Credits.jsx'
 import Footer from './sections/Footer.jsx'
 
@@ -83,6 +85,8 @@ function SiteContent() {
         <Install />
         <Controls />
         <Changelog />
+        <Stats />
+        <Contact />
         <Credits />
       </main>
       <Footer />
