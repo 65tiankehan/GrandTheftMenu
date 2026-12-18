@@ -50,8 +50,9 @@ Open **[Releases](https://github.com/APOTHEKKER/GrandTheftMenu/releases/latest)*
 
 | File | When |
 |---|---|
-| **`GTM_Loader.elf`** | The normal case. Contains ViceTuner and starts the menu on its own in story mode |
-| `GTM.elf` | You don't want ViceTuner or start it yourself. Send it only after story mode has loaded |
+| **`GTM_Loader.elf`** | The normal case. Starts the menu on its own in story mode, without ViceTuner |
+| **`GTM+VT_Loader.elf`** | The same plus ViceTuner (frame generation, 120 Hz). This was `GTM_Loader.elf` up to v0.8.6 |
+| `GTM.elf` | The menu only. Send it only after story mode has loaded |
 
 Only ever send **one** of these files.
 
@@ -157,7 +158,7 @@ The menu also starts on its own every later time you start GTA VI, as long as th
 - **Display mode:** if the menu's colours look wrong (e.g. red and blue swapped), set *Display Mode* to **Auto**.
 - The menu saves its settings on the PS5 in **`/data/GTM`**.
 
-### ViceTuner (only with `GTM_Loader.elf`)
+### ViceTuner (only with `GTM+VT_Loader.elf`)
 
 FPS, resolution, 120 Hz, frame generation, weather fix, FOV and ultrawide are set by **ViceTuner**:
 
@@ -177,7 +178,7 @@ Both always show the same values. ViceTuner saves to `/data/vicetuner/config.txt
 |---|---|
 | The menu does not appear | Check the game version (**01.002.001**). Send the loader **before** starting the game. Wait until story mode has fully loaded |
 | *ALREADY RUNNING* / the menu does not come back after sending again | The menu is already running and cannot be loaded twice. Quit and restart GTA VI: the loader starts the menu again by itself |
-| The PATCHES tab shows no ViceTuner settings | ViceTuner does not answer (this can happen after rest mode). Close GTA VI and wait a moment, or send `GTM_Loader.elf` again: the loader restarts ViceTuner |
+| The PATCHES tab shows no ViceTuner settings | ViceTuner does not answer (this can happen after rest mode). Close GTA VI and wait a moment, or send `GTM+VT_Loader.elf` again: the loader restarts ViceTuner |
 | Wrong colours | *Info & Display → Display Mode* to **Auto** |
 | A feature gets in the way | Holding D-pad ← for 1 second turns all mods off |
 | Crash | Restart the game. The logs `/data/GTM.log`, `/data/GTM/loader.log` and `/data/vicetuner/vicetuner.log` help with a bug report |

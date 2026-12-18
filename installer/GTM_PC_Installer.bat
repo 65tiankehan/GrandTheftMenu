@@ -20,6 +20,7 @@ $knownProxy = 'D0DC566F7B29346BC190E65A1F2931B33A8E17753E24918E65D61D1B85BCAFCF'
 $script:stage = 0
 
 function Show-SplashLogo {
+    if ([Console]::IsOutputRedirected -or [Console]::IsInputRedirected) { return }
     $e = [char]27
     $vtOk = $false
     try {
@@ -327,7 +328,7 @@ try {
         }
     }
     if ($hasLegacy) { $legacyItems += @{ Path = $legacy; Backup = 'legacy\shvi' } }
-    foreach ($name in @('ScriptHookVI.dll','shvi_core.dll','ViceHook.dll','GTM_PC.asi')) {
+    foreach ($name in @('ScriptHookVI.dll','shvi_core.dll','GTM_PC.asi')) {
         if (Test-Path -LiteralPath (Join-Path $mods $name)) { throw "Conflicting mod in $mods\$name." }
     }
     $changes = @()

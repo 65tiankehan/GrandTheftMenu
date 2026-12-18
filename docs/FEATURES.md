@@ -2,7 +2,7 @@
 
 # 📋 All Menu Features
 
-Complete list of every entry in **GrandTheftMenu** (as of **v0.8.6**, 2026-12-14).
+Complete list of every entry in **GrandTheftMenu** (as of **v0.9.0**, 2026-12-18).
 
 **12** categories · **541** pages · **18,825** menu entries · **325** vehicles · **111** weapons · **1,071** characters & animals · **111** missions · **377** visual effects · **15,105** objects · **565** interiors
 
@@ -10,7 +10,7 @@ Complete list of every entry in **GrandTheftMenu** (as of **v0.8.6**, 2026-12-14
 
 </div>
 
-> 💻 **PC version:** Player, Weapons, Money, Vehicles, Model Changer, Spawn Model, Bodyguards, World and Missions are the same on PC. Patches and Vice Extras are PS5 only; of Info & Display, PC has the menu language (English and Chinese built in). On PC the Vehicle Spawner lists the vehicles of the Xbox build (no Annihilator or Jetmax, plus Voyager) and is a submenu instead of unfolding, and the Model Changer also has *Animal jump* and *Underwater vision*. Details: **[PC.md](PC.md)**
+> 💻 **PC version:** Player, Weapons, Money, Vehicles, Model Changer, Spawn Model, Bodyguards, World and Missions are the same on PC. Patches and Vice Extras are PS5 only; on PC, Info & Display includes language selection (English and Chinese built in) and [hotkeys](PC.md#hotkeys). On PC the Vehicle Spawner lists the vehicles of the Xbox build (no Annihilator or Jetmax, plus Voyager) and is a submenu instead of unfolding, and the Model Changer also has *Animal jump* and *Underwater vision*. Details: **[PC.md](PC.md)**
 
 ---
 
@@ -41,12 +41,14 @@ Complete list of every entry in **GrandTheftMenu** (as of **v0.8.6**, 2026-12-14
 | **God mode** | 🔘 Toggle | Nothing can hurt you: no bullets, explosions, fire, crashes or falls. |
 | **Armor** | 🔘 Toggle | Keeps your armor full all the time. |
 | **Invisible** | 🔘 Toggle | Your character is not shown any more. |
+| **First person** | 🔘 Toggle | See through your character's eyes. R3 + D-pad right switches the view (PC keyboard: F9), off always goes back. |
 | **Low gravity** | 🔘 Toggle | You fall slower and jump further. |
 | **No ragdoll** | 🔘 Toggle | Hits and crashes no longer knock you over. |
 | **Fast run** | 🔘 Toggle | You run as fast as set below. |
 | **Run speed %** | 🔢 Value | How fast you run with Fast run, 100 is normal. *(range 100 to 300)* |
-| **Super jump** | 🔘 Toggle | Jumps as high as set below, with a soft landing. |
+| **Super jump** | 🔘 Toggle | Jump high and far like the Hulk, set below. You always land on your feet. |
 | **Jump height** | 🔢 Value | How high the super jump goes, from 2 to 130 metres. *(range 1 to 15)* |
+| **Jump distance** | 🔢 Value | How far the super jump carries you forward: 0 = straight up, 8 = very far. *(range 0 to 8)* |
 | **No clip** | 🔘 Toggle | Fly through walls. D-pad right shows the buttons. |
 | **No clip speed** | 🔽 Choice | How fast you fly with no clip.<br>**Options:** Slow \| Normal \| Fast \| Very fast \| Max |
 | **Explosive bullets** | 🔽 Choice | Every shot explodes where it hits. Pick the kind of explosion.<br>**Options:** Off \| Grenade \| Sticky bomb \| Molotov \| Big fire \| Hi-octane \| Car \| Plane \| Petrol pump \| Train \| Tanker \| Truck \| Helicopter \| Boat \| Rocket \| Torpedo \| Dynamite \| Dynamite stack \| Lightning \| Firework \| Gas canister \| Lantern \| Smoke \| Tear gas \| Steam \| Flame jet \| Water jet \| Extinguisher \| Bird crap |
@@ -321,6 +323,8 @@ Complete list of every entry in **GrandTheftMenu** (as of **v0.8.6**, 2026-12-14
 |---|---|---|
 | **Count** | 🔢 Value | How many bodyguards come, 7 at most. *(range 1 to 7)* |
 | **Model** | 🔽 Choice | Who your bodyguards are.<br>**Options:** Armored SWAT \| Coast guard \| Coast guard tac \| Coast guard F \| Security \| Security F \| LPL security \| Priv security \| Bodyguard \| Penthouse sec \| Dirty cop \| Dirty cop 2 \| Dirty cop F \| Guardia \| Guardia F \| Cartel |
+| **Use all models** | 🔘 Toggle | Any person or animal can be a bodyguard (Pick model). Animals carry no weapon. |
+| **Pick model (all)** | 📂 Submenu | Every person and animal, sorted like the Model Changer. |
 | **Weapon** | 🔽 Choice | The weapon your bodyguards carry.<br>**Options:** None \| Girardi ES9 \| AdB PD-90 \| Moreland 850 \| Duke 556 \| Kozlov KZ-59 \| AdB M350 |
 | **Invincible** | 🔘 Toggle | Your bodyguards cannot be hurt. |
 | **Defend me** | 🔘 Toggle | They fight whoever attacks you or whom you attack: fists against fists, guns once he draws one. |
@@ -450,7 +454,6 @@ Complete list of every entry in **GrandTheftMenu** (as of **v0.8.6**, 2026-12-14
 
 | Feature | Type | Description |
 |---|---|---|
-| **First person** | 🔘 Toggle | See through the eyes of your character. D-pad right shows the buttons. |
 | **No depth of field** | 🔘 Toggle | The background stays sharp. |
 | **No lens flare** | 🔘 Toggle | No light reflections of the camera lens. |
 | **No Camera Shake** | 🔘 Toggle | The camera stays calm. |
@@ -463,9 +466,10 @@ Complete list of every entry in **GrandTheftMenu** (as of **v0.8.6**, 2026-12-14
 | **Uncensored** | 🔘 Toggle | Switches off the censorship of the game. |
 | **PS5 preset on PS5 Pro with PSSR** | 🔘 Toggle | PS5 Pro only: PS5 graphics with PSSR. |
 | **PS5 preset on PS5 Pro with TAA** | 🔘 Toggle | PS5 Pro only: PS5 graphics with TAA. |
-| **Unlock hidden settings** | 🔘 Toggle | Adds the tab PATCHES with all ViceTuner options to the settings of the game. |
+| **Unlock hidden settings** | 🔘 Toggle | Adds the tab PATCHES with all ViceTuner options to the settings of the game. Needs ViceTuner (`GTM+VT_Loader.elf`). |
 | **FPS, resolution, 120 Hz, weather, FOV** | ℹ️ Info | Set them in the game: Settings, tab PATCHES (needs hidden settings on), or in a browser. |
 | **Browser** | ℹ️ Info | Address of ViceTuner: the IP of this PS5 and port 6160. |
+| **Instead of ViceTuner** | 📂 Submenu | Without ViceTuner (`GTM_Loader.elf`, `GTM.elf`): 60 FPS, 40 FPS, 1080p, 720p, weather fix, FOV, ultrawide 21:9 / 32:9, no vignette, no dark edges, no motion blur, no bloom. |
 
 ## ⭐ Vice Extras
 
@@ -554,7 +558,8 @@ Complete list of every entry in **GrandTheftMenu** (as of **v0.8.6**, 2026-12-14
 | **Change menu buttons** | ▶️ Action | Press X, then hold the new buttons together (2 to 4) and let go. Circle alone cancels. |
 | **Default menu buttons** | ▶️ Action | Back to L3 + R3 + L1 + R1 for opening and closing the menu. |
 | **Language** | 🔽 Choice | Language of this menu. Left and right switch it. |
-| **Refresh languages** | ▶️ Action | Looks for language files in /data/GTM/languages again. |
+| **Refresh languages** | ▶️ Action | Scans `/data/GTM/languages` on PS5 or `mods\GTM\languages` on PC. |
+| **[Hotkeys](PC.md#hotkeys)** (PC only) | Submenu | Turn shortcuts on or off individually or all at once. Reload changes from `mods\GTM\hotkeys.ini` or remove all bindings. |
 | **Display Mode** | 🔽 Choice | Colours of this menu. Auto follows the HDR setting of the game.<br>**Options:** Auto \| HDR10 \| SDR-RGBA \| SDR-BGRA |
 | **Menu Size** | 🔽 Choice | Auto follows the game's picture size, Large is the usual size, Small half of it.<br>**Options:** Auto \| Large \| Small |
 | **Menu Position** | 🔽 Choice | Left or right edge of the screen.<br>**Options:** Left \| Right |

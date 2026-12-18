@@ -14,6 +14,49 @@ Since v0.8.0 every release contains one package for PS5 (`GTM_v…_PS5.zip`) and
 
 ---
 
+## 🏷️ v0.9.0 — 2026-12-18
+
+**PC hotkeys, ViceHook support, two PS5 loaders, super jump, first person, object previews and fixes for Invisible and the F5 crash**
+
+### 🎮💻 PS5 and PC
+
+- 🐛 **Invisible** (Player) now calls the correct visibility function and reapplies the setting after a model or vehicle change. Reported in [#9](https://github.com/APOTHEKKER/GrandTheftMenu/issues/9).
+- 🐛 **Vehicle presets** on PC showed the vehicle with the same wrong call; fixed too.
+- 🐛 **Walking on the spot**: *Disable collision fully* was inverted and switched off collision and physics when you turned it off. Fixed.
+- ✨ **Super jump** like the Hulk: far and high, you always land on your feet, no ragdoll. New row *Jump distance* (0 = straight up, 8 = very far).
+- ✨ **First person** (Player): the game's own first-person view, no game code patched. **R3 + D-pad right** switches the view (PC keyboard: **F9**); switching the row off always goes back to third person.
+- ✨ **Object previews**: the *Spawn objects* lists show a picture for more than 13,000 objects, built into the menu (no extra file).
+- ✨ **Bodyguards**: *Use all models* lets any person or animal be a bodyguard (*Pick model (all)*). Animals carry no weapon.
+- 🔧 **Spawn Model** and the object lists hide models your game does not have.
+- 🔧 **Fast run** was rebuilt: it now pushes with a force every frame.
+- 🐛 **Open all interiors**: the door check now reads the game in small steps, so it no longer freezes the menu or crashes the game when a door goes away while it is asked.
+- 🔧 **Texts** in English, German and Chinese for all new rows.
+
+### 🎮 PS5
+
+- ⚠️ **Loaders changed:** `GTM_Loader.elf` no longer contains ViceTuner. `GTM+VT_Loader.elf` is the loader with ViceTuner 2.3.1 (what `GTM_Loader.elf` was up to v0.8.6). Send only one of them.
+- ✨ **Without ViceTuner** the menu does the most important patches itself: 60 FPS, 40 FPS, 1080p, 720p, weather fix, FOV, ultrawide, no vignette, no motion blur, no bloom (Patches → *Instead of ViceTuner*). The 120 Hz picture and frame generation still need ViceTuner (`GTM+VT_Loader.elf`).
+- ✨ **Close game fix** is always on in both loaders and in `GTM.elf`, so GTA VI can be closed again.
+- 🔧 The loader refuses to start twice (*Already running*) and skips dead payloads.
+- 🔧 **Bank**: the PS5 menu books money into the savings account too once the checking account is full, and the balance counts both.
+
+### 💻 PC
+
+- 🐛 **F5 no longer crashes the game.** Switching the menu on or off released the overlay's graphics resources while the GPU still used them, which lost the graphics device (with larp-amd and frame generation especially). Reported in [#7](https://github.com/APOTHEKKER/GrandTheftMenu/issues/7); confirmed fixed by the reporter with the `v0.8.6-f5fix` build.
+- ✨ **ViceHook** can sit in the same `mods` folder: GTM Host and the installer no longer count it as a conflicting loader ([#10](https://github.com/APOTHEKKER/GrandTheftMenu/issues/10)). ScriptHook VI and an old `GTM_PC.asi` in `mods` still stop the installer.
+- ✨ **[PC hotkeys](https://github.com/APOTHEKKER/GrandTheftMenu/blob/main/docs/PC.md#hotkeys)** ([#8](https://github.com/APOTHEKKER/GrandTheftMenu/issues/8)). Select an action or toggle, press **Insert**, then a key. Turn individual shortcuts or all of them on or off under **Info & Display → Hotkeys**. Edit `mods\GTM\hotkeys.ini` outside the game and use **Reload hotkey file** to apply changes.
+- 🔧 The PC menu shows its version as 0.9.0.
+
+### ⚠️ Known
+
+- **Not tested on a real PS5 yet:** the new loaders, *Instead of ViceTuner*, the close game fix, the interiors change, Invisible, first person, the new super jump and the bank/savings booking. Please report problems with `/data/GTM/loader.log` and `/data/GTM.log`.
+- **PC testing** covered the menu, hotkeys, installer and host outside the game. Hotkeys, ViceHook compatibility, Invisible and vehicle presets still need in-game verification.
+- **Fast run** may still have no effect on PC.
+- Alligator bodyguards may still crash the game; the cause is not proven.
+- [#11](https://github.com/APOTHEKKER/GrandTheftMenu/issues/11): a crash with God mode under Vodka 0.7.7 is still being looked at; the logs are missing.
+
+---
+
 ## 🏷️ v0.8.6 — 2026-12-14
 
 **PC: money works again, new installer**

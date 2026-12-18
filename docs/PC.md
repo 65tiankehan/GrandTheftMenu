@@ -94,7 +94,7 @@ The first start after an install can take longer while the runner translates sha
 | **`V`** | **R3 / RS twice** | After a model change: next camera distance |
 | **`Q` / `E`** | **L1 / R1** | As an animal in the water: dive / rise |
 
-While the menu is open, these keys only go to the menu: the game does not open the pause menu or the phone. After you close the menu, keys you are still holding stay with the menu until you let go.
+While the menu is open, GTM blocks the navigation keys so the game does not open the pause menu or the phone. After you close the menu, keys you are still holding stay with the menu until you let go.
 
 ---
 
@@ -113,11 +113,41 @@ The PC version uses the **same menu, the same look and the same features** as th
 | 🌴 **World** | ✅ Weather, time, traffic, wanted level, police on the map, visual effects |
 | 🏁 **Missions** | 🧪 Mission replay – **experimental on PC**, back up your save first |
 | 🔧 Patches · ⚡ ViceTuner · ⭐ Vice Extras | ❌ PS5 only (console patches, frame rate tools) |
-| 👁️ Info & Display | Menu language (PS5 also has the display settings) |
+| 👁️ Info & Display | Menu language and [hotkeys](#hotkeys) |
 
 ➡️ Every entry with its explanation: **[docs/FEATURES.md](FEATURES.md)** (the PS5 list; on PC the categories above apply).
 
 **Legend:** ✅ works · 🧪 experimental, not tested on PC yet · ⚠️ limited · ❌ not on PC
+
+---
+
+## Hotkeys
+
+GTM starts with no shortcuts assigned. You can bind up to 32 actions and toggles. Mission rows, sliders, lists and the Hotkeys submenu itself cannot be bound.
+
+1. Open the menu with `F5`, highlight a row such as **Vehicles → Repair vehicle** and press `Insert`.
+2. Press a key or a combination such as `Ctrl+Num1`. You can combine `Ctrl`, `Shift` and `Alt`. Press `Esc` to cancel. Reusing a shortcut moves it to the new row.
+3. Close the menu to use the shortcut. GTM triggers it once per press while the game has focus. The game also receives the key, so function keys and the number pad are good choices.
+
+Under **Info & Display → Hotkeys**, press `Enter` on a binding to turn it on or off. **Hotkeys enabled** controls all bindings without deleting them. Press `Delete` on a binding or its original menu row to remove it. **Remove all hotkeys** clears the list.
+
+GTM reserves `F5`–`F10`, `V`, `Q`, `E`, `Insert`, `Delete`, `Enter`, `Esc`, `Backspace`, `Page Up`, `Page Down` and the arrow keys.
+
+### Edit hotkeys outside the game
+
+The first time GTM starts, it creates **`mods\GTM\hotkeys.ini`** in your runner folder, next to the `languages` folder. Open it in a text editor, save as UTF-8 and restart the game or choose **Info & Display → Hotkeys → Reload hotkey file**. The file includes examples. Remove the leading `#` to use one.
+
+```ini
+enabled = 1
+F1 = Vehicles > Repair vehicle
+F2 = World > Clear wanted
+off F3 = Player > God mode
+Ctrl+Num1 = Player > Heal
+```
+
+Use the English menu names even when playing in another language. Separate each level with ` > ` including the spaces. To find the exact path, set a shortcut in the menu first and look at the saved line.
+
+In this example, `F1` repairs your vehicle and `F2` clears your wanted level. The `off` prefix keeps the `F3` binding disabled. Set `enabled = 0` to disable all shortcuts. Use one line per key combination and one per menu row. Changes in the menu rewrite the file and replace custom comments.
 
 ---
 
@@ -130,7 +160,7 @@ The PC version uses the **same menu, the same look and the same features** as th
 | **Give all weapons** | The game may still refuse a few weapons when they come all at once. Giving them one by one works. |
 | **Vehicle Spawner** | The first spawn can take a second or two: the menu waits for a moment when the game allows creating vehicles. |
 | **Mission replay, handling editor** | Not tested on PC yet. Back up your save games before you replay a mission. |
-| **Settings** | Settings are not saved yet; every start begins with all mods off. |
+| **Settings** | Settings are not saved yet (except language and hotkeys); every start begins with all mods off. |
 | **Language** | English and Chinese built in; own `.lang` files in `mods\GTM\languages`. |
 | **Other builds** | Only Xbox build **1.0.2.1**. On another build the menu does not switch on its features. |
 
@@ -141,7 +171,7 @@ The PC version uses the **same menu, the same look and the same features** as th
 | Problem | What to do |
 |---|---|
 | **`F5` does nothing** | Look in `mods\GTM\`. No `GTM_host.log` there: the runner did not load `GTM_Host.dll`, so check that it is in the `mods` folder of the runner you start. No `GTM-pc.log`: `GTM_PC.asi` is not in `mods\GTM\plugins\`. Running the installer again fixes both. |
-| **Installer: conflicting mod** | Another loader (ScriptHook VI, ViceHook) is in `mods`. Move the named file out of the folder and start the installer again. |
+| **Installer: conflicting mod** | Another loader (ScriptHook VI, or an old `GTM_PC.asi`) is in `mods`. Move the named file out of the folder and start the installer again. ViceHook can stay: it runs next to GTM. |
 | **Something fails** | Please attach **`mods\GTM\GTM-pc.log`** and **`mods\GTM\GTM_host.log`** when you open an **[issue](https://github.com/APOTHEKKER/GrandTheftMenu/issues)**. |
 
 ---

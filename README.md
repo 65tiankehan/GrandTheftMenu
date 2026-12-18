@@ -14,8 +14,8 @@
 ### The mod menu for GTA VI on PS5 and PC – story mode only
 
 Player, weapons, vehicles, animals, missions, weather and more, right in the game with your controller.
-Native 4K interface, picture previews and a built-in **ViceTuner** for FPS, 120 Hz and frame generation.
-**New in v0.8.6** · Money works again on PC, and the PC installer is new.
+Native 4K interface, picture previews and optional **ViceTuner** for FPS, 120 Hz and frame generation.
+**New in v0.9.0** · Custom [PC hotkeys](docs/PC.md#hotkeys), fixes for Invisible and the F5 crash, super jump, first person and object previews.
 
 [![Latest version](https://img.shields.io/github/v/release/APOTHEKKER/GrandTheftMenu?style=for-the-badge&label=Version&color=e4167a)](https://github.com/APOTHEKKER/GrandTheftMenu/releases/latest)
 [![Downloads](https://img.shields.io/github/downloads/APOTHEKKER/GrandTheftMenu/total?style=for-the-badge&label=Downloads&color=2ea44f)](https://github.com/APOTHEKKER/GrandTheftMenu/releases)
@@ -60,7 +60,7 @@ Native 4K interface, picture previews and a built-in **ViceTuner** for FPS, 120 
 | 🌴 **World** | Weather (14 types), time, traffic, wanted level, **police on the map** like in GTA V, **377 visual effects**, **open all interiors** and 565 interior teleports |
 | 🏁 **Missions** | Replay **111 story missions** – and restore your save state afterwards |
 | 🔧 **Patches** | First person, freecam, gyro aim, no depth of field, hidden settings, own **PATCHES** tab in the game's settings |
-| ⚡ **ViceTuner built in** | FPS unlock, 120 Hz, frame generation, FOV, ultrawide – via web page and in the game menu |
+| ⚡ **Optional ViceTuner** | FPS unlock, 120 Hz, frame generation, FOV, ultrawide – via web page and in the game menu |
 | 🎨 **Interface** | Native 4K, glass design, picture previews, an explanation for every row, button help, FPS counter, English, German & Chinese |
 
 ➡️ **[Full list of all 18,825 menu entries](docs/FEATURES.md)**
@@ -73,9 +73,9 @@ Get the files from **[Releases](https://github.com/APOTHEKKER/GrandTheftMenu/rel
 
 | File | What for |
 |---|---|
-| 🎮 **`GTM_v0.8.6_PS5.zip`** ⭐ | **PS5.** `GTM_Loader.elf` (recommended, with ViceTuner), `GTM.elf` (menu only) and a short guide |
-| 💻 **`GTM_v0.8.6_PC-XBOX.zip`** ⭐ | **PC.** The menu, GTM Host and the installer for six Windows runners – see [docs/PC.md](docs/PC.md) |
-| 🎮 `GTM_Loader.elf` · `GTM.elf` | The PS5 files on their own, ready to send |
+| 🎮 **`GTM_v0.9.0_PS5.zip`** ⭐ | **PS5.** `GTM_Loader.elf` (recommended), `GTM+VT_Loader.elf` (with ViceTuner), `GTM.elf` (menu only) and a short guide |
+| 💻 **`GTM_v0.9.0_PC-XBOX.zip`** ⭐ | **PC.** The menu, GTM Host and the installer for six Windows runners – see [docs/PC.md](docs/PC.md) |
+| 🎮 `GTM_Loader.elf` · `GTM+VT_Loader.elf` · `GTM.elf` | The PS5 files on their own, ready to send |
 | 💻 `GTM_PC_Installer.bat` | The PC installer on its own: downloads the newest PC package by itself |
 | `SHA256SUMS.txt` | Checksums of all files |
 
@@ -84,7 +84,7 @@ Get the files from **[Releases](https://github.com/APOTHEKKER/GrandTheftMenu/rel
 ## 🚀 Quick start
 
 1. [Jailbreak your PS5](docs/INSTALLATION.md#jailbreak-guides) and open **Payload Manager**.
-2. Copy **`GTM_Loader.elf`** to a **USB stick**, plug it into the PS5 and launch it through **Payload Manager** **before** you start GTA VI. Alternatively, send it with **PS5Upload** or another payload sender to a running **ELF loader** on port `9021`.
+2. Copy **`GTM_Loader.elf`** (with ViceTuner: **`GTM+VT_Loader.elf`**) to a **USB stick**, plug it into the PS5 and launch it through **Payload Manager** **before** you start GTA VI. Alternatively, send it with **PS5Upload** or another payload sender to a running **ELF loader** on port `9021`.
 3. Start GTA VI and load a story save – the menu starts by itself.
 4. Open the menu with **L3 + R3 + L1 + R1** (press all four together).
 
@@ -99,9 +99,10 @@ GrandTheftMenu also runs on Windows: the **Xbox Series build of GTA VI (1.0.2.1)
 | | |
 |---|---|
 | ✅ **Runs under** | Xbox Series build **1.0.2.1** |
-| ⚡ **Install** | Unpack **`GTM_v0.8.6_PC-XBOX.zip`**, double-click **`GTM_PC_Installer.bat`** and select your runner folder or executable |
+| ⚡ **Install** | Unpack **`GTM_v0.9.0_PC-XBOX.zip`**, double-click **`GTM_PC_Installer.bat`** and select your runner folder or executable |
 | ⌨️ **Open the menu** | **`F5`** · `Q` / `E` category · arrows · `Enter` · `Esc` back |
 | 🎮 **Controller** | **L3 + R3 + L1 + R1** (Xbox: LS + RS + LB + RB) |
+| ⌨️ **[PC hotkeys](docs/PC.md#hotkeys)** | Select an action or toggle and press `Insert`, then a key. Manage bindings under **Info & Display → Hotkeys** or edit `mods\GTM\hotkeys.ini`. |
 | 🧍 **Included** | Player, Weapons, Money, Vehicles (spawner with 287 vehicles), Model Changer, Bodyguards, World, Missions (experimental) |
 | ❌ **PS5 only** | Patches, ViceTuner, Vice Extras |
 
@@ -159,7 +160,7 @@ Each language is one text file on the PS5 in **`/data/GTM/languages`**. When the
 
 ## 🌐 ViceTuner settings
 
-With `GTM_Loader.elf`, **[ViceTuner](https://github.com/HSgod/ps5-fpsunlocker-gta6)** runs alongside. You find its settings
+With `GTM+VT_Loader.elf`, **[ViceTuner](https://github.com/HSgod/ps5-fpsunlocker-gta6)** runs alongside. You find its settings
 
 - in a browser at **`http://<your-PS5-IP>:6160`**
 - and in the game under **Settings → PATCHES**. To get this tab, switch on *Unlock hidden settings* in the menu's *Patches* category. Both always show the same values.
