@@ -2,15 +2,15 @@
 
 # 📋 All Menu Features
 
-Complete list of every entry in **GrandTheftMenu** (as of **v0.9.9**, 2026-12-24).
+Complete list of every entry in **GrandTheftMenu** (as of **v1.0.0**).
 
-**12** categories · **542** pages · **18,848** menu entries · **325** vehicles · **111** weapons · **1,071** characters & animals · **111** missions · **377** visual effects · **15,105** objects · **565** interiors
+**12** categories · **325** vehicles · **111** weapons · **1,071** characters & animals · **111** missions · **377** visual effects · **15,105** objects · **565** interiors
 
 [⬅️ Back to overview](../README.md) &nbsp;·&nbsp; [Installation](INSTALLATION.md) &nbsp;·&nbsp; [PC version](PC.md) &nbsp;·&nbsp; [Changelog](../CHANGELOG.md)
 
 </div>
 
-> 💻 **PC version:** Player, Weapons, Money, Vehicles, Model Changer, Spawn Model, Bodyguards, World and Missions are the same on PC. Patches and Vice Extras are PS5 only; on PC, Info & Display includes language selection (English and Chinese built in) and [hotkeys](PC.md#hotkeys). On PC the Vehicle Spawner lists the vehicles of the Xbox build (no Annihilator or Jetmax, plus Voyager) and is a submenu instead of unfolding, and the Model Changer also has *Animal jump* and *Underwater vision*. PC also has *Extreme mass*, *Mass multiplier* and *Power volume %* under Superpowers, and *Quit Game* in the pause menu of the game. Details: **[PC.md](PC.md)**
+> 💻 **PC version:** Player, Weapons, Money, Vehicles, Characters, Spawn Model, Bodyguards, Police, World and Missions are the same on PC. Patches are PS5 only; on PC, Info & Display includes language selection (English, Chinese and Turkish built in) and [hotkeys](PC.md#hotkeys). On PC the Vehicle Spawner lists the vehicles of the Xbox build (no Annihilator or Jetmax, plus Voyager) and is a submenu instead of unfolding, and Characters also has *Animal jump* and *Underwater vision*. PC also has *Extreme mass*, *Mass multiplier* and *Power volume %* under Superpowers, and *Quit Game* in the pause menu of the game. Details: **[PC.md](PC.md)**
 
 ---
 
@@ -18,67 +18,64 @@ Complete list of every entry in **GrandTheftMenu** (as of **v0.9.9**, 2026-12-24
 
 > Entries marked **(exp)** are experimental. Press **D-pad right** on many features to see their buttons.
 
-## Contents
-
-- [🧍 Player](#-player)
-- [🔫 Weapons](#-weapons)
-- [💰 Money](#-money)
-- [🚗 Vehicles](#-vehicles)
-- [🐾 Model Changer](#-model-changer)
-- [✨ Spawn Model](#-spawn-model)
-- [🛡️ Bodyguards](#-bodyguards)
-- [🌴 World](#-world)
-- [🏁 Missions](#-missions)
-- [🔧 Patches](#-patches)
-- [⭐ Vice Extras](#-vice-extras)
-- [👁️ Info & Display](#-info--display)
-- [📚 Catalogs (vehicles, weapons, characters, places, interiors, effects, missions)](#-catalogs)
-
 ## 🧍 Player
 
 | Feature | Type | Description |
 |---|---|---|
-| **Fight & steal in your area** | 🔘 Toggle | Re-enable weapon, melee, vehicle entry and pickup controls on foot, and unlock the cars around you. |
-| **Gore mode** | 🔘 Toggle | Hits can tear limbs off. Works with and without superpowers. |
-| **God mode** | 🔘 Toggle | Nothing can hurt you: no bullets, explosions, fire, crashes or falls. |
-| **Armor** | 🔘 Toggle | Keeps your armor full all the time. |
-| **Invisible** | 🔘 Toggle | Your character is not shown any more. |
+| **Movement** | 📂 Submenu | Running, jumping, no clip and gravity. |
+| **Protection** | 📂 Submenu | Health, armor and what cannot hurt you. |
+| **Appearance** | 📂 Submenu | Outfits, visibility and a clean character. |
+| **Animations** | 📂 Submenu | Animation clips, paired animations and walk styles. |
+| **Teleport** | 📂 Submenu | To the waypoint, forward, up or to exact coordinates. |
+| **Superpowers (exp.)** | 📂 Submenu | Close the menu and hold L1 + R1 or Q + E to open the power wheel. |
 | **First person** | 🔘 Toggle | See through your character's eyes. R3 + D-pad right switches the view (PC keyboard: F9), off always goes back. |
-| **Low gravity** | 🔘 Toggle | You fall slower and jump further. |
-| **No ragdoll** | 🔘 Toggle | Hits and crashes no longer knock you over. |
+| **Shoulder swap** | 🔘 Toggle | With a firearm drawn: D-pad left puts the camera over the other shoulder. Aiming keeps that side. |
+| **Gore mode** | 🔘 Toggle | Hits can tear limbs off. Works with and without superpowers. |
+
+### Player / Movement
+
+| Feature | Type | Description |
+|---|---|---|
 | **Fast run** | 🔘 Toggle | You run as fast as set below. |
 | **Run speed %** | 🔢 Value | How fast you run with Fast run, 100 is normal. *(range 100 to 300)* |
-| **Superpowers (exp.)** | 📂 Submenu | Close the menu and hold L1 + R1 or Q + E to open the power wheel. |
 | **Super jump** | 🔘 Toggle | Jump high and far like the Hulk, set below. You always land on your feet. |
 | **Jump height** | 🔢 Value | How high the super jump goes, from 2 to 130 metres. *(range 1 to 15)* |
 | **Jump distance** | 🔢 Value | How far the super jump carries you forward: 0 = straight up, 8 = very far. *(range 0 to 8)* |
 | **No clip** | 🔘 Toggle | Fly through walls. D-pad right shows the buttons. |
 | **No clip speed** | 🔽 Choice | How fast you fly with no clip.<br>**Options:** Slow \| Normal \| Fast \| Very fast \| Max |
-| **Explosive bullets** | 🔽 Choice | Every shot explodes where it hits. Pick the kind of explosion.<br>**Options:** Off \| Grenade \| Sticky bomb \| Molotov \| Big fire \| Hi-octane \| Car \| Plane \| Petrol pump \| Train \| Tanker \| Truck \| Helicopter \| Boat \| Rocket \| Torpedo \| Dynamite \| Dynamite stack \| Lightning \| Firework \| Gas canister \| Lantern \| Smoke \| Tear gas \| Steam \| Flame jet \| Water jet \| Extinguisher \| Bird crap |
-| **Possess nearest ped (exp)** | ▶️ Action | You control the nearest person. Experimental. |
-| **Possess nearest animal (exp)** | ▶️ Action | You control the nearest animal. Experimental. |
-| **Return to my character** | ▶️ Action | Ends the change, you are yourself again. |
-| **Heal** | ▶️ Action | Fills up your health once. |
-| **Clean player** | ▶️ Action | Removes blood and water from your character. |
-| **Resurrect** | ▶️ Action | Brings your character back to life. |
-| **Infinite breath** | 🔘 Toggle | You can stay under water as long as you like. |
-| **Freeze position** | 🔘 Toggle | Your character stays exactly where it is. |
-| **Stay on bike** | 🔘 Toggle | Nothing throws you off a motorbike or bicycle. |
-| **Half transparent** | ▶️ Action | Makes your character half transparent. |
-| **Perfect aim** | ▶️ Action | Sets the accuracy of your character to 100 %. |
-| **Clear dirt** | ▶️ Action | Removes dirt from your character. |
+| **Low gravity** | 🔘 Toggle | You fall slower and jump further. |
 | **No collision** | 🔘 Toggle | Your character no longer bumps into things. |
-| **Zero gravity** | 🔘 Toggle | Switches off gravity for your character. |
-| **Disable collision fully** | 🔘 Toggle | Switches off all collision, you can fall through the ground. |
-| **Reset transparency** | ▶️ Action | Makes your character fully visible again. |
+| **Freeze position** | 🔘 Toggle | Your character stays exactly where it is. |
+| **Launch up** | ▶️ Action | Throws your character into the air. |
 | **Spin** | ▶️ Action | Gives your character a spin. |
 | **Face north** | ▶️ Action | Turns your character to the north. |
-| **Max combat ability** | ▶️ Action | Sets the fighting skill of your character to the highest level. |
-| **Soak player** | ▶️ Action | Makes your character soaking wet. |
+
+
+### Player / Protection
+
+| Feature | Type | Description |
+|---|---|---|
+| **God mode** | 🔘 Toggle | Nothing can hurt you: no bullets, explosions, fire, crashes or falls. |
+| **Armor** | 🔘 Toggle | Keeps your armor full all the time. |
+| **No ragdoll** | 🔘 Toggle | Hits and crashes no longer knock you over. |
+| **Heal** | ▶️ Action | Fills up your health once. |
+| **Resurrect** | ▶️ Action | Brings your character back to life. |
+| **Infinite breath** | 🔘 Toggle | You can stay under water as long as you like. |
 | **Unlimited stamina** | 🔘 Toggle | You can sprint without getting tired. |
-| **Shoulder swap** | 🔘 Toggle | With a firearm drawn: D-pad left puts the camera over the other shoulder. Aiming keeps that side. |
-| **Launch up** | ▶️ Action | Throws your character into the air. |
-| **Teleport** | 📂 Submenu | To the waypoint, forward, up or to exact coordinates. |
+
+
+### Player / Appearance
+
+| Feature | Type | Description |
+|---|---|---|
+| **Saved outfits** | 📂 Submenu | 10 outfit slots. |
+| **Wardrobe** | 📂 Submenu | PS5 only. Hair, clothes and ready outfits, put on directly. |
+| **Invisible** | 🔘 Toggle | Your character is not shown any more. |
+| **Half transparent** | ▶️ Action | Makes your character half transparent. |
+| **Reset transparency** | ▶️ Action | Makes your character fully visible again. |
+| **Clean player** | ▶️ Action | Removes blood, water and dirt from your character. |
+| **Soak player** | ▶️ Action | Makes your character soaking wet. |
+
 
 ### Player / Superpowers
 
@@ -151,6 +148,55 @@ Complete list of every entry in **GrandTheftMenu** (as of **v0.9.9**, 2026-12-24
 | **Save position to slot** | ▶️ Action | Remembers where you are in the chosen place. |
 | **Go to slot** | ▶️ Action | Takes you to the saved place. |
 
+### Player / Appearance / Wardrobe
+
+> PS5 only. For Jason and Lucia.
+
+| Feature | Type | Description |
+|---|---|---|
+| **Read wardrobe** | ▶️ Action | Read the lists again, for example after switching character. Opening the page reads them once. |
+| **Ready outfits** | 📂 Submenu | Complete looks of the game. |
+| **Hair** | 📂 Submenu | Hair styles and hair colours. |
+| **Face** | 📂 Submenu | Beard, brows and make-up. |
+| **Head & Eyes** | 📂 Submenu | Hats, glasses and eyes. |
+| **Tops** | 📂 Submenu | Shirts, jackets and more. |
+| **Bottoms** | 📂 Submenu | Trousers, shorts and skirts. |
+| **Feet** | 📂 Submenu | Shoes and socks. |
+| **Accessories** | 📂 Submenu | Jewellery, watches, bags and more. |
+| **Tattoos** | 📂 Submenu | Tattoos of the game. |
+| **Body Hair** | 📂 Submenu | Hair on the body. |
+| **Effects** | 📂 Submenu | Extra looks worn on the body. |
+| **Variants of worn items** | 📂 Submenu | Change the variant of what you are wearing. |
+
+### Player / Appearance / Saved outfits
+
+| Feature | Type | Description |
+|---|---|---|
+| **Outfit slot** | 🔢 Value | Which of the 10 slots. *(range 1 to 10)* |
+| **Show outfit** | ▶️ Action | Shows how many items the slot holds. |
+| **Save current outfit** | ▶️ Action | Saves what you wear. Press twice. |
+| **Load outfit** | ▶️ Action | Puts the saved outfit on, changing the character if needed. |
+| **Clear outfit** | ▶️ Action | Empties the slot. Press twice. |
+| **Undo outfit change** | ▶️ Action | Back to the look before the last load. |
+| **Reset outfit** | ▶️ Action | Back to the first look GTM saw. |
+
+### Player / Animations
+
+| Feature | Type | Description |
+|---|---|---|
+| **Favorites** | 📂 Submenu | 10 favorite slots. |
+| **Playing now** | ▶️ Action | Shows the running animation. |
+| **Stop animation** | ▶️ Action | Ends it. |
+| **Play on** | 🔽 Choice | **Options:** Player \| Bodyguards \| Nearby people |
+| **Radius (m)** | 🔢 Value | Range for people nearby. *(range 5 to 100)* |
+| **Loop** | 🔘 Toggle | Repeats the animation. |
+| **Blend** | 🔢 Value | How softly it starts. *(range 5 to 100)* |
+| **Clip categories** | 📂 Submenu | The animation clips of the game in pages, sorted by kind. |
+| **Paired animations (77)** | 📂 Submenu | Animations for two people. |
+| **Walk style** | 🔽 Choice | Changes how you walk. |
+| **Play animation.txt** | ▶️ Action | Plays the clip named in that file. |
+| **Face and scenarios** | 📂 Submenu | Facial clips, dance scenarios and pain sounds. |
+
 ## 🔫 Weapons
 
 | Feature | Type | Description |
@@ -162,10 +208,12 @@ Complete list of every entry in **GrandTheftMenu** (as of **v0.9.9**, 2026-12-24
 | **Next carried gun** | ▶️ Action | Takes the next weapon you carry into your hand. |
 | **Bullet type** | 🔽 Choice | Your gun fires something else, for example rockets.<br>**Options:** Off \| Rocket \| Grenade \| Flare \| Stun \| Spear \| Railgun \| Railgun XL |
 | **Refill ammo** | ▶️ Action | Fills up the ammo of the weapon in your hand. |
-| **Infinite ammo** | 🔘 Toggle | You never have to reload the weapon in your hand. |
-| **Infinite ammo (all)** | 🔘 Toggle | Endless ammo for every weapon you own. |
+| **Infinite ammo** | 🔘 Toggle | Endless ammo for every weapon, without reloading. |
 | **Allow weapon drop** | 🔘 Toggle | Lets you drop any weapon, also ones the game normally keeps. |
 | **Hide weapon** | 🔘 Toggle | The weapon in your hand is not shown. |
+| **Explosive bullets** | 🔽 Choice | Every shot explodes where it hits. Pick the kind of explosion.<br>**Options:** Off \| Grenade \| Sticky bomb \| Molotov \| Big fire \| Hi-octane \| Car \| Plane \| Petrol pump \| Train \| Tanker \| Truck \| Helicopter \| Boat \| Rocket \| Torpedo \| Dynamite \| Dynamite stack \| Lightning \| Firework \| Gas canister \| Lantern \| Smoke \| Tear gas \| Steam \| Flame jet \| Water jet \| Extinguisher \| Bird crap |
+| **Perfect aim** | ▶️ Action | Sets the accuracy of your character to 100 %. |
+| **Max combat ability** | ▶️ Action | Sets the fighting skill of your character to the highest level. |
 
 ### Weapons / Give weapon
 
@@ -220,33 +268,57 @@ Complete list of every entry in **GrandTheftMenu** (as of **v0.9.9**, 2026-12-24
 | **Emergency & Military** | 📂 Submenu | Fire brigade, ambulance, army and armoured vans. |
 | **Commercial & Utility** | 📂 Submenu | Trucks, vans and work vehicles. |
 | **Trains & Trailers** | 📂 Submenu | Train cars and trailers. Some may not drive or not appear. |
+| **Vehicle Godmode** | 🔘 Toggle | PS5 only. Your vehicle takes no damage. |
+| **Garage** | 📂 Submenu | 10 banks of 10 saved cars. |
+| **Vehicle convoy** | 📂 Submenu | Cars that follow you. |
+| **Vehicle care** | 📂 Submenu | Repair, clean, refuel and lock. |
+| **Vehicle protection** | 📂 Submenu | Make your vehicle hard to damage. |
+| **Driving** | 📂 Submenu | Speed, gravity, engine and sirens. |
+| **More actions** | 📂 Submenu | Nitro, doors, tyres, seats and explosion. |
+| **Handling** | 📂 Submenu | Change power, brakes, grip and weight. |
+
+### Vehicles / Vehicle care
+
+| Feature | Type | Description |
+|---|---|---|
 | **Repair vehicle** | ▶️ Action | Repairs all damage. |
+| **Clean vehicle** | ▶️ Action | Washes off all dirt. |
+| **Remove decals** | ▶️ Action | Removes bullet holes and marks from the paint. |
+| **Full fuel** | ▶️ Action | Fills up the tank. |
+| **Max vehicle health** | ▶️ Action | Sets body and engine to full health. |
 | **Engine on** | ▶️ Action | Starts the engine. |
 | **Lock doors** | ▶️ Action | Nobody else can get in. |
-| **Clean vehicle** | ▶️ Action | Washes off the dirt. |
-| **Boost top speed** | ▶️ Action | Raises the top speed of this vehicle. |
-| **Strong vehicle** | ▶️ Action | Makes the vehicle take more damage before it breaks. |
-| **Launch forward** | ▶️ Action | Shoots the vehicle forward at high speed. |
-| **Max vehicle health** | ▶️ Action | Sets body and engine to full health. |
 | **Close doors** | ▶️ Action | Closes all doors. |
-| **Clear stolen flag** | ▶️ Action | The police no longer sees the vehicle as stolen. |
-| **Bulletproof tyres** | 🔘 Toggle | The tyres cannot burst. |
 | **Lights on** | ▶️ Action | Switches the headlights on. |
 | **Trigger alarm** | ▶️ Action | Sets off the car alarm. |
+| **Clear stolen flag** | ▶️ Action | The police no longer sees the vehicle as stolen. |
+| **Mark vehicle owned** | ▶️ Action | The game treats the vehicle as yours. It does not go to the garage. |
+
+
+### Vehicles / Vehicle protection
+
+| Feature | Type | Description |
+|---|---|---|
+| **Strong vehicle** | ▶️ Action | Makes the vehicle take more damage before it breaks. |
+| **Bulletproof tyres** | 🔘 Toggle | The tyres cannot burst. |
 | **No visual damage** | 🔘 Toggle | No dents and scratches. |
 | **Unbreakable wheels** | 🔘 Toggle | The wheels stay on. |
 | **Unbreakable lights** | 🔘 Toggle | The lights do not break. |
-| **Vehicle no gravity** | 🔘 Toggle | Switches off gravity for the vehicle. |
-| **Mute sirens** | 🔘 Toggle | Blue lights without the sound. |
 | **No part break** | 🔘 Toggle | Doors, bonnet and bumpers stay on. |
+| **Stay on bike** | 🔘 Toggle | Nothing throws you off a motorbike or bicycle. |
+
+
+### Vehicles / Driving
+
+| Feature | Type | Description |
+|---|---|---|
+| **Boost top speed** | ▶️ Action | Raises the top speed of this vehicle. |
+| **Launch forward** | ▶️ Action | Shoots the vehicle forward at high speed. |
+| **Vehicle no gravity** | 🔘 Toggle | Switches off gravity for the vehicle. |
 | **Keep engine on** | 🔘 Toggle | The engine keeps running when you get out. |
-| **Mark vehicle owned** | ▶️ Action | The game treats the vehicle as yours. It does not go to the garage. |
-| **Remove decals** | ▶️ Action | Removes bullet holes and marks from the paint. |
-| **Full fuel** | ▶️ Action | Fills up the tank. |
-| **Reset dirt** | ▶️ Action | Removes every kind of dirt at once. |
+| **Mute sirens** | 🔘 Toggle | Blue lights without the sound. |
 | **Disable vehicle** | 🔘 Toggle | The vehicle cannot be driven while this is on. |
-| **More actions** | 📂 Submenu | Nitro, doors, tyres, seats and explosion. |
-| **Handling** | 📂 Submenu | Change power, brakes, grip and weight. |
+
 
 ### Vehicles / More actions
 
@@ -280,16 +352,46 @@ Complete list of every entry in **GrandTheftMenu** (as of **v0.9.9**, 2026-12-24
 | **Steering lock %** | 🔢 Value | How far the wheels turn. 100 is normal. *(range 20 to 150)* |
 | **Reset handling** | ▶️ Action | Sets everything on this page back to normal. |
 
-## 🐾 Model Changer
+### Vehicles / Garage
 
 | Feature | Type | Description |
 |---|---|---|
+| **Garage bank** | 🔢 Value | *(range 1 to 10)* |
+| **Garage slot** | 🔢 Value | *(range 1 to 10)* |
+| **In this slot** | ▶️ Action | Shows the saved car. |
+| **Save current car here** | ▶️ Action | Saves the car you sit in. |
+| **Spawn saved car** | ▶️ Action | Brings it back. |
+| **Clear this slot** | ▶️ Action | Empties the slot. |
+| **Export the 10 slots** | ▶️ Action | Writes the bank to a file. |
+| **Garage file** | ▶️ Action | Shows where the file is. |
+
+### Vehicles / Vehicle convoy
+
+| Feature | Type | Description |
+|---|---|---|
+| **Enable convoy** | 🔘 Toggle | The listed cars follow you. |
+| **Convoy speed** | 🔽 Choice | **Options:** Normal \| Leisurely \| Fast |
+| **Convoy gap** | 🔢 Value | *(range 0 to 60)* |
+| **People per car** | 🔢 Value | *(range 0 to 7)* |
+| **Partner drives first** | 🔘 Toggle | Your partner takes the first car. |
+| **Catch up** | 🔘 Toggle | Cars left far behind are brought back. |
+| **Add nearby empty car** | ▶️ Action | Adds an empty car close to you. |
+| **Add current car** | ▶️ Action | Adds the car you sit in. |
+| **Convoy size** | ▶️ Action | Shows how many cars are listed. |
+| **Garage** | 📂 Submenu | The garage above. |
+| **Clear convoy** | ▶️ Action | Empties the list. No car is deleted. |
+
+## 🐾 Characters
+
+| Feature | Type | Description |
+|---|---|---|
+| **Possess nearest ped (exp)** | ▶️ Action | You control the nearest person. Experimental. |
+| **Possess nearest animal (exp)** | ▶️ Action | You control the nearest animal. Experimental. |
 | **Return to my character** | ▶️ Action | Ends the change, you are yourself again. |
 | **Animal control** | 🔘 Toggle | As an animal: attack, jump and fly. D-pad right shows the buttons. |
 | **Sound button** | 🔽 Choice | This button makes the sounds of your animal or person.<br>**Options:** Off \| D-pad left \| D-pad right \| D-pad down \| L3 |
 | **Animal jump** | 🔽 Choice | How high an animal leaps.<br>**Options:** Normal \| Over fences \| Very high |
 | **Underwater vision** | 🔽 Choice | View while an animal is fully under water. Dive with L1, rise with R1.<br>**Options:** Off \| Scuba mask \| Night vision \| Bright |
-| **Police work** | 📂 Submenu | As a police model: duty, immunity and arresting people. |
 | **Dogs** | 📂 Submenu | Dogs of all breeds. |
 | **Mammals** | 📂 Submenu | Wild and farm animals, cats and more. |
 | **Birds** | 📂 Submenu | Birds. Most of them can fly. |
@@ -305,29 +407,16 @@ Complete list of every entry in **GrandTheftMenu** (as of **v0.9.9**, 2026-12-24
 | **Mission & event characters 4/5** | 📂 Submenu | People from missions and events, part 4. |
 | **Mission & event characters 5/5** | 📂 Submenu | People from missions and events, part 5. |
 
-### Model Changer / Police work
-
-| Feature | Type | Description |
-|---|---|---|
-| **Police on duty** | 🔘 Toggle | No stars and no arrest, even if you attack police. On by itself with a police model. |
-| **Call backup** | ▶️ Action | Policemen come running and fight with you. In focus: D-pad left, against that person. |
-| **Backup officers** | 🔢 Value | How many policemen come when you call backup. Bodyguards count too, at most 7 in all. *(range 1 to 6)* |
-| **Send backup away** | ▶️ Action | The policemen you called go back to work. |
-| **Aim: hands up** | 🔘 Toggle | As a police model: whoever you aim a gun at puts the hands up. |
-| **Prisoners into my vehicle** | ▶️ Action | Puts your prisoners into the vehicle you sit in. |
-| **Take prisoners away** | ▶️ Action | Your prisoners are taken away and disappear. |
-| **Release prisoners** | ▶️ Action | Takes the handcuffs off and lets everybody go. |
-
 ## ✨ Spawn Model
 
 | Feature | Type | Description |
 |---|---|---|
 | **Vehicles** | 📂 Submenu | The vehicle spawner. |
-| **People & animals** | 📂 Submenu | Every person and animal of the game, sorted like the Model Changer. |
+| **People & animals** | 📂 Submenu | Every person and animal of the game, sorted like **Characters**. |
 | **Objects** | 📂 Submenu | Every object of the game, sorted by kind: gas tanks, safes, vault gear, ramps and more. |
 | **Delete spawned models** | ▶️ Action | Removes the people, animals and objects you spawned here. |
 
-> *Vehicles* (PC: *Vehicle Spawner*) is the same spawner as under **Vehicles**; *People & animals* has the same lists as the **Model Changer**.
+> *Vehicles* (PC: *Vehicle Spawner*) is the same spawner as under **Vehicles**; *People & animals* has the same lists as **Characters**.
 
 ### Spawn Model / Objects
 
@@ -358,7 +447,7 @@ Complete list of every entry in **GrandTheftMenu** (as of **v0.9.9**, 2026-12-24
 | **Count** | 🔢 Value | How many bodyguards come, 7 at most. *(range 1 to 7)* |
 | **Model** | 🔽 Choice | Who your bodyguards are.<br>**Options:** Armored SWAT \| Coast guard \| Coast guard tac \| Coast guard F \| Security \| Security F \| LPL security \| Priv security \| Bodyguard \| Penthouse sec \| Dirty cop \| Dirty cop 2 \| Dirty cop F \| Guardia \| Guardia F \| Cartel |
 | **Use all models** | 🔘 Toggle | Any person or animal can be a bodyguard (Pick model). Animals carry no weapon. |
-| **Pick model (all)** | 📂 Submenu | Every person and animal, sorted like the Model Changer. |
+| **Pick model (all)** | 📂 Submenu | Every person and animal, sorted like **Characters**. |
 | **Weapon** | 🔽 Choice | The weapon your bodyguards carry.<br>**Options:** None \| Girardi ES9 \| AdB PD-90 \| Moreland 850 \| Duke 556 \| Kozlov KZ-59 \| AdB M350 |
 | **Invincible** | 🔘 Toggle | Your bodyguards cannot be hurt. |
 | **Defend me** | 🔘 Toggle | They fight whoever attacks you or whom you attack: fists against fists, guns once he draws one. |
@@ -369,27 +458,48 @@ Complete list of every entry in **GrandTheftMenu** (as of **v0.9.9**, 2026-12-24
 | **Delete all** | ▶️ Action | Removes all bodyguards. |
 | **Kill all** | ▶️ Action | Kills all bodyguards. |
 
+## 🚓 Police
+
+| Feature | Type | Description |
+|---|---|---|
+| **Police Ignore Player** | 🔘 Toggle | PS5 only. The police leave you alone. |
+| **Clear wanted** | ▶️ Action | Removes all wanted stars. |
+| **Wanted level** | 🔢 Value | How many stars you have right now. *(range 0 to 6 (PC: 0 to 5))* |
+| **Never wanted** | 🔘 Toggle | You never get a wanted star. |
+| **No random cops** | 🔘 Toggle | No police patrols appear by themselves. |
+| **Reset wanted difficulty** | ▶️ Action | Sets the difficulty of the police back to normal. |
+| **Show police on map** | 🔽 Choice | Off: like GTA VI. Wanted: while you have stars (Never wanted must be off). Permanent: always.<br>**Options:** Off \| Wanted (GTA V) \| Permanent |
+| **Police range (m)** | 🔢 Value | Up to which distance police is shown on map and minimap. *(range 50 to 1000)* |
+| **Police work** | 📂 Submenu | As a police model: duty, immunity and arresting people. |
+
+### Police / Police work
+
+| Feature | Type | Description |
+|---|---|---|
+| **Police on duty** | 🔘 Toggle | No stars and no arrest, even if you attack police. On by itself with a police model. |
+| **Call backup** | ▶️ Action | Policemen come running and fight with you. In focus: D-pad left, against that person. |
+| **Backup officers** | 🔢 Value | How many policemen come when you call backup. Bodyguards count too, at most 7 in all. *(range 1 to 6)* |
+| **Send backup away** | ▶️ Action | The policemen you called go back to work. |
+| **Aim: hands up** | 🔘 Toggle | As a police model: whoever you aim a gun at puts the hands up. |
+| **Prisoners into my vehicle** | ▶️ Action | Puts your prisoners into the vehicle you sit in. |
+| **Take prisoners away** | ▶️ Action | Your prisoners are taken away and disappear. |
+| **Release prisoners** | ▶️ Action | Takes the handcuffs off and lets everybody go. |
+
+---
+
 ## 🌴 World
 
 | Feature | Type | Description |
 |---|---|---|
-| **Clear wanted** | ▶️ Action | Removes all wanted stars. |
-| **Wanted level** | 🔢 Value | How many stars you have right now. *(range 0 to 5)* |
-| **Never wanted** | 🔘 Toggle | You never get a wanted star. |
-| **Show police on map** | 🔽 Choice | Off: like GTA VI. Wanted: while you have stars (Never wanted must be off). Permanent: always.<br>**Options:** Off \| Wanted (GTA V) \| Permanent |
-| **Police range (m)** | 🔢 Value | Up to which distance police is shown on map and minimap. *(range 50 to 1000)* |
 | **Weather** | 📂 Submenu | Change the weather and keep it. |
 | **Time** | 📂 Submenu | Set or stop the time of day. |
 | **Open all interiors** | 📂 Submenu | Go anywhere: closed places, locked doors, weapons indoors, teleports into interiors. |
 | **Traffic** | 📂 Submenu | How many cars are on the road. |
 | **Post effects** | 📂 Submenu | Colour filters, screen effects and fog. |
 | **Time scale %** | 🔢 Value | Slow motion: 100 is normal speed. *(range 10 to 100)* |
-| **No random cops** | 🔘 Toggle | No police patrols appear by themselves. |
-| **Disable wanted** | 🔘 Toggle | Switches off the wanted system for you. |
-| **Suppress wanted** | 🔘 Toggle | Crimes do not lead to stars while this is on. |
 | **Everyone flees** | 🔘 Toggle | People run away from you. |
 | **Clear panic** | ▶️ Action | Makes people around you calm again. |
-| **Reset wanted difficulty** | ▶️ Action | Sets the difficulty of the police back to normal. |
+| **Zombie mode** | 📂 Submenu | Zombies that come for you. |
 
 ### World / Weather
 
@@ -470,6 +580,15 @@ Complete list of every entry in **GrandTheftMenu** (as of **v0.9.9**, 2026-12-24
 | **Camera & grading 1/2** | 📂 Submenu | First page of camera and colour effects. |
 | **Camera & grading 2/2** | 📂 Submenu | Second page of camera and colour effects. |
 
+### World / Zombie mode
+
+| Feature | Type | Description |
+|---|---|---|
+| **Zombie mode** | 🔘 Toggle | Zombies appear around you, unarmed: some walk and pounce, some crawl, some go for other people. |
+| **Zombies** | 🔢 Value | How many, 16 at most. |
+| **Spawn speed** | 🔽 Choice | **Options:** Slow \| Normal \| Fast \| Very fast \| Horde |
+| **Difficulty** | 🔽 Choice | How fast they come for you.<br>**Options:** Easy \| Normal \| Hard \| Very hard \| Nightmare |
+
 ## 🏁 Missions
 
 | Feature | Type | Description |
@@ -504,85 +623,6 @@ Complete list of every entry in **GrandTheftMenu** (as of **v0.9.9**, 2026-12-24
 | **FPS, resolution, 120 Hz, weather, FOV** | ℹ️ Info | Set them in the game: Settings, tab PATCHES (needs hidden settings on), or in a browser. |
 | **Browser** | ℹ️ Info | Address of ViceTuner: the IP of this PS5 and port 6160. |
 | **Instead of ViceTuner** | 📂 Submenu | Without ViceTuner (`GTM_Loader.elf`, `GTM.elf`): 60 FPS, 40 FPS, 1080p, 720p, weather fix, FOV, ultrawide 21:9 / 32:9, no vignette, no dark edges, no motion blur, no bloom. |
-
-## ⭐ Vice Extras
-
-| Feature | Type | Description |
-|---|---|---|
-| **Player** | 📂 Submenu | Health, abilities and movement of your character. |
-| **Wanted / Police** | 📂 Submenu | Stars and police. |
-| **Weapons** | 📂 Submenu | Get weapons, ammo and special bullets. |
-| **Vehicle** | 📂 Submenu | Repair, protect and boost your vehicle. |
-| **World & Weather** | 📂 Submenu | Weather and time of day. |
-
-### Vice Extras / Player
-
-| Feature | Type | Description |
-|---|---|---|
-| **Godmode** | 🔘 Toggle | The same as God mode on the Player page, but saved. |
-| **Unlimited Stamina** | 🔘 Toggle | You can sprint without getting tired. This setting is saved. |
-| **Fast Run** | 🔘 Toggle | You run as fast as set below. This setting is saved. |
-| **Run Speed (%)** | 🔢 Value | How fast you run with Fast Run. 100 is normal. *(range 100 to 250)* |
-| **Heal Player** | ▶️ Action | Fills up your health once. |
-
-### Vice Extras / Wanted / Police
-
-| Feature | Type | Description |
-|---|---|---|
-| **Never Wanted** | 🔘 Toggle | You never get a wanted star. This setting is saved. |
-| **Wanted Level (0-6)** | 🔢 Value | Sets how many stars you have. *(range 0 to 6)* |
-| **Wanted Level +1** | ▶️ Action | One star more. |
-| **Wanted Level -1** | ▶️ Action | One star less. |
-| **Police Ignore Player** | 🔘 Toggle | The police takes no notice of you. This setting is saved. |
-
-### Vice Extras / Weapons
-
-| Feature | Type | Description |
-|---|---|---|
-| **Infinite Ammo** | 🔘 Toggle | Your ammo does not run out. This setting is saved. |
-| **Use the Weapon Loadout menu** | ℹ️ Info | Weapons are in the Weapons category, L1 / R1 switch to it. |
-
-### Vice Extras / Vehicle
-
-| Feature | Type | Description |
-|---|---|---|
-| **Vehicle Spawner** | 📂 Submenu | Put any vehicle of the game next to you. |
-| **Repair Vehicle** | ▶️ Action | Repairs all damage. |
-| **Vehicle Godmode** | 🔘 Toggle | Your vehicle takes no damage. This setting is saved. |
-| **Vehicle Boost** | ▶️ Action | Pushes your vehicle forward. |
-
-### Vice Extras / Vehicle / Vehicle Spawner
-
-| Feature | Type | Description |
-|---|---|---|
-| **Warp Into Vehicle** | 🔘 Toggle | You sit in the new vehicle right away. |
-| **Delete Previous Vehicle** | 🔘 Toggle | Removes the last spawned vehicle when a new one comes. |
-| **Quick: Zorrusso** | ▶️ Action | Spawns the Zorrusso next to you. |
-| **Quick: Annihilator** | ▶️ Action | Spawns the Annihilator next to you. |
-| **Quick: Sanchez** | ▶️ Action | Spawns the Sanchez next to you. |
-| **Supercars** | 📂 Submenu | The fastest cars. |
-| **Sports** | 📂 Submenu | Sports gear, and sports cars in the spawner. |
-| **Muscle** | 📂 Submenu | American muscle cars. |
-| **SUVs & Offroad** | 📂 Submenu | Cars for rough ground. |
-| **Sedans & Compacts** | 📂 Submenu | Everyday cars. |
-| **Bikes & Cycles** | 📂 Submenu | Motorbikes and bicycles. |
-| **Helicopters & Planes** | 📂 Submenu | Everything that flies. |
-| **Boats** | 📂 Submenu | Boats and jet skis. Spawn them in the water. |
-| **Police & Service** | 📂 Submenu | Police cars with light bar and siren, also coast guard, army and taxis. |
-| **Emergency & Military** | 📂 Submenu | Fire brigade, ambulance, army and armoured vans. |
-| **Commercial & Utility** | 📂 Submenu | Trucks, vans and work vehicles. |
-| **Trains & Trailers** | 📂 Submenu | Train cars and trailers. Some may not drive or not appear. |
-
-### Vice Extras / World & Weather
-
-| Feature | Type | Description |
-|---|---|---|
-| **Next Weather (Engine Cycle)** | ▶️ Action | Goes on to the next weather of the game. |
-| **Freeze Weather** | 🔘 Toggle | The weather no longer changes. This setting is saved. |
-| **Set Clock Hour (0-23)** | 🔢 Value | Sets the hour of the day. *(range 0 to 23)* |
-| **Freeze Time** | 🔘 Toggle | The clock stands still. This setting is saved. |
-| **Weather** | ℹ️ Info | \\| The weather right now and the time of day. |
-| **Rain / Snow** | ℹ️ Info | How strong rain and snow are right now. |
 
 ## 👁️ Info & Display
 
@@ -895,98 +935,98 @@ Quick: Zorrusso · Quick: Annihilator · Quick: Sanchez
 </details>
 
 <details>
-<summary><b>Model Changer / Dogs</b> (43)</summary>
+<summary><b>Characters / Dogs</b> (43)</summary>
 
 Dog Boxer F 00 · Dog Boxer M 00 · Dog Boxerstray M 00 · Dog Bulldogfrench F 00 · Dog Bulldogfrench M 00 · Dog Bulldogfrenchstray M 00 · Dog Carolina M 00 · Dog Carolinastray F 00 · Dog Carolinastray M 00 · Dog Catahoulacur F 00 · Dog Catahoulacur M 00 · Dog Catahoulacurstray M 00 · Dog Chihuahua F 00 · Dog Chihuahua M 00 · Dog Chihuahuastray M 00 · Dog Collieborder F 00 · Dog Collieborder M 00 · Dog Collieborderstray M 00 · Dog Foxhoundamerican F 00 · Dog Foxhoundamerican M 00 · Dog Malinoisbelgian F 00 · Dog Malinoisbelgian M 00 · Dog Maltese F 00 · Dog Maltese M 00 · Dog Pinscherdoberman F 00 · Dog Pinscherdoberman M 00 · Dog Poodlestandard F 00 · Dog Poodlestandard M 00 · Dog Retrieverlabrador M 00 · Dog Retrieverlabradorstray F 00 · Dog Retrieverlabradorstray M 00 · Dog Rottweiler F 00 · Dog Rottweiler M 00 · Dog Rottweilerstray M 00 · Dog Shepherdaustralian M 00 · Dog Shepherdgerman F 00 · Dog Shepherdgerman M 00 · Dog Shepherdgermanstray M 00 · Dog Terrierbullpitamerican F 00 · Dog Terrierbullpitamerican M 00 · Dog Terrierbullpitamericanstray M 00 · Dog Terrieryorkshire F 00 · Dog Terrieryorkshire M 00
 
 </details>
 
 <details>
-<summary><b>Model Changer / Mammals</b> (55)</summary>
+<summary><b>Characters / Mammals</b> (55)</summary>
 
 Armadillo Ninebanded M 00 · Bat Brownbig M 00 · Bear Blackamerican M 00 · Bear Legendary M 00 · Bear Polar F 00 · Boar Legendary M 00 · Boar Wild M 00 · Bobcat Florida M 00 · Cat Feral M 00 · Cat Shorthairamerican M 00 · Cattle Holstein F 00 · Cattle Holstein M 00 · Cattle Runaway F 00 · Cattle Ufoabduction F 00 · Chimpanzee Western M 00 · Coyote Legendary M 00 · Coyote M 00 · Deer Agh F 00 · Deer Agh M 00 · Deer Aghlegendary M 00 · Deer Legendary M 00 · Deer Whitetailed F 00 · Deer Whitetailed M 00 · Dolphin Bottlenosecommon M 00 · Dolphin Shortbeakedcommon M 00 · Fox Gray M 00 · Fox Legendary M 00 · Fox Redamerican M 00 · Goat Alpine F 00 · Horse Generic M 00 · Macaque Rhesus M 00 · Manatee Florida M 00 · Manatee Formaldehyde M 00 · Monkey Capuchinwhiteheaded M 00 · Mouse House M 00 · Muskrat Roundtailed M 00 · Nutria M 00 · Opossum Virginia M 00 · Otter Riveramericannorth M 00 · Panther Black M 00 · Panther Florida M 00 · Panther Legendary M 00 · Pig Yorkshireamerican M 00 · Rabbit Cottontaileastern M 00 · Rabbit Marsh M 00 · Raccoon Northern M 00 · Rat Brown M 00 · Sheep Coastgulf F 00 · Skunk Spottedeastern M 00 · Squirrel Grayeastern M 00 · Tiger Bengal M 00 · Whale Humpback M 00 · Whale Orca M 00 · Whale Orca M 01 · Whale Sperm M 00
 
 </details>
 
 <details>
-<summary><b>Model Changer / Birds</b> (72)</summary>
+<summary><b>Characters / Birds</b> (72)</summary>
 
 Anhinga Anhinga M 00 · Caracara Crestednorthern M 00 · Cardinal Northern M 00 · Chickadee Carolina M 00 · Chicken Cubalaya F 00 · Chicken Cubalaya M 00 · Chicken Leghorn F 00 · Chicken Leghorn M 00 · Cockatoo Crestedyellow M 00 · Cormorant Doublecrested M 00 · Crane Whooping M 00 · Crow American M 00 · Dodo Generic F 00 · Dodo Generic F 01 · Dodo Generic F 02 · Duck Mottled M 00 · Duck Mutated M 00 · Duck Pekinamerican M 00 · Eagle Bald M 00 · Eagle Golden M 00 · Egret Great M 00 · Falcon Peregrineamerican M 00 · Finch Goldamerican M 00 · Finch House M 00 · Flamingo American M 00 · Frigatebird Magnificent M 00 · Gallinule Purpleamerican M 00 · Gannet Northern M 00 · Goose Canada M 00 · Gull Herringamerican M 00 · Gull Laughing M 00 · Gull Mutated M 00 · Hawk Shoulderedred M 00 · Hawk Tailedredeastern M 00 · Heron Bluegreat M 00 · Heron Tricolored M 00 · Ibis Glossy M 00 · Ibis Whiteamerican M 00 · Jay Blueflorida M 00 · Jay Scrubflorida M 00 · Killdeer Generic M 00 · Loon Common M 00 · Mockingbird Northern M 00 · Oriole Baltimore M 00 · Oriole Breastedspot M 00 · Oriole Orchard M 00 · Osprey Western M 00 · Owl Barnamerican M 00 · Owl Hornedgreateastern M 00 · Parakeet Monk M 00 · Parrot Amazonredcrowned M 00 · Parrot Macawblueyellow M 00 · Parrot Macawscarlet M 00 · Peafowl Indian M 00 · Pelican Browneastern M 00 · Pelican Mutated M 00 · Pelican Whiteamerican M 00 · Pigeon Rock M 00 · Robin American M 00 · Sanderling Generic M 00 · Sandpiper Spotted M 00 · Sparrow House M 00 · Spoonbill Roseate M 00 · Stork Wood M 00 · Swan Trumpeter M 00 · Tern Caspian M 00 · Turkey Wildflorida F 00 · Turkey Wildflorida M 00 · Vulture Black M 00 · Vulture Turkey M 00 · Woodpecker Cockadedred M 00 · Woodpecker Redbellied M 00
 
 </details>
 
 <details>
-<summary><b>Model Changer / Fish & sea</b> (56)</summary>
+<summary><b>Characters / Fish & sea</b> (56)</summary>
 
 Barracuda Great M 00 · Bass Largemouth M 00 · Bass Searock M 00 · Bass Striped M 00 · Bluegill Generic M 00 · Carp Koi M 00 · Catfish Channel M 00 · Chubsucker Lake M 00 · Cobia Generic M 00 · Crab Landcuban M 00 · Crab Secrearo M 00 · Crab Stoneflorida M 00 · Damselfish Yellowtail M 00 · Dolphinfish Common M 00 · Drum Black M 00 · Eel American M 00 · Eel Moraygreen M 00 · Eel Morayspotted M 00 · Fish Salt M 00 · Fish Sugar M 00 · Frankenfish Standard M 00 · Gar Florida M 00 · Grouper Black M 00 · Grouper Goliathatlantic M 00 · Grouper Tiger M 00 · Grunt Bluestriped M 00 · Herring Threadatlantic M 00 · Hogfish Generic M 00 · Jack Ambergreater M 00 · Jellyfish Manowar M 00 · Jellyfish Moon M 00 · Lionfish Red M 00 · Mackerel Spanishatlantic M 00 · Mermaid Formaldehyde F 00 · Parrotfish Stoplight M 00 · Permit Generic M 00 · Pickeral Redfin M 00 · Porgy Littlehead M 00 · Ray Eaglespotted M 00 · Ray Mantaoceanicgiant M 00 · Sailfish Atlantic M 00 · Shark Blacktip M 00 · Shark Bull M 00 · Shark Hammerheadgreat M 00 · Shark Nurse M 00 · Shark Tiger M 00 · Snapper Rednorthern M 00 · Snapper Yellowtail M 00 · Snook Common M 00 · Spadefish Atlantic M 00 · Stingray Atlantic M 00 · Sunfish Redbreast M 00 · Swordfish Atlanticnorth M 00 · Tarpon Atlantic M 00 · Tuna Bluefinatlantic M 00 · Tuna Yellowfin M 00
 
 </details>
 
 <details>
-<summary><b>Model Changer / Reptiles & amphibians</b> (35)</summary>
+<summary><b>Characters / Reptiles & amphibians</b> (35)</summary>
 
 Alligator American M 00 · Alligator American M 01 · Alligator American M 02 · Alligator Legendary M 00 · Alligator Twohead M 00 · Caiman Spectacled M 00 · Crocodile American M 00 · Crocodile American M 01 · Crocodile American M 02 · Crocodile Legendary M 00 · Crocodile Mutated M 00 · Fly Blow M 00 · Frog Bullamerican M 00 · Frog Bullcssmmghh M 00 · Frog Leopardsouthern M 00 · Frog Treegreenamerican M 00 · Iguana Green M 00 · Iguana Green M 01 · Iguana Green M 02 · Monitor Nile M 00 · Snake Coraleastern M 00 · Snake Corn M 00 · Snake Cottonmouthflorida M 00 · Snake Kingflorida M 00 · Snake Pythonburmese M 00 · Snake Pythoninfluencer M 00 · Snake Rattlediamondbackeastern M 00 · Toad Cane M 00 · Toad Southern M 00 · Tortoise Bedazzled M 00 · Tortoise Gopher M 00 · Turtle Boxflorida M 00 · Turtle Seagreen M 00 · Turtle Snappingflorida M 00 · Turtle Softshellflorida M 00
 
 </details>
 
 <details>
-<summary><b>Model Changer / Story characters 1/3</b> (100)</summary>
+<summary><b>Characters / Story characters 1/3</b> (100)</summary>
 
 Andres Deleon · Arlo Williams · Bailey Moore · Beau Carson · Benedict Halifax · Bianca Celestino · Big Mike · Boobie Driver · Boobie Ike · Bret Vogel · Brian Bradley · Brian Heder · Cal Sister · Camila Fuentes · Cecilia Richardson · Cellerica Cassie · Cellerica Jenna · Cellerica Lauren · Cellerica Megan · Cellerica Natalie · Cesar Navarro · Chart Bachelor · Chart Bestman · Chart Friend · Chester Fuller · Cisco Billysgang · Connie Gardner · Construction Boss · Cs Abel · Cs Alex · Cs Ali · Cs Alicia · Cs Andrea · Cs Andy · Cs Annabelle · Cs Arnica · Cs Artim · Cs Aussie · Cs Bailey · Cs Beefslap · Cs Beelzebub · Cs Bert · Cs Billy · Cs Bj · Cs Bledar · Cs Bones · Cs Briana · Cs Bud · Cs Burim · Cs Bush · Cs Cal · Cs Cameron · Cs Cass · Cs Castro · Cs Catfish · Cs Cerise · Cs Chester · Cs Chuck · Cs Courtney · Cs Cryptonut · Cs Cullen · Cs Danny · Cs Dardan · Cs Darianna · Cs Dave · Cs Debora · Cs Donnie · Cs Dook · Cs Dorean · Cs Douche · Cs Doug · Cs Drequan · Cs Dumpster · Cs Dunk · Cs Dwnply · Cs Elonzo · Cs Emelda · Cs Erjon · Cs Ernesto · Cs Fabi · Cs Facetat · Cs Felipe · Cs Felixtheten · Cs Firewitch · Cs Florencio · Cs Frank · Cs Freddie · Cs Gabriel · Cs Hammerlady · Cs Hank · Cs Hitman · Cs Homeowner · Cs Hotelwoman · Cs Iris · Cs Isabella · Cs Jacki · Cs Janet · Cs Janice · Cs Jasir · Cs Jaylah
 
 </details>
 
 <details>
-<summary><b>Model Changer / Story characters 2/3</b> (100)</summary>
+<summary><b>Characters / Story characters 2/3</b> (100)</summary>
 
 Cs Jeff · Cs Jeremy · Cs Jess · Cs Joey · Cs Jordan · Cs Kai · Cs Kamal · Cs Karim · Cs Kat · Cs Kd · Cs Kyle · Cs Lavaughn · Cs Levi · Cs Linda · Cs Luis · Cs Mandy · Cs Manuel · Cs Marcel · Cs Marco · Cs Mattia · Cs Mendez · Cs Merman · Cs Missy · Cs Mommy · Cs Monalisa · Cs Nicole · Cs Noah · Cs Percy · Cs Pianist · Cs Pooch · Cs Rafanavarro · Cs Raul · Cs Raymond · Cs Rhonda · Cs Rita · Cs Roscoe · Cs Rosebud · Cs Royce · Cs Runthagauntlet · Cs Sandy · Cs Santino · Cs Savon · Cs Selina · Cs Shane · Cs Shanese · Cs Skinny · Cs Sparky · Cs Stefanie · Cs Terro · Cs Theimmigrator · Cs Theo · Cs Thiago · Cs Tyler · Cs Valentina · Cs Vanessa · Cs Vicki · Cs Viper · Cs Vypertec · Cs Watchdealer · Cs Wax · Cs Wyman · Cs Yolanda · Cs Yvonne · Cs Zach · Cs Zeek · Dante Fresh · Dirtycop 01 · Dirtycop 02 · Dj Pretzel · Dj Sj Manager · Dj Tipdollaz · Donatello Assistant · Dr Bill · Dr Merle · Dr Ray Dangelo · Dylan Mac · Ej Billysgang · Erin Henshaw · Evelyn Andrews · Fabien Larouche · Farmcw F 00 · Farmcw M 00 · Farmtr M 00 · Farmtr M 01 · Floyd Martin · Francisco Delgado · Frankie Delight · Giorgio Gallo · Gustavo Herrera · Harvey Adams · Hollow Earther · Hotel Bartender · Hotel Playboy · Hotel Squatter · Hotel Widow · Jada Watts · Justin Tipman · Kat Baby · Kenny Brewster · Kent Andrews
 
 </details>
 
 <details>
-<summary><b>Model Changer / Story characters 3/3</b> (70)</summary>
+<summary><b>Characters / Story characters 3/3</b> (70)</summary>
 
 Kent Paul · Kenton Rees · Kevin Kueh · Kordell Grant · Lexy Campbell · Liz Jackson · Lorena Caminos · Lori Heder · Lucia Dad · Maleek Rivers · Mam Matthews · Mangrove Hunter · Mario The Dancer · Marv Carpenter · Maryam Ansari · Mia Caminos · Miscv F 00 · Misjv F 00 · Mister Mangrove · Mmghh M 00 · Moses Watkins · Nastydimez Baelux · Nastydimez Roxyrashad · Nate Bozer · Omar Dawoud · Papa Audacity · Party Exassist · Pete Galecki · Petra Navarro · Pilot Pete · Pilot Smuggler · Pisswasser Nein · Player Story000 00 · Player Story000 01 · Pricilla Pace · Raina Koleva · Randy Kozlov · Ricky Billysgang · Ricky Miller · Rmdppk F 00 · Rmdppk M 00 · Rob Car Salesman · Rocky Chavez · Rosella Gallo · Sam Billysgang · Sam The Bookie · Scarlet Sun · Shirley Baker · Skyml M 00 · Skymr M 00 · Statewide Attorney · Surcrd F 00 · Surcrd M 00 · Swamp Witch · Tal Bu · Tal Dj Bd · Tal Dj Sj · Tal Kb · Tal Sk · Tal Sr · Todd Bancroft · Tyrone Havenall · Tyrone Russo · Ufoara M 00 · Ufoara M 01 · Ufoara M 02 · Vinny Capsik · Wade Howard · Yago Jimenez · Yasmani Cabrera
 
 </details>
 
 <details>
-<summary><b>Model Changer / Street people</b> (47)</summary>
+<summary><b>Characters / Street people</b> (47)</summary>
 
 Clb Meet F 00 · Clb Meet M 00 · Clb Meet M 01 · Clb Party F 00 · Clb Party M 00 · Clb Party M 01 · Clb Party M 02 · Clb Tower F 00 · Clb Tower F 01 · Clb Tower F 02 · Clb Tower M 00 · Clb Tower M 01 · Clb Tower M 02 · Clb Tower M 03 · F X Aa Activewear Casual Mixed Low 00 · F X Aa Activewear Casual Mixed Mid 00 · F X Aa Activewear Sport Mixed Mid 00 · F X Aa Genpoppoorrural Mixed Mixed Low  · F X Aa Genpoppoorrural Mixed Mixed Low  · F X Aa Genpoppoorrural Mixed Mixed Low  · F X Aa Trailerpark Mixed Mixed Low 00 · F X Aa Urbanredneck Mixed Mixed Mid 00 · F X Aa Vagrant Mixed Mixed Low 00 · Int Plnsh F 00 · Int Plnsh M 00 · Int Plnsh M 01 · Int Plnsh M 02 · M M Fap 00 · M M Fap 01 · M M Fap 02 · M M Finalchapter 00 · M M Finalchapter Grd 00 · M M Finalchapter Ldr 00 · M M Koltandassoc 00 · M M Koltandassoc Grd 00 · M M Koltandassoc Ldr 00 · M X Aa Activewear Casual Mixed Low 00 · M X Aa Activewear Casual Mixed Mid 00 · M X Aa Activewear Sport Mixed Mid 00 · M X Aa Coastguardtacticallight 00 · M X Aa Emt 00 · M X Aa Ltf 00 · M X Aa Trailerpark Mixed Mixed Low 00 · M X Aa Urbanredneck Mixed Mixed Mid 00 · M X Aa Vagrant Mixed Mixed Low 00 · M X Aa Vicecityphony Mixed Mixed Mid 00 · M X Aa Vicecityphony Sports Mixed Mid 0
 
 </details>
 
 <details>
-<summary><b>Model Changer / Mission & event characters 1/5</b> (100)</summary>
+<summary><b>Characters / Mission & event characters 1/5</b> (100)</summary>
 
 Abcc F 00 · Abcc M 00 · Abufo F 00 · Allam F 00 · Allam M 00 · Armcr M 00 · Armcr M 01 · Atmcr F 00 · Atmcr M 00 · Atmfb F 00 · Atmfc F 00 · Atmff M 00 · Atmfn M 00 · Atmrb M 00 · Atss F 00 · Atss M 00 · Bansco F 00 · Bansco M 00 · Barbw F 00 · Barbw M 00 · Bchar F 00 · Bchar M 00 · Bdcr F 00 · Bdcr M 00 · Bdcs F 00 · Bdcw M 00 · Bdcw M 01 · Beinf F 00 · Beinf M 00 · Beu F 00 · Beu M 00 · Beuz F 00 · Beuz M 00 · Beuz M 01 · Bikbr F 00 · Bikbr F 01 · Bikbr M 00 · Bikbr M 01 · Bkglf F 00 · Bkglf M 00 · Bnkrg M 00 · Bnkrg M 01 · Boaty F 00 · Boaty M 00 · Bodis M 00 · Bowl F 00 · Bowl M 00 · Bprfd F 00 · Bprfd M 00 · Breed M 00 · Brenew F 00 · Brenew M 00 · Brjmp F 00 · Brjmp M 00 · Bshu M 00 · Bvgng M 00 · Bvgng M 01 · Cacoo M 00 · Cahld M 00 · Calss F 00 · Capan M 00 · Card F 00 · Card M 00 · Cbo Cbint F 00 · Cbo Cbint M 00 · Cbo Cbint M 01 · Ccart M 00 · Ccart M 01 · Ccart M 02 · Ccrash M 00 · Cflee F 00 · Cflee M 00 · Chop M 00 · Chop M 01 · Cigar F 00 · Cigar M 00 · Cjbit M 00 · Clubh F 00 · Clubh M 00 · Cmush F 00 · Cmush M 00 · Cnvst F 00 · Cnvst M 00 · Copsc F 00 · Copsc F 01 · Copsc F 02 · Copsc M 00 · Copsc M 01 · Copsc M 02 · Couch F 00 · Cpdwn F 00 · Cpdwn F 01 · Cpdwn M 00 · Cpdwn M 01 · Cpdwn M 02 · Cpris M 00 · Crmfl F 00 · Crsea M 00 · Crsea M 01 · Csagg F 00
 
 </details>
 
 <details>
-<summary><b>Model Changer / Mission & event characters 2/5</b> (100)</summary>
+<summary><b>Characters / Mission & event characters 2/5</b> (100)</summary>
 
 Csban M 00 · Csout F 00 · Csout M 00 · Cstun F 00 · Cstun M 00 · Ctfal F 00 · Ctpvr M 00 · Ctpvt F 00 · Ctpvt M 00 · Dcsha F 00 · Dcsha M 00 · Deal Cook F 00 · Deal Cook M 00 · Deal Cook M 01 · Deal Intr F 00 · Deal Intr M 00 · Dgthf M 00 · Dig Data F 00 · Discobc F 00 · Discobc M 00 · Discobds M 00 · Discobws M 00 · Discochh M 00 · Discodbj M 00 · Discodjs M 00 · Discofph F 00 · Discofph M 00 · Discohec M 00 · Discomdd M 00 · Discopa M 00 · Discosc M 00 · Discoscmg M 00 · Discoti F 00 · Discowc F 00 · Discowc M 00 · Discowdc F 00 · Discowdc M 00 · Discowmls F 00 · Discowmls M 00 · Dlr Miss F 00 · Dlr Miss M 00 · Dlsup M 00 · Dlsup M 01 · Drghs M 00 · Drghs M 01 · Drgkp M 00 · Driby M 00 · Driby M 01 · Drt Cnvy M 00 · Drt Final F 00 · Drt Final F 01 · Drt Final F 02 · Drt Final M 00 · Drt Final M 01 · Drt Final M 02 · Drt Final M 03 · Drt Mall F 00 · Drt Mall M 00 · Drt Prep M 00 · Drvai F 00 · Drvai M 00 · Drvai M 01 · Drvai M 02 · Drvai M 03 · Dstrc F 00 · Dstrc F 01 · Dstrc M 00 · Dstrc M 01 · Dstrc M 02 · Dtchdt M 00 · Dtchdt M 01 · Dtchdt M 02 · Dtchdt M 03 · Dtft F 00 · Dtft M 00 · Dtmel F 00 · Dtmel M 00 · Duist F 00 · Duist M 00 · Duit F 00 · Duit M 00 · Eco Finale F 00 · Eco Finale M 00 · Eco Frack F 00 · Eco Frack M 00 · Eco Frack M 01 · Eco Moint F 00 · Eco Moint M 00 · Eco Monk F 00 · Eco Monk M 00 · Eco Whale F 00 · Eco Whale F 01 · Eco Whale M 00 · Eco Whale M 01 · Eco Whale M 02 · Eco Whint M 00 · Ectsy M 00 · Eland M 00 · Elklt M 00 · Elklt M 01
 
 </details>
 
 <details>
-<summary><b>Model Changer / Mission & event characters 3/5</b> (100)</summary>
+<summary><b>Characters / Mission & event characters 3/5</b> (100)</summary>
 
 Emmob F 00 · Emvdl F 00 · Emvdl M 00 · Emvdl M 01 · Esctm F 00 · Esctm M 00 · Exotc M 00 · Fhtc M 00 · Flrob F 00 · Flrob M 00 · Flrob M 01 · Fmhe M 00 · Frwyc F 00 · Frwyc M 00 · Fshsk F 00 · Fshsk M 00 · Fshwh M 00 · Fshwh M 01 · Fshwh M 02 · Fwypr F 00 · Fwypr M 00 · Gange M 00 · Gange M 01 · Gange M 02 · Gange M 03 · Gangi F 00 · Gangi M 00 · Gangi M 01 · Gasfu F 00 · Gasfu M 00 · Gasme F 00 · Gasme F 01 · Gasme M 00 · Gasme M 01 · Gboat F 00 · Gboat M 00 · Geoca M 00 · Gloce F 00 · Gloce M 00 · Golfc M 00 · Goods F 00 · Goods M 00 · Grlab M 00 · Gscon M 00 · Gsshp F 00 · Gsshp M 00 · Gunnt M 00 · Gunrng M 00 · Gymarg M 00 · Ha M 00 · Haufw F 00 · Hhac F 00 · Hhac M 00 · Highc M 00 · Hitka M 00 · Hopam F 00 · Hopam M 00 · Hopam M 01 · Hopam M 02 · Hopoa M 00 · Hopoa M 01 · Hopoa M 02 · Hotel M 00 · Hotel M 01 · Htfsh M 00 · Imprt M 00 · Indwg F 00 · Indwg M 00 · Junky F 00 · Junky F 01 · Junky M 00 · Junky M 01 · Jwstsc F 00 · Kbos Colat F 00 · Kbos Colat M 00 · Kbos Plndate M 00 · Kbos Radr M 00 · Kdock M 00 · Keysstash F 00 · Keysstash M 00 · Kstsh F 00 · Kstsh F 01 · Kstsh M 00 · Kstsh M 01 · Lgtow F 00 · Lgtow M 00 · Mech Bdog F 00 · Mech Hoga M 00 · Mech Stol F 00 · Mech Stol M 00 · Milpa M 00 · Misdr M 00 · Mlm Dlvr1 F 00 · Mlm Dlvr2 F 00 · Mlm Dlvr3 F 00 · Mlm Dlvr3 M 00 · Mlm Initi F 00 · Mlm Initi M 00 · Mlm Ledr2 F 00 · Mlm Ledr2 M 00
 
 </details>
 
 <details>
-<summary><b>Model Changer / Mission & event characters 4/5</b> (100)</summary>
+<summary><b>Characters / Mission & event characters 4/5</b> (100)</summary>
 
 Mlm Ledr2 M 01 · Mlm Wrhs F 00 · Mlm Wrhs M 00 · Mom Flip F 00 · Mom Flip M 00 · Mom Msevn F 00 · Mom Msevn M 00 · Mom Msevn M 01 · Mombus F 00 · Mombus M 00 · Mstvl M 00 · Mugms F 00 · Mugms M 00 · Murder M 00 · Ndp M 00 · Nervc F 00 · Nervc M 00 · Nkdjn F 00 · Nttul M 00 · Nttul M 01 · Overp F 00 · Overp M 00 · Pag M 00 · Panch M 00 · Par Cfrwk F 00 · Par Cfrwk M 00 · Par Dtowk F 00 · Par Dtowk M 00 · Par Holpo F 00 · Par Holpo M 00 · Par Holpo M 01 · Par Keco M 00 · Par Tattoo F 00 · Pgift F 00 · Pgift M 00 · Pil Rd Bc M 00 · Pil Rd Bug M 00 · Pil Rd Bug M 01 · Pil Rd Sh M 00 · Pil Rd Sh M 01 · Pjewel F 00 · Polcc M 00 · Pracq F 00 · Pracq M 00 · Psmug F 00 · Psmug F 01 · Psmug M 00 · Psmug M 01 · Psmug M 02 · Psmug M 03 · Pulpho M 00 · Puzzepc M 00 · Puzzkkp F 00 · Puzzkkp M 00 · Puzzmba1 M 00 · Puzzmba2 M 00 · Puzzsdp F 00 · Puzzump4 M 00 · Pvcji F 00 · Pvcji M 00 · Pvcjt F 00 · Pvcjt M 00 · Qqclb F 00 · Qqclb M 00 · Qqgym F 00 · Qqint M 00 · Racec F 00 · Rager F 00 · Rager M 00 · Recrd F 00 · Recrd F 01 · Recrd M 00 · Recrd M 01 · Rncow M 00 · Rob Kill M 00 · Safeh M 00 · Sdliv F 00 · Sdliv M 00 · Sdliv M 01 · Secdd M 00 · Secdd M 01 · Secrearo F 00 · Secredim M 00 · Secreiic M 00 · Secrelm M 00 · Secresdr M 00 · Secrevbcs Chainsawman M 00 · Secrevbcs F 00 · Secrevbcs M 00 · Seed F 00 · Seed M 00 · Senvg M 00 · Senvg M 01 · Sepco F 00 · Sepco M 00 · Sexrb F 00 · Sexrb M 00 · Shexit F 00 · Show Airg M 00 · Show Trailer M 00
 
 </details>
 
 <details>
-<summary><b>Model Changer / Mission & event characters 5/5</b> (93)</summary>
+<summary><b>Characters / Mission & event characters 5/5</b> (93)</summary>
 
 Show Wans M 00 · Smglr Rp M 00 · Smgrb F 00 · Smgrb M 00 · Snach F 00 · Snach M 00 · Sraid F 00 · Sraid M 00 · Sraig F 00 · Sraig F 01 · Sraig M 00 · Srs Bybst F 00 · Srs Bybst M 00 · Srs Bybst M 01 · Srs Meet F 00 · Srs Meet M 00 · Srs Meet M 01 · Srs Ropes M 00 · Stahk M 00 · Stawc F 00 · Stawc M 00 · Stick F 00 · Stick M 00 · Stinf M 00 · Stlth M 00 · Stpnt F 00 · Stpnt M 00 · Stu Intro F 00 · Stu Intro M 00 · Stu Party F 00 · Stu Party M 00 · Stu Party M 01 · Stu Party M 02 · Stu Plane F 00 · Stu Plane M 00 · Stu Stadm F 00 · Stu Stadm F 01 · Stu Stadm M 00 · Stu Stadm M 01 · Stu Stn06 F 00 · Stu Stn06 M 00 · Stveh M 00 · Sunins F 00 · Sunins M 00 · Swevo M 00 · Targf M 00 · Targp M 00 · Taxi F 00 · Taxi M 00 · Tortr M 00 · Tortr M 01 · Tourp M 00 · Tower F 00 · Tower M 00 · Trapf M 00 · Trh Plane M 00 · Trh Plane M 01 · Tss M 00 · Tubed M 00 · Up Blfgdpr F 00 · Up Blfgdpr M 00 · Up Cldand M 00 · Up Gholcof M 00 · Up Gholrec M 00 · Up Gholrnt F 00 · Up Gholrnt M 00 · Up Hcguest F 00 · Up Hcguest M 00 · Up Hotpbph F 00 · Up Hotpbsl F 00 · Up Hotwdpl F 00 · Vinfl F 00 · Vnldr F 00 · Vnldr M 00 · Vnldr M 01 · Vnldr M 02 · Vrbow F 00 · Vrbow M 00 · Vrge F 00 · Vrge M 00 · Vrpo M 00 · Weedg F 00 · Weedg F 01 · Weedg M 00 · Weedg M 01 · Windw M 00 · Windw M 01 · Wpnex M 00 · Wpnex M 01 · Wpnex M 02 · Wrkvn F 00 · Wrkvn M 00 · Yards F 00
 
@@ -1078,4 +1118,4 @@ Other 1 · Other 2 · Other 3 · Other 4 · Other 5
 
 > In game, the menu shows mission names in the game's language (they are read from the game).
 
-> The vehicle spawner under **Vice Extras** contains the same vehicles as the one under **Vehicles**. The 15,105 objects are searchable in the game only by category and first letter.
+> The 15,105 objects are searchable in the game only by category and first letter.

@@ -14,14 +14,14 @@ How to get **GrandTheftMenu** onto your PS5 and how to use it.
 
 ## ✅ Requirements
 
-> 🧪 **PS5 on GTA VI 01.003.001?** Use the [pre-release v0.9.10](https://github.com/APOTHEKKER/GrandTheftMenu/releases/tag/v0.9.10) and its `…_1003…` files. It is not 100% stable yet and there is no guarantee that everything works. This guide is written for 01.002.001; the steps are the same.
+> **GTA VI 01.003.001** has experimental support. Use the files with `_1003` in their name. For **01.002.001**, choose the files without that suffix. Back up your save and play offline.
 
 | | |
 |---|---|
 | 🎮 **Console** | PS5 or PS5 Pro with a [jailbreak](#jailbreak-guides) — [Y2JB Autoloader](https://github.com/itsPLK/ps5-y2jb-autoloader) or [WebKit Autoloader](https://github.com/itsPLK/ps5-webkit-autoloader) |
 | 📦 **Payload loader** | **Payload Manager** for launching from a USB stick, or a running **ELF loader** on **port `9021`** for network loading (e.g. the one in etaHEN or `elfldr` from the ps5-payload-dev project) |
-| 💿 **Game** | **GTA VI, version 01.002.001**, title ID **`PPSA38500`** |
-| 💾 **USB / sender** | A **USB stick** with the payload, or a PC / phone with **PS5Upload** or another payload sender |
+| 💿 **Game** | **GTA VI 01.002.001** or **01.003.001** (experimental), title ID **`PPSA38500`** |
+| 💾 **USB / sender** | A Windows PC with **GTM Remote Loader**, another payload sender or a USB stick with the matching loader |
 | 🌐 **Network (network loading only)** | PS5 and sender on the same network. You find the PS5's IP address under *Settings → Network → Connection Status* |
 
 > ⚠️ Other game versions are **not** supported. The menu will not find what it needs and may fail to start or crash the game.
@@ -45,36 +45,40 @@ Choose a method supported by your PS5 firmware; check the project's requirements
 
 ## ⬇️ 1. Download
 
-Open **[Releases](https://github.com/APOTHEKKER/GrandTheftMenu/releases/latest)** and download **`GTM_v…_PS5.zip`** and unpack it, or get **`GTM_Loader.elf`** directly.
+⭐ **Recommended** · Download [GTM Remote Loader v1.1.0](https://github.com/APOTHEKKER/GrandTheftMenu/releases/download/v1.0.0/GTM-Remote-Loader_v1.1.0.exe) for Windows. This is the easiest way to get the matching files and send them to your PS5. You can skip the ZIP.
 
-<details>
-<summary>Which file do I need?</summary>
+| GTA VI | Remote Loader selection | Manual download |
+|---|---|---|
+| **01.003.001** | v1.0.0 · GTA 01.003.001 · Experimental | [PS5 ZIP for 01.003.001](https://github.com/APOTHEKKER/GrandTheftMenu/releases/download/v1.0.0/GTM_v1.0.0_PS5-01.003.001.zip) |
+| **01.002.001** | v1.0.0 · GTA 01.002.001 | [PS5 ZIP for 01.002.001](https://github.com/APOTHEKKER/GrandTheftMenu/releases/download/v1.0.0/GTM_v1.0.0_PS5.zip) |
 
-| File | When |
-|---|---|
-| **`GTM_Loader.elf`** | The normal case. Starts the menu on its own in story mode, without ViceTuner |
-| **`GTM+VT_Loader.elf`** | The same plus ViceTuner (frame generation, 120 Hz). This was `GTM_Loader.elf` up to v0.8.6 |
-| `GTM.elf` | The menu only. Send it only after story mode has loaded |
+Choose **one** file. Both loaders wait for story mode and then start the menu automatically.
 
-Only ever send **one** of these files.
-
-</details>
-
----
+| Launch time | 01.002.001 | 01.003.001 |
+|---|---|---|
+| Before starting GTA VI | `GTM_Loader.elf` | `GTM_1003_Loader.elf` |
+| Before starting GTA VI, with ViceTuner | `GTM+VT_Loader.elf` | `GTM+VT_1003_Loader.elf` |
+| After loading a story save, menu only | `GTM.elf` | `GTM_1003.elf` |
 
 ## 📤 2. Load it on the PS5
 
-### Option A: USB stick + Payload Manager
+### GTM Remote Loader on Windows
 
-1. Copy **`GTM_Loader.elf`** to a **USB stick** and plug it into your PS5.
-2. Start the **jailbreak** and open **Payload Manager**. GTA VI must **not** be running yet.
-3. Select **`GTM_Loader.elf`** on the USB stick in Payload Manager and launch it.
+1. Keep GTA VI closed. Start the PS5 ELF loader on port `9021` and connect the console and PC to the same network.
+2. Choose **PS5 → Search** and select your console, or enter its IP address and choose **Connect**.
+3. Select the matching release from the table above and choose **Download**.
+4. Choose **Inject** on the **GTM Loader** or **GTM + VT Loader** card. When you see **Loader waiting**, start GTA VI.
 
-### Option B: PS5Upload or another network loader
+**Install** stores the file in Payload Manager for later. If you choose it, launch the file from Payload Manager before starting GTA VI.
 
-1. Turn on the PS5 and start the **jailbreak** and the **ELF loader**.
-2. Stay on the **home screen**. GTA VI must **not** be running yet.
-3. Use **PS5Upload** or another payload sender to send `GTM_Loader.elf` to **`<your-PS5-IP>:9021`**.
+### USB stick and Payload Manager
+
+1. Extract the ZIP for your game version and copy one loader to a USB stick. No shared network is required.
+2. Plug the stick into the PS5. With GTA VI closed, open **Payload Manager** and launch the loader from the stick.
+
+### PS5Upload or another network sender
+
+With GTA VI closed and the ELF loader running, send your chosen loader to `<your-PS5-IP>:9021`. The examples use `GTM_Loader.elf` for 01.002.001. Substitute `GTM_1003_Loader.elf` for 01.003.001.
 
 <details>
 <summary>Example with netcat (Linux / macOS / WSL)</summary>
@@ -99,18 +103,6 @@ $s.Write($b, 0, $b.Length); $s.Close(); $c.Close()
 
 </details>
 
-### Option C: GTM Remote Loader (Windows)
-
-Download **`GTM-Remote-Loader_v1.1.0.exe`** from the [latest release](https://github.com/APOTHEKKER/GrandTheftMenu/releases/latest) and start it on a Windows PC in the same network as the PS5.
-
-1. Choose **PS5** and connect to your console.
-2. Pick the ELF files from a folder, or let the app download them from the release.
-3. Send `GTM_Loader.elf` to the ELF loader (port `9021`) with GTA VI **closed**, or store it in **Payload Manager** and launch it on the PS5.
-
-Before it sends a file, the app checks on the console whether it fits the state of the game.
-
----
-
 ## 🎮 3. Start the game
 
 1. Start **GTA VI**.
@@ -118,7 +110,7 @@ Before it sends a file, the app checks on the console whether it fits the state 
 3. About **2 seconds** after loading, the menu starts by itself.
 4. Open it with **L3 + R3 + L1 + R1** (press all four together).
 
-The menu also starts on its own every later time you start GTA VI, as long as the PS5 has not been restarted or put into rest mode. After that, just launch `GTM_Loader.elf` again through Payload Manager or send it over the network.
+After a restart or rest mode, launch the matching loader again through Remote Loader or Payload Manager.
 
 ---
 
@@ -143,7 +135,7 @@ The menu also starts on its own every later time you start GTA VI, as long as th
 - Features like *Give all weapons* or *Explode vehicle* have to be pressed **twice**.
 - Entries marked **(exp)** are experimental.
 - To replay a mission from *Missions*, select it **twice within 4 seconds**. Afterwards, *Restore replayed mission* brings back your old state.
-- The **soft swap (story)** of the Model Changer only takes effect after you load a save.
+- The **soft swap (story)** of Characters only takes effect after you load a save.
 
 <details>
 <summary>Buttons of special features</summary>
@@ -164,13 +156,13 @@ The menu also starts on its own every later time you start GTA VI, as long as th
 
 ## ⚙️ Settings & language
 
-- **Language:** in the menu under *Info & Display → Language*: **English**, **German** or **Chinese**. It changes at once, for every row, explanation and notification and for the PATCHES tab, and is remembered. The language files are on the PS5 in `/data/GTM/languages`; after adding one, choose *Refresh languages*. How to make your own: [Make your own language](../README.md#make-your-own-language).
+- **Language:** in the menu under *Info & Display → Language*: **English**, **German**, **Chinese** or **Turkish**. GTM remembers your choice. The language files are on the PS5 in `/data/GTM/languages`; after adding one, choose *Refresh languages*. How to make your own: [Make your own language](../README.md#make-your-own-language).
 - **Menu buttons:** *Info & Display → Change menu buttons*: press ✕, hold the new buttons together (2 to 4 of L1, R1, L2, R2, L3, R3, △, ◻, touchpad) and let go. ◯ alone cancels. *Default menu buttons* goes back to L3 + R3 + L1 + R1.
 - **Colours, FPS counter:** also under *Info & Display*.
 - **Display mode:** if the menu's colours look wrong (e.g. red and blue swapped), set *Display Mode* to **Auto**.
 - The menu saves its settings on the PS5 in **`/data/GTM`**.
 
-### ViceTuner (only with `GTM+VT_Loader.elf`)
+### ViceTuner (both +VT loaders)
 
 FPS, resolution, 120 Hz, frame generation, weather fix, FOV and ultrawide are set by **ViceTuner**:
 
@@ -188,9 +180,9 @@ Both always show the same values. ViceTuner saves to `/data/vicetuner/config.txt
 
 | Problem | Solution |
 |---|---|
-| The menu does not appear | Check the game version (**01.002.001**). Send the loader **before** starting the game. Wait until story mode has fully loaded |
+| The menu does not appear | [Match the loader to your game version](../README.md#manual-downloads). Start the loader before GTA VI and wait until story mode has fully loaded. |
 | *ALREADY RUNNING* / the menu does not come back after sending again | The menu is already running and cannot be loaded twice. Quit and restart GTA VI: the loader starts the menu again by itself |
-| The PATCHES tab shows no ViceTuner settings | ViceTuner does not answer (this can happen after rest mode). Close GTA VI and wait a moment, or send `GTM+VT_Loader.elf` again: the loader restarts ViceTuner |
+| The PATCHES tab shows no ViceTuner settings | ViceTuner may have stopped responding after rest mode. Close GTA VI and restart the matching `+VT` loader. |
 | Wrong colours | *Info & Display → Display Mode* to **Auto** |
 | A feature gets in the way | Holding D-pad ← for 1 second turns all mods off |
 | Crash | Restart the game. The logs `/data/GTM.log`, `/data/GTM/loader.log` and `/data/vicetuner/vicetuner.log` help with a bug report |

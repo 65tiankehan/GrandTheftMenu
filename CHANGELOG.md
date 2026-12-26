@@ -10,7 +10,27 @@ Every change to **GrandTheftMenu**, newest version first.
 
 **Legend:** ✨ New · 🔧 Changed · 🐛 Fixed · ⚠️ Known
 
-Since v0.8.0 every release contains one package for PS5 (`GTM_v…_PS5.zip`) and one for PC (`GTM_v…_PC-XBOX.zip`, with installer). Older entries marked 💻 PC are about the PC version.
+Stable releases since v0.8.0 include PS5 and PC/XBOX packages. Pre-releases may target just one platform or game version. [Check compatibility](README.md#game-versions) before downloading.
+
+---
+
+## 🏷️ v1.0.0 — 2026-12-27
+
+### 🎮💻 PS5 and PC
+
+- ✨ **Saved outfits** (Player): save the current look in 10 slots, load it again, undo or reset.
+- ✨ **Wardrobe** (PS5, Player > Appearance): every hair style, piece of clothing and ready outfit for Jason and Lucia, put on directly. The lists are read when you open the page or with *Read wardrobe*. New and experimental.
+- ✨ **Animations** (Player): browse the game's animation clips by category, keep favorites, play 77 paired animations, facial clips, dance scenarios and walk styles.
+- ✨ **Garage** (Vehicles): save cars in 10 banks of 10 slots, spawn them again and export a bank.
+- ✨ **Vehicle convoy** (Vehicles): up to 8 cars with drivers and passengers follow you, with speed, gap and catch-up settings.
+- 🔧 **Fight & steal in your area** was taken out of the menu for now: it did not work reliably and could crash the game.
+- **PPSA01547:** the PS5 menu and loaders now accept this title as well as PPSA38500. Untested on a console.
+- ✨ **Zombie mode** (World): unarmed zombies appear around you, up to 16. Some stagger up and rush you, some crawl, some go for other people. Five speeds and difficulties. They are created for the mode, removed when you switch it off, and it is not switched on again at the next start.
+- 🔧 **New menu layout:** *Player* is split into Movement, Protection and Appearance, *Vehicles* into Vehicle care, Vehicle protection and Driving. There is a new **Police** tab, and *Model Changer* is now called **Characters** and holds Possess. Doubled switches were merged (never wanted, low gravity, no collision, infinite ammo, clean player, clean vehicle). Saved settings and PC hotkeys carry over.
+- 🔧 PS5: the **Vice Extras** tab was removed. *Vehicle Godmode* is now under **Vehicles**, *Police Ignore Player* under **Police**, where *Wanted level* goes up to 6. Its *Next Weather* and *Vehicle Boost* were dropped; use the weather list, *Launch forward* or *Nitro*.
+- ⚠️ Saves are stored in `/data/GTM/slots` on PS5 and in `mods\GTM\slots` on PC. On PC the garage keeps the preset only for cars that GTM spawned; other cars are saved with their model. Walk style is set when you change it and is not refreshed by itself on PC and on 01.003.001.
+- Choose **Info & Display → Language → Türkçe** to use the Turkish menu. Thanks to [@yasinozmeen](https://github.com/yasinozmeen) for the Turkish translation in [#20](https://github.com/APOTHEKKER/GrandTheftMenu/issues/20). Untranslated PC-only entries use English.
+- GTM keeps your changes if you already have a custom `tr.lang`.
 
 ---
 

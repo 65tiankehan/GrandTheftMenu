@@ -2,7 +2,7 @@
 
 # 💻 GrandTheftMenu for PC
 
-The GrandTheftMenu mod menu on Windows, for the **Xbox Series build of GTA VI (1.0.2.1)** running under **LarpCity**, **VODKA**, **larp-amd**, **MiniXS**, **vodka-rdna**, **TEQUILA** or **Gimzzy LARP**. Earlier builds were tested in-game with LarpCity and VODKA. For v0.8.5 the installer has been checked against the six runner layouts. Gameplay on the four additional ports still needs verification.
+GrandTheftMenu for Windows uses the **Xbox Series build of GTA VI (1.0.2.1)**. The installer recognizes seven runner layouts. Earlier releases were tested in game with LarpCity and VODKA. Gameplay on the other runners still needs verification.
 
 [⬅️ Back to overview](../README.md) &nbsp;·&nbsp; [All features](FEATURES.md) &nbsp;·&nbsp; [Changelog](../CHANGELOG.md) &nbsp;·&nbsp; [Credits](../CREDITS.md)
 
@@ -11,7 +11,7 @@ The GrandTheftMenu mod menu on Windows, for the **Xbox Series build of GTA VI (1
 ---
 
 > [!IMPORTANT]
-> **There is no GTA VI PC release from Rockstar.** The PC version of GrandTheftMenu runs on the **Xbox Series executable (`game_scarlett_master.exe`, version 1.0.2.1)**, which these runners load on Windows. You need your own legal copy of the game.
+> Use your own copy of the Xbox Series executable (`game_scarlett_master.exe`, version 1.0.2.1) with a runner listed below.
 > **Story mode only. Stay offline.** Use it at your own risk and back up your save games first.
 
 ## ✅ Requirements
@@ -30,9 +30,22 @@ The GrandTheftMenu mod menu on Windows, for the **Xbox Series build of GTA VI (1
 
 ## ⚡ 1. Install or update
 
-1. Download **`GTM_v…_PC-XBOX.zip`** from the **[latest release](https://github.com/APOTHEKKER/GrandTheftMenu/releases/latest)** and unpack **all** of it into a folder.
+### ⭐ GTM Remote Loader · Recommended
+
+The easiest way to install GTM is to use [GTM Remote Loader v1.1.0](https://github.com/APOTHEKKER/GrandTheftMenu/releases/download/v1.0.0/GTM-Remote-Loader_v1.1.0.exe) for Windows. It downloads the PC package and checks its SHA-256 hashes.
+
+1. Close GTA VI and your runner. Open Remote Loader and choose **PC**.
+2. Use **Search automatically** or select **Choose folder** or **Runner .exe**.
+3. Choose **Install** or **Update / repair**. Existing settings stay in place unless you select **Discard existing settings**.
+4. Start your runner, load a story save and press **F5**.
+
+You can also remove GTM from the same app.
+
+### Manual installation with the ZIP
+
+1. Download the [PC/XBOX ZIP](https://github.com/APOTHEKKER/GrandTheftMenu/releases/download/v1.0.0/GTM_v1.0.0_PC-XBOX.zip) and extract the entire archive.
 2. Close the game and double-click **`GTM_PC_Installer.bat`**.
-3. Select your **runner folder**, its `bin` folder or its executable – for example the LarpCity folder (with `series-x.cmd` and `bin`), the larp-amd or Gimzzy folder (`bin\larp.exe`), the VODKA or vodka-rdna folder (`vodka.exe`) the MiniXS folder (`MiniXS.exe`) or the TEQUILA folder (`runner\bin\tequila.exe`). You can also drag the folder or executable onto the installer.
+3. Select your **runner folder**, its `bin` folder or its executable – for example the LarpCity folder (with `series-x.cmd` and `bin`), the larp-amd or Gimzzy folder (`bin\larp.exe`), the VODKA or vodka-rdna folder (`vodka.exe`), the MiniXS folder (`MiniXS.exe`) or the TEQUILA folder (`runner\bin\tequila.exe`). You can also drag the folder or executable onto the installer.
 
 The installer finds the layout itself: LarpCity, larp-amd and Gimzzy keep `mods` next to `bin`; VODKA, vodka-rdna and MiniXS keep it next to the executable; TEQUILA uses `runner\mods`. A fork with a different executable name works too when exactly one executable is in the folder (or in `bin`).
 
@@ -44,11 +57,6 @@ The installer then
 - restores everything if something goes wrong, and asks whether to keep a backup of replaced files under **`GTM-backups`** in the runner folder (Enter = no).
 
 Run it again for every update. **Only the installer file?** `GTM_PC_Installer.bat` also works without the ZIP: it downloads the newest package from this repository by itself.
-
-**Prefer an app?** `GTM-Remote-Loader_v1.1.0.exe` from the same release does the same with a window: it finds your runner and installs, repairs, updates or removes GTM. It keeps your menu settings unless you tick *Discard existing settings*. 
-
-> [!NOTE]
-> Windows may show *"Windows protected your PC"* for a downloaded `.bat` file. Click **More info → Run anyway**. The installer is a plain text file: open it in Notepad to see everything it does.
 
 <details>
 <summary>Install by hand</summary>
@@ -102,19 +110,21 @@ While the menu is open, GTM blocks the navigation keys so the game does not open
 
 ## ✨ What is included
 
-The PC version uses the **same menu, the same look and the same features** as the PS5 version: glass design, picture preview card, an explanation for every row.
+PC and PS5 share the glass interface, picture previews and row hints. The PC version adds keyboard shortcuts and uses the Xbox vehicle catalogue.
 
 | Category | On PC |
 |---|---|
 | 🧍 **Player** | ✅ God mode, invisible, super jump, no clip, teleport and more · 🧪 [superpowers](#superpowers) |
 | 🔫 **Weapons** | ✅ 111 weapons in 12 categories with picture preview, 31 loadouts |
 | 💰 **Money** | ✅ Bank money · ⚠️ cash in hand, see [known issues](#%EF%B8%8F-known-issues) |
-| 🚗 **Vehicles** | ✅ **Vehicle Spawner with 287 vehicles** (Xbox build list, with preview card), quick spawns, repair, actions · 🧪 handling editor |
+| 🚗 **Vehicles** | ✅ **324 vehicle models** with preview cards, quick spawns, repair and vehicle actions · 🧪 handling editor |
 | 🐾 **Model Changer** | ✅ 1,071 characters and animals, flying as a bird, animal attacks, diving, own camera distance |
 | 🛡️ **Bodyguards** | ✅ Up to 7 bodyguards with look and weapon of your choice; they defend you |
 | 🌴 **World** | ✅ Weather, time, traffic, wanted level, police on the map, visual effects |
 | 🏁 **Missions** | 🧪 Mission replay – **experimental on PC**, back up your save first |
-| 🔧 Patches · ⚡ ViceTuner · ⭐ Vice Extras | ❌ PS5 only (console patches, frame rate tools) |
+| 🔧 Patches · ⚡ ViceTuner | ❌ PS5 only (console patches, frame rate tools) |
+| 👕 Wardrobe | ❌ PS5 only |
+| 🆕 Saved outfits, animations, garage, convoy, zombie mode | 🧪 not tested in game · saves in `mods\GTM\slots` · the garage keeps the preset only for cars that GTM spawned · walk style is not refreshed by itself |
 | 👁️ Info & Display | Menu language and [hotkeys](#hotkeys) |
 
 ➡️ Every entry with its explanation: **[docs/FEATURES.md](FEATURES.md)** (the PS5 list; on PC the categories above apply).
@@ -162,9 +172,9 @@ The first time GTM starts, it creates **`mods\GTM\hotkeys.ini`** in your runner 
 ```ini
 enabled = 1
 F1 = Vehicles > Repair vehicle
-F2 = World > Clear wanted
-off F3 = Player > God mode
-Ctrl+Num1 = Player > Heal
+F2 = Police > Clear wanted
+off F3 = Player > Protection > God mode
+Ctrl+Num1 = Player > Protection > Heal
 ```
 
 Use the English menu names even when playing in another language. Separate each level with ` > ` including the spaces. To find the exact path, set a shortcut in the menu first and look at the saved line.
@@ -183,7 +193,7 @@ In this example, `F1` repairs your vehicle and `F2` clears your wanted level. Th
 | **Vehicle Spawner** | The first spawn can take a second or two: the menu waits for a moment when the game allows creating vehicles. |
 | **Mission replay, handling editor** | Not tested on PC yet. Back up your save games before you replay a mission. |
 | **Settings** | Settings are not saved yet (except language and hotkeys); every start begins with all mods off. |
-| **Language** | English and Chinese built in; own `.lang` files in `mods\GTM\languages`. |
+| **Language** | English, Chinese and Turkish built in. Add custom `.lang` files in `mods\GTM\languages`. |
 | **Other builds** | Only Xbox build **1.0.2.1**. On another build the menu does not switch on its features. |
 
 ---

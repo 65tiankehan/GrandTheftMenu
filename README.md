@@ -29,9 +29,9 @@ Match your **GTA VI game version** to the **GTM release** below. Both PS5 builds
 
 | Platform | GTA VI | Select in Remote Loader |
 |---|---|---|
-| PS5 / PS5 Pro | **01.003.001** | [v0.9.10][ps5-new] · 🧪 Pre-release |
-| PS5 / PS5 Pro | **01.002.001** | [v0.9.9][stable] · Stable |
-| PC/XBOX on Windows | **1.0.2.1** · Xbox Series build | [v0.9.9][stable] · Stable |
+| PS5 / PS5 Pro | **01.003.001** | [v1.0.0][ps5-new] · 🧪 Experimental |
+| PS5 / PS5 Pro | **01.002.001** | [v1.0.0][stable] · Stable |
+| PC/XBOX on Windows | **1.0.2.1** · Xbox Series build | [v1.0.0][stable] · Stable |
 
 > [!IMPORTANT]
 > **Offline story mode only.** Back up your save first. Support for **01.003.001** is experimental. Select that version explicitly in Remote Loader and use only PS5 files with `_1003` in their name.
@@ -73,6 +73,8 @@ GTM Host is included. The installer recognizes **seven runner layouts** across L
 | **Weapons** | Browse **111 weapons** in 12 categories, choose from 31 loadouts or change ammunition types. |
 | **Characters & bodyguards** | Choose from **1,071 characters and animals**, fly as a bird, call police backup or recruit up to seven bodyguards. |
 | **World & objects** | Change the time, weather, traffic and wanted level. Explore interiors, trigger visual effects and place over **15,000 objects**. |
+| **Saves & collections** | Keep 10 outfits and 100 garage cars. |
+| **Animations, convoy & zombies** | Play the animation clips of the game, drive with a convoy of up to 8 cars or start zombie mode. |
 | **Money & missions** | Edit cash, bank funds and stash balances or replay story missions. On **01.003.001**, unlock BuckMe before using **Bank +**. Mission replay is experimental on PC. |
 | **PS5 extras** | Use first person, freecam, gyro aim and hidden settings. The optional [ViceTuner](#vicetuner-on-ps5) loader adds frame generation, 120 Hz and other display options. |
 | **Interface** | Use the 4K menu with item previews, button hints, row descriptions and an FPS counter. Assign [keyboard shortcuts](docs/PC.md#hotkeys) on PC. |
@@ -85,9 +87,9 @@ Use these packages for a USB setup, a separate payload sender or a manual PC ins
 
 | Game | Download | What to start |
 |---|---|---|
-| PS5 · **01.003.001** | [PS5 ZIP · v0.9.10][zip-new] | `GTM_1003_Loader.elf` |
-| PS5 · **01.002.001** | [PS5 ZIP · v0.9.9][zip-ps5] | `GTM_Loader.elf` |
-| PC/XBOX · **1.0.2.1** | [Windows ZIP · v0.9.9][zip-pc] | Extract the entire ZIP and run `GTM_PC_Installer.bat`. |
+| PS5 · **01.003.001** | [PS5 ZIP · v1.0.0][zip-new] | `GTM_1003_Loader.elf` |
+| PS5 · **01.002.001** | [PS5 ZIP · v1.0.0][zip-ps5] | `GTM_Loader.elf` |
+| PC/XBOX · **1.0.2.1** | [Windows ZIP · v1.0.0][zip-pc] | Extract the entire ZIP and run `GTM_PC_Installer.bat`. |
 
 <details>
 <summary>Which PS5 file should I use?</summary>
@@ -126,10 +128,10 @@ Choose **Info & Display → Language**. GTM remembers your selection.
 
 | Platform | Built-in languages | Language folder |
 |---|---|---|
-| PS5 | English, Deutsch, 简体中文 | `/data/GTM/languages` |
-| PC/XBOX | English, 简体中文 | `mods\GTM\languages` |
+| PS5 | English, Deutsch, 简体中文, Türkçe | `/data/GTM/languages` |
+| PC/XBOX | English, 简体中文, Türkçe | `mods\GTM\languages` |
 
-**Türkçe** is available as a [community language pack from @yasinozmeen](https://github.com/APOTHEKKER/GrandTheftMenu/issues/20). Extract `tr.lang` into the language folder, choose **Refresh languages**, then select **Türkçe**. The pack was made for PS5 v0.9.10. PC-only entries use English where a translation is missing.
+**Türkçe** is built in on both platforms. Thanks to [@yasinozmeen](https://github.com/APOTHEKKER/GrandTheftMenu/issues/20) for the translation. PC-only entries without a translation use English.
 
 ### Make your own language
 
@@ -171,10 +173,10 @@ Launch the **GTM + VT Loader** for your game version. Enable frame generation **
 
 GrandTheftMenu is an unofficial fan project and is not affiliated with Rockstar Games, Take-Two Interactive or Sony Interactive Entertainment.
 
-[loader]: https://github.com/APOTHEKKER/GrandTheftMenu/releases/download/v0.9.9/GTM-Remote-Loader_v1.1.0.exe
-[stable]: https://github.com/APOTHEKKER/GrandTheftMenu/releases/tag/v0.9.9
-[ps5-new]: https://github.com/APOTHEKKER/GrandTheftMenu/releases/tag/v0.9.10
-[zip-new]: https://github.com/APOTHEKKER/GrandTheftMenu/releases/download/v0.9.10/GTM_v0.9.10_PS5-01.003.001.zip
-[zip-ps5]: https://github.com/APOTHEKKER/GrandTheftMenu/releases/download/v0.9.9/GTM_v0.9.9_PS5.zip
-[zip-pc]: https://github.com/APOTHEKKER/GrandTheftMenu/releases/download/v0.9.9/GTM_v0.9.9_PC-XBOX.zip
-[bat]: https://github.com/APOTHEKKER/GrandTheftMenu/releases/download/v0.9.9/GTM_PC_Installer.bat
+[loader]: https://github.com/APOTHEKKER/GrandTheftMenu/releases/download/v1.0.0/GTM-Remote-Loader_v1.1.0.exe
+[stable]: https://github.com/APOTHEKKER/GrandTheftMenu/releases/tag/v1.0.0
+[ps5-new]: https://github.com/APOTHEKKER/GrandTheftMenu/releases/tag/v1.0.0
+[zip-new]: https://github.com/APOTHEKKER/GrandTheftMenu/releases/download/v1.0.0/GTM_v1.0.0_PS5-01.003.001.zip
+[zip-ps5]: https://github.com/APOTHEKKER/GrandTheftMenu/releases/download/v1.0.0/GTM_v1.0.0_PS5.zip
+[zip-pc]: https://github.com/APOTHEKKER/GrandTheftMenu/releases/download/v1.0.0/GTM_v1.0.0_PC-XBOX.zip
+[bat]: https://github.com/APOTHEKKER/GrandTheftMenu/releases/download/v1.0.0/GTM_PC_Installer.bat

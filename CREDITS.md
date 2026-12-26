@@ -14,7 +14,7 @@ GrandTheftMenu would not exist without these projects and their developers. **Th
 
 | Project | By | What GrandTheftMenu uses |
 |---|---|---|
-| **[ViceTuner](https://github.com/HSgod/ViceTuner)** (ps5-fpsunlocker-gta6) | [HSgod](https://github.com/HSgod) | **Included** in `GTM_Loader.elf` (version 2.3.1): FPS unlock, 120 Hz, frame generation, VRR, FOV, ultrawide, weather fix. The menu talks to its web interface, which was slightly adapted for that; its L1 + R1 + D-pad shortcuts are switched off ([changes & source](vicetuner-patch/)). License: GPL-3.0 |
+| **[ViceTuner](https://github.com/HSgod/ViceTuner)** | [HSgod](https://github.com/HSgod) | Included in both `+VT` loaders (ViceTuner 2.4.2). Adds FPS unlock, 120 Hz, frame generation, VRR, FOV, ultrawide and weather controls. GTM adapts the web interface and disables the L1 + R1 + D-pad shortcuts. [Changes and source](vicetuner-patch/) · GPL-3.0 |
 | **[VI-Patch](https://github.com/ZiZc3/VI-Patch)** | [ZiZc3](https://github.com/ZiZc3) | Patch data of the groups under *Patches* (first person, freecam, gyro aim, hidden settings and more) |
 | **LeonidaLoader / LeonidaMenu** (v0.4b – v0.6) | the Leonida developers | The main reference for reverse engineering: story detection, mission replay, Model Changer & story swap, animal attack, giving weapons, money, teleport |
 
@@ -62,6 +62,10 @@ Databases we use as sources for the menu's data:
 | [rage.tools](https://rage.tools/) |
 
 ---
+
+## 🌍 Translation contributors
+
+- [@yasinozmeen](https://github.com/yasinozmeen) contributed the [Turkish menu translation](https://github.com/APOTHEKKER/GrandTheftMenu/issues/20).
 
 ## 🛠️ Tools
 
