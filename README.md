@@ -1,191 +1,180 @@
 <div align="center">
 
-[![Donate](https://img.shields.io/badge/Donate-PayPal-FFD700?style=for-the-badge&logo=paypal&logoColor=003087)](https://www.paypal.com/paypalme/MauriceKertscher)
+<a href="https://grandtheftmenu.com/"><img src="assets/logo.png" alt="GrandTheftMenu" width="300"></a>
 
+# Grand Theft Menu VI
 
-<a href="https://grandtheftmenu.com/">
-  <img src="assets/logo.png" alt="Visit the GrandTheftMenu website" width="360">
-</a>
+**GTA VI story mode menu for PS5 and Windows (PC/XBOX)**
 
-# Grand Theft Menu VI 
-        
-[![Visit the official GrandTheftMenu website](https://img.shields.io/badge/Visit%20the%20official%20website-E4167A?style=for-the-badge)](https://grandtheftmenu.com/)
+[![GTA VI on PS5 · 01.002.001 and 01.003.001](https://img.shields.io/badge/GTA%20VI%20%C2%B7%20PS5-01.002.001%20%2F%2001.003.001-7847c8?style=for-the-badge&logo=playstation&logoColor=white)](#game-versions)
+[![PC/XBOX · 1.0.2.1](https://img.shields.io/badge/PC%2FXBOX-1.0.2.1-107C10?style=for-the-badge)](docs/PC.md)
+[![Latest stable GTM release](https://img.shields.io/github/v/release/APOTHEKKER/GrandTheftMenu?style=for-the-badge&label=Stable&color=e4167a)](https://github.com/APOTHEKKER/GrandTheftMenu/releases/latest)
+[![Total downloads](https://img.shields.io/github/downloads/APOTHEKKER/GrandTheftMenu/total?style=for-the-badge&label=Downloads&color=238636)](https://github.com/APOTHEKKER/GrandTheftMenu/releases)
 
-### The mod menu for GTA VI on PS5 and PC – story mode only
+[![Official website](https://img.shields.io/badge/Official%20website-E4167A?style=for-the-badge)](https://grandtheftmenu.com/)
+[![Support via PayPal](https://img.shields.io/badge/Donate-PayPal-FFD700?style=for-the-badge&logo=paypal&logoColor=003087)](https://www.paypal.com/paypalme/MauriceKertscher)
 
-Player, weapons, vehicles, animals, missions, weather and more, right in the game with your controller.
-Native 4K interface, picture previews and optional **ViceTuner** for FPS, 120 Hz and frame generation.
-🧪 **Game version 01.003.001 (PS5):** a first [pre-release v0.9.10](https://github.com/APOTHEKKER/GrandTheftMenu/releases/tag/v0.9.10) is out. Not 100% stable yet, no guarantee that everything works; work goes on.
+## ⭐ [Download GTM Remote Loader v1.1.0 for Windows][loader]
 
-**New in v0.9.9** · New logo, Korean text in your own language files on PC and the Items tab fix on PS5.
+**Recommended** · The easiest way to install GTM on PS5 or PC/XBOX.<br>
+Choose your platform and game version. The app downloads the files for you.
 
-[![Latest version](https://img.shields.io/github/v/release/APOTHEKKER/GrandTheftMenu?style=for-the-badge&label=Version&color=e4167a)](https://github.com/APOTHEKKER/GrandTheftMenu/releases/latest)
-[![Downloads](https://img.shields.io/github/downloads/APOTHEKKER/GrandTheftMenu/total?style=for-the-badge&label=Downloads&color=2ea44f)](https://github.com/APOTHEKKER/GrandTheftMenu/releases)
-[![Platform](https://img.shields.io/badge/PS5-Jailbreak-003791?style=for-the-badge&logo=playstation&logoColor=white)](docs/INSTALLATION.md)
-[![PC](https://img.shields.io/badge/PC-6%20runner%20layouts-107c10?style=for-the-badge&logo=windows&logoColor=white)](docs/PC.md)
-[![Game version](https://img.shields.io/badge/GTA%20VI-01.002.001%20·%20PPSA38500-8957e5?style=for-the-badge)](docs/INSTALLATION.md#-requirements)
-[![Mode](https://img.shields.io/badge/Story%20mode-only-f39c12?style=for-the-badge)](#%EF%B8%8F-important)
-[![Languages](https://img.shields.io/badge/Languages-EN%20·%20DE%20·%20中文-0aa?style=for-the-badge)](#-languages)
-
-**[⬇️ Download now](https://github.com/APOTHEKKER/GrandTheftMenu/releases/latest)** &nbsp;·&nbsp;
-[Installation](docs/INSTALLATION.md) &nbsp;·&nbsp;
-[PC version](docs/PC.md) &nbsp;·&nbsp;
-[All features](docs/FEATURES.md) &nbsp;·&nbsp;
-[Changelog](CHANGELOG.md) &nbsp;·&nbsp;
-[Credits](CREDITS.md)
-
-<img src="assets/screenshot_en.png" alt="GrandTheftMenu in game" width="820">
+[Quick start](#quick-start) · [Manual downloads](#manual-downloads) · [Features](#features) · [Changelog](CHANGELOG.md) · [Languages](#languages) · [Help](#help-and-credits)
 
 </div>
 
----
+## Game versions
 
-## ⚠️ Important
+Match your **GTA VI game version** to the **GTM release** below. Both PS5 builds use title ID `PPSA38500`.
 
-> **Single player / story mode only.** Never use it online.
-> The menu only works with **GTA VI 01.002.001 (`PPSA38500`)** on PS5 and the **Xbox Series build 1.0.2.1** on PC. After a game update it needs a new menu version; for PS5 01.003.001 there is a [pre-release](https://github.com/APOTHEKKER/GrandTheftMenu/releases/tag/v0.9.10).
-> Use at your own risk. Back up your save games first.
+| Platform | GTA VI | Select in Remote Loader |
+|---|---|---|
+| PS5 / PS5 Pro | **01.003.001** | [v0.9.10][ps5-new] · 🧪 Pre-release |
+| PS5 / PS5 Pro | **01.002.001** | [v0.9.9][stable] · Stable |
+| PC/XBOX on Windows | **1.0.2.1** · Xbox Series build | [v0.9.9][stable] · Stable |
 
----
+> [!IMPORTANT]
+> **Offline story mode only.** Back up your save first. Support for **01.003.001** is experimental. Select that version explicitly in Remote Loader and use only PS5 files with `_1003` in their name.
 
-## ✨ Features
+## Quick start
 
-| | |
+Download [GTM Remote Loader][loader] on Windows. You can skip the ZIP files below.
+
+### PS5 / PS5 Pro
+
+1. Keep GTA VI closed. Your jailbroken PS5 and Windows PC need to be on the same network, with an ELF loader running on the PS5 on port `9021`.
+2. Choose **PS5 → Search** and select your console, or enter its IP address and choose **Connect**.
+3. Pick the [release for your game version](#game-versions) and select **Download**. On the **GTM Loader** card, choose **Inject** to start it now. For frame generation or 120 Hz, use **GTM + VT Loader** instead. Choose only one.
+4. Start GTA VI, load a story save and press **L3 + R3 + L1 + R1** together.
+
+On PS5, **Install** stores the file in Payload Manager for later. You still need to launch it on the console. For a USB setup without a shared network, see the [PS5 guide](docs/INSTALLATION.md).
+
+### PC/XBOX on Windows
+
+1. Close GTA VI and your runner. Choose **PC** in Remote Loader.
+2. Select **Search automatically**, **Choose folder** or **Runner .exe**, then choose **Install**. For an existing installation, use **Update / repair**.
+3. Start your runner, load a story save and press **F5** or **LS + RS + LB + RB**.
+
+GTM Host is included. The installer recognizes **seven runner layouts** across LarpCity, VODKA, larp-amd, Gimzzy LARP, MiniXS, vodka-rdna and TEQUILA. See the [PC guide](docs/PC.md) for requirements, manual setup and known issues.
+
+## Features
+
+<p align="center">
+  <img src="assets/screenshot_en.png" alt="GrandTheftMenu in GTA VI with the English menu open" width="820">
+  <br>
+  <a href="screenshots/">More in-game screenshots on PC</a>
+</p>
+
+| Category | What you can do |
 |---|---|
-| 🧍 **Player** | **Superpowers** (experimental): flight, telekinesis, heat vision, super speed, slow motion and more · god mode, invisible, fast run up to 300 %, super jump, shoulder swap, no clip, explosive bullets, teleport to the waypoint, named places, coordinates and 9 saved slots |
-| 🔫 **Weapons** | **111 weapons** in 12 categories with picture preview, 31 loadouts, carry every gun, infinite ammo, bullet types incl. **railgun** |
-| 🚗 **Vehicles** | Spawner with **325 vehicles** (cars, bikes, planes, boats, trains and trailers) and a preview card with price and stats, repair, tuning, handling editor |
-| 🐾 **Model Changer** | Play as any of **1,071 characters or animals**. As police: arrest people and call backup. As an animal: attack, leap and **fly** as a bird. **Own camera distance** for every model |
-| 🛡️ **Bodyguards** | Up to 7 bodyguards with the look and weapon of your choice. They **defend you** and fight along |
-| 💰 **Money** | Wallet, bank account and house stash, including opening the account and filling an empty wallet |
-| ✨ **Spawn Model** | Put people, animals, vehicles and **15,000+ objects** in front of you |
-| 🌴 **World** | Weather (14 types), time, traffic, wanted level, **police on the map** like in GTA V, **377 visual effects**, **open all interiors** and 565 interior teleports |
-| 🏁 **Missions** | Replay **111 story missions** – and restore your save state afterwards |
-| 🔧 **Patches** | First person, freecam, gyro aim, no depth of field, hidden settings, own **PATCHES** tab in the game's settings |
-| ⚡ **Optional ViceTuner** | FPS unlock, 120 Hz, frame generation, FOV, ultrawide – via web page and in the game menu |
-| 🎨 **Interface** | Native 4K, glass design, picture previews, an explanation for every row, button help, FPS counter, English, German & Chinese |
+| **Player** | Use god mode, invisibility, super jump and no clip. Teleport to a waypoint, enter coordinates or return to one of nine saved spots. |
+| **Superpowers** 🧪 | Combine flight, telekinesis, heat vision, super speed and slow motion. Enable powers under **Player**, close the menu and hold **L1 + R1** or **Q + E** for the wheel. |
+| **Vehicles** | Browse **325 PS5** or **324 PC/XBOX** vehicle models with preview cards. Spawn, repair and tune vehicles. The handling editor is experimental on PC. |
+| **Weapons** | Browse **111 weapons** in 12 categories, choose from 31 loadouts or change ammunition types. |
+| **Characters & bodyguards** | Choose from **1,071 characters and animals**, fly as a bird, call police backup or recruit up to seven bodyguards. |
+| **World & objects** | Change the time, weather, traffic and wanted level. Explore interiors, trigger visual effects and place over **15,000 objects**. |
+| **Money & missions** | Edit cash, bank funds and stash balances or replay story missions. On **01.003.001**, unlock BuckMe before using **Bank +**. Mission replay is experimental on PC. |
+| **PS5 extras** | Use first person, freecam, gyro aim and hidden settings. The optional [ViceTuner](#vicetuner-on-ps5) loader adds frame generation, 120 Hz and other display options. |
+| **Interface** | Use the 4K menu with item previews, button hints, row descriptions and an FPS counter. Assign [keyboard shortcuts](docs/PC.md#hotkeys) on PC. |
 
-➡️ **[Full list of all 18,848 menu entries](docs/FEATURES.md)**
+[Browse all menu entries](docs/FEATURES.md) · [See what changed](CHANGELOG.md)
 
----
+## Manual downloads
 
-## ⬇️ Download
+Use these packages for a USB setup, a separate payload sender or a manual PC installation. Pick **one** ZIP for your game version.
 
-Get the files from **[Releases](https://github.com/APOTHEKKER/GrandTheftMenu/releases/latest)**:
+| Game | Download | What to start |
+|---|---|---|
+| PS5 · **01.003.001** | [PS5 ZIP · v0.9.10][zip-new] | `GTM_1003_Loader.elf` |
+| PS5 · **01.002.001** | [PS5 ZIP · v0.9.9][zip-ps5] | `GTM_Loader.elf` |
+| PC/XBOX · **1.0.2.1** | [Windows ZIP · v0.9.9][zip-pc] | Extract the entire ZIP and run `GTM_PC_Installer.bat`. |
 
-| File | What for |
-|---|---|
-| 🎮 **`GTM_v0.9.9_PS5.zip`** ⭐ | **PS5.** `GTM_Loader.elf` (recommended), `GTM+VT_Loader.elf` (with ViceTuner), `GTM.elf` (menu only) and a short guide |
-| 💻 **`GTM_v0.9.9_PC-XBOX.zip`** ⭐ | **PC.** The menu, GTM Host and the installer for seven Windows runners – see [docs/PC.md](docs/PC.md) |
-| 🎮 `GTM_Loader.elf` · `GTM+VT_Loader.elf` · `GTM.elf` | The PS5 files on their own, ready to send |
-| 💻 `GTM_PC_Installer.bat` | The PC installer on its own: downloads the newest PC package by itself |
-| 🖥️ `GTM-Remote-Loader_v1.1.0.exe` | **Windows app for both:** sends the PS5 files to your console, or installs, updates and removes the PC menu (new) |
-| `SHA256SUMS.txt` | Checksums of all files |
+<details>
+<summary>Which PS5 file should I use?</summary>
 
----
+| When to launch | 01.002.001 | 01.003.001 |
+|---|---|---|
+| Before GTA VI · menu only | `GTM_Loader.elf` | `GTM_1003_Loader.elf` |
+| Before GTA VI · with ViceTuner | `GTM+VT_Loader.elf` | `GTM+VT_1003_Loader.elf` |
+| After loading a story save · one session | `GTM.elf` | `GTM_1003.elf` |
 
-## 🚀 Quick start
+For USB, copy one loader to a USB stick and launch it through **Payload Manager** before starting GTA VI. See the [PS5 installation guide](docs/INSTALLATION.md) for all methods.
 
-1. [Jailbreak your PS5](docs/INSTALLATION.md#jailbreak-guides) and open **Payload Manager**.
-2. Copy **`GTM_Loader.elf`** (with ViceTuner: **`GTM+VT_Loader.elf`**) to a **USB stick**, plug it into the PS5 and launch it through **Payload Manager** **before** you start GTA VI. Alternatively, send it with **PS5Upload** or another payload sender to a running **ELF loader** on port `9021`.
-3. Start GTA VI and load a story save – the menu starts by itself.
-4. Open the menu with **L3 + R3 + L1 + R1** (press all four together).
+</details>
 
-📖 Step-by-step guide: **[docs/INSTALLATION.md](docs/INSTALLATION.md)**
+The [standalone PC installer][bat] downloads the latest stable PC package. Each [release](https://github.com/APOTHEKKER/GrandTheftMenu/releases) also includes individual files and `SHA256SUMS.txt`.
 
----
+## Controls
 
-## 💻 PC version
+| Action | PlayStation | Xbox | Keyboard |
+|---|---|---|---|
+| Open or close | **L3 + R3 + L1 + R1** | **LS + RS + LB + RB** | **F5** |
+| Change category | L1 / R1 | LB / RB | Q / E |
+| Select a row | D-pad ↑ / ↓ | D-pad ↑ / ↓ | ↑ / ↓ |
+| Adjust a value | D-pad ← / → | D-pad ← / → | ← / → |
+| Confirm or toggle | ✕ | A | Enter |
+| Go back | ◯ | B | Esc / Backspace |
+| Change camera distance after a model change | Double-tap R3 | Double-tap RS | V |
 
-GrandTheftMenu also runs on Windows: the **Xbox Series build of GTA VI (1.0.2.1)** under **[LarpCity](https://github.com/larpcity/larp/releases)** and **Vodka**. The installer also recognizes **larp-amd**, **Gimzzy**, **MiniXS**, **vodka-rdna** and **TEQUILA**. Same menu, same look, same preview card, with keyboard or controller. **ScriptHook VI is no longer needed.**
+On PS5, press **D-pad →** on a feature to see its controls. Use **L2 / R2** to jump between letters in long lists. Hold **D-pad ←** for one second to turn all mods off.
 
-| | |
-|---|---|
-| ✅ **Runs under** | Xbox Series build **1.0.2.1** |
-| ⚡ **Install** | Unpack **`GTM_v0.9.9_PC-XBOX.zip`**, double-click **`GTM_PC_Installer.bat`** and select your runner folder or executable |
-| ⌨️ **Open the menu** | **`F5`** · `Q` / `E` category · arrows · `Enter` · `Esc` back |
-| 🎮 **Controller** | **L3 + R3 + L1 + R1** (Xbox: LS + RS + LB + RB) |
-| ⌨️ **[PC hotkeys](docs/PC.md#hotkeys)** | Select an action or toggle and press `Insert`, then a key. Manage bindings under **Info & Display → Hotkeys** or edit `mods\GTM\hotkeys.ini`. |
-| 🧍 **Included** | Player, Weapons, Money, Vehicles (spawner with 287 vehicles), Model Changer, Bodyguards, World, Missions (experimental) |
-| ❌ **PS5 only** | Patches, ViceTuner, Vice Extras |
+On PC, highlight an action or toggle and press **Insert**, then the key you want. Manage shortcuts under **Info & Display → Hotkeys** or edit `mods\GTM\hotkeys.ini`.
 
-Instead of the batch file you can also use the **GTM Remote Loader** app (`GTM-Remote-Loader_v1.1.0.exe` on the release).
+## Languages
 
-📖 Requirements, step-by-step install, controls and known issues: **[docs/PC.md](docs/PC.md)**
+Choose **Info & Display → Language**. GTM remembers your selection.
 
----
+| Platform | Built-in languages | Language folder |
+|---|---|---|
+| PS5 | English, Deutsch, 简体中文 | `/data/GTM/languages` |
+| PC/XBOX | English, 简体中文 | `mods\GTM\languages` |
 
-## 🎮 Controls
-
-| Button | Action |
-|---|---|
-| **L3 + R3 + L1 + R1** | Open / close the menu (changeable under *Info & Display → Change menu buttons*) |
-| **L1 / R1** | Change category |
-| **D-pad ↑ / ↓** | Select a row |
-| **✕** | Confirm / toggle / open |
-| **◯** | Back |
-| **D-pad ← / →** | Change a value (slider, choice) |
-| **D-pad →** on a feature | Shows the buttons of that feature |
-| **L2 / R2** | Next letter in long lists |
-| **R3 twice** | After a model change: change the camera distance |
-| **Hold D-pad ← for 1 s** | Turn all mods off at once |
-
----
-
-## 🌍 Languages
-
-The whole menu is available in **English**, **German** (PS5) and **Simplified Chinese**: every row, explanation and notification.
-Switch it in the menu under **Info & Display → Language**. It changes at once and is remembered.
+**Türkçe** is available as a [community language pack from @yasinozmeen](https://github.com/APOTHEKKER/GrandTheftMenu/issues/20). Extract `tr.lang` into the language folder, choose **Refresh languages**, then select **Türkçe**. The pack was made for PS5 v0.9.10. PC-only entries use English where a translation is missing.
 
 ### Make your own language
 
-Each language is one text file on the PS5 in **`/data/GTM/languages`**. When the menu starts, it puts `en.lang`, `de.lang` and `zh.lang` there as templates. On PC the folder is `mods\GTM\languages` with `en.lang` and `zh.lang`.
+<details>
+<summary>Create or edit a .lang file</summary>
 
-1. **Copy the template.** Download `/data/GTM/languages/en.lang` from the PS5 (FTP or PS5Upload) and save a copy under a short code, e.g. `fr.lang`, `es.lang` or `pl.lang`. The file name becomes the language's code: up to 31 characters, without `/`, `\` and `"`.
-2. **Set the name.** Change the first entry, `@name = English`, to the name shown in the menu, e.g. `@name = Français`.
-3. **Translate.** Every line is `English text = your text`. Change only the part **right of ` = `** and keep the spaces around the `=`.
+1. Copy `en.lang` from your platform’s language folder and give it a short name such as `fr.lang`.
+2. Set `@name` and translate only the text to the right of each ` = `. Lines starting with `?` are menu hints. Keep placeholders such as `%s`, `%d` and `%.1f` in order and preserve the `->` separator.
+
    ```ini
-   # Lines starting with # are comments
+   @name = Français
    Player = Joueur
    ?Player = Santé, capacités et déplacements de ton personnage.
    GTM -> ACTIVE (%s) = GTM -> ACTIF (%s)
    ```
-   - The left side must stay exactly the English text, otherwise the line is not found.
-   - Lines starting with `?` are the explanations shown at the bottom of the menu.
-   - Keep placeholders like `%s`, `%d`, `%.1f` in the same order, and the arrow `->`. If they don't match the English line, the menu uses the English text for that line.
-   - Leave a line out, or leave the right side empty, and it stays English. You can translate step by step.
-4. **Save as UTF-8** (max. 1 MB). The font covers Latin letters with accents (Western, Central and Eastern European, Turkish), Cyrillic and common symbols like `€ № – „ “`. For Chinese it has the characters used by the built-in translation; other characters and scripts (Greek, Arabic, Japanese, Korean …) show as `?`.
-5. **Copy it to the PS5** into `/data/GTM/languages`.
-6. **Load it.** In the menu open **Info & Display → Refresh languages** (the notification says how many languages were found), then pick yours under **Language** with D-pad ← / →. No restart needed. After you edit the file again, choose *Refresh languages* again.
 
-> [!TIP]
-> To change only a few words of English or German, edit `en.lang` or `de.lang` directly. An edited file is kept; untouched templates are updated with every menu version. Your own languages are never overwritten, so after an update compare them with the new `en.lang` for added lines (those show in English until you translate them).
+3. Save as **UTF-8** (up to 1 MiB) in the same folder. Select **Info & Display → Refresh languages** after each edit, then choose your language. No restart is needed.
 
----
+GTM keeps edited files. Missing entries use the built-in translation where available and otherwise fall back to English. PS5 supports accented Latin, Cyrillic and the Chinese characters in the included pack. On PC, GTM can also use installed Windows fonts for other scripts, including Korean.
 
-## 🌐 ViceTuner settings
+</details>
 
-With `GTM+VT_Loader.elf`, **[ViceTuner](https://github.com/HSgod/ps5-fpsunlocker-gta6)** runs alongside. You find its settings
+## ViceTuner on PS5
 
-- in a browser at **`http://<your-PS5-IP>:6160`**
-- and in the game under **Settings → PATCHES**. To get this tab, switch on *Unlock hidden settings* in the menu's *Patches* category. Both always show the same values.
-- Frame generation has two modes, **Smooth** (cleanest picture) and **Low latency** (least input lag). Switch frame generation on **before** you start GTA VI.
+Launch the **GTM + VT Loader** for your game version. Enable frame generation **before** starting GTA VI. Choose **Smooth** for image quality or **Low latency** for quicker response.
+
+- **Browser** · Open `http://<your-PS5-IP>:6160` on your network.
+- **In game** · Enable **Patches → Unlock hidden settings**, then open **Settings → PATCHES**.
+
+[ViceTuner by HSgod](https://github.com/HSgod/ViceTuner) · [GTM integration and source](vicetuner-patch/)
 
 ---
 
-## 📝 Changelog
+## Help and credits
 
-What changed in every version: **[CHANGELOG.md](CHANGELOG.md)**
+[PS5 guide](docs/INSTALLATION.md) · [PC guide](docs/PC.md) · [All releases](https://github.com/APOTHEKKER/GrandTheftMenu/releases) · [Credits](CREDITS.md)
 
-## ❤️ Credits
+[Report a problem](https://github.com/APOTHEKKER/GrandTheftMenu/issues) with your platform, GTA VI version, GTM release and the steps that reproduce it.
 
-GrandTheftMenu builds on the work of many people in the scene: **[CREDITS.md](CREDITS.md)**
+GrandTheftMenu is an unofficial fan project and is not affiliated with Rockstar Games, Take-Two Interactive or Sony Interactive Entertainment.
 
----
-
-<div align="center">
-
-**GrandTheftMenu** is a fan project and is not affiliated with Rockstar Games, Take-Two Interactive or Sony Interactive Entertainment.
-
-</div>
-
+[loader]: https://github.com/APOTHEKKER/GrandTheftMenu/releases/download/v0.9.9/GTM-Remote-Loader_v1.1.0.exe
+[stable]: https://github.com/APOTHEKKER/GrandTheftMenu/releases/tag/v0.9.9
+[ps5-new]: https://github.com/APOTHEKKER/GrandTheftMenu/releases/tag/v0.9.10
+[zip-new]: https://github.com/APOTHEKKER/GrandTheftMenu/releases/download/v0.9.10/GTM_v0.9.10_PS5-01.003.001.zip
+[zip-ps5]: https://github.com/APOTHEKKER/GrandTheftMenu/releases/download/v0.9.9/GTM_v0.9.9_PS5.zip
+[zip-pc]: https://github.com/APOTHEKKER/GrandTheftMenu/releases/download/v0.9.9/GTM_v0.9.9_PC-XBOX.zip
+[bat]: https://github.com/APOTHEKKER/GrandTheftMenu/releases/download/v0.9.9/GTM_PC_Installer.bat
