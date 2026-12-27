@@ -260,7 +260,7 @@ function TunerSpotlight() {
           {tx("Smoother Leonida,")} <span className="text-gradient">{tx("up to 120 Hz")}</span>
         </h3>
         <p className="sc-text">
-          <code className="site-code">GTM+VT_Loader.elf</code> {tx("starts")}{' '}
+          <code className="site-code">GTM+VT_1002_Loader.elf</code> {tx("starts")}{' '}
           <a href={VICETUNER_URL} target="_blank" rel="noreferrer noopener" className="site-link">ViceTuner</a> {tx("by HSgod alongside the menu. Set it in a browser at")} <code className="site-code">http://&lt;PS5-IP&gt;:{VICETUNER_PORT}</code> {tx("or right in the game, in its own")} <b>PATCHES</b> {tx("settings tab – both always show the same values. Frame generation comes in two modes:")} <b>Smooth</b> {tx("and")} <b>Low latency</b>.
         </p>
         <ul className="sc-list">

@@ -18,6 +18,8 @@ Stable releases since v0.8.0 include PS5 and PC/XBOX packages. Pre-releases may 
 
 ### 🎮💻 PS5 and PC
 
+- ✨ **GTM Remote Loader 1.2.0**: choose the game version, with a warning before sending on 01.002.001 or a mismatching file. Fixes 1.1.0 downloading the 01.002.001 files for a 01.003.001 game.
+- 🔧 The PS5 files for 01.002.001 now carry `_1002` in their name (`GTM_1002_Loader.elf`), like the `_1003` ones.
 - ✨ **Saved outfits** (Player): save the current look in 10 slots, load it again, undo or reset.
 - ✨ **Wardrobe** (PS5, Player > Appearance): every hair style, piece of clothing and ready outfit for Jason and Lucia, put on directly. The lists are read when you open the page or with *Read wardrobe*. New and experimental.
 - ✨ **Animations** (Player): browse the game's animation clips by category, keep favorites, play 77 paired animations, facial clips, dance scenarios and walk styles.

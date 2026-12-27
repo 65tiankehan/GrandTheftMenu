@@ -32,7 +32,7 @@ GrandTheftMenu for Windows uses the **Xbox Series build of GTA VI (1.0.2.1)**. T
 
 ### ⭐ GTM Remote Loader · Recommended
 
-The easiest way to install GTM is to use [GTM Remote Loader v1.1.0](https://github.com/APOTHEKKER/GrandTheftMenu/releases/download/v1.0.0/GTM-Remote-Loader_v1.1.0.exe) for Windows. It downloads the PC package and checks its SHA-256 hashes.
+The easiest way to install GTM is to use [GTM Remote Loader v1.2.0](https://github.com/APOTHEKKER/GrandTheftMenu/releases/download/v1.0.0/GTM-Remote-Loader_v1.2.0.exe) for Windows. It downloads the PC package and checks its SHA-256 hashes.
 
 1. Close GTA VI and your runner. Open Remote Loader and choose **PC**.
 2. Use **Search automatically** or select **Choose folder** or **Runner .exe**.

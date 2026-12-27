@@ -619,10 +619,10 @@ Complete list of every entry in **GrandTheftMenu** (as of **v1.0.0**).
 | **Uncensored** | 🔘 Toggle | Switches off the censorship of the game. |
 | **PS5 preset on PS5 Pro with PSSR** | 🔘 Toggle | PS5 Pro only: PS5 graphics with PSSR. |
 | **PS5 preset on PS5 Pro with TAA** | 🔘 Toggle | PS5 Pro only: PS5 graphics with TAA. |
-| **Unlock hidden settings** | 🔘 Toggle | Adds the tab PATCHES with all ViceTuner options to the settings of the game. Needs ViceTuner (`GTM+VT_Loader.elf`). |
+| **Unlock hidden settings** | 🔘 Toggle | Adds the tab PATCHES with all ViceTuner options to the settings of the game. Needs ViceTuner (`GTM+VT_1002_Loader.elf`). |
 | **FPS, resolution, 120 Hz, weather, FOV** | ℹ️ Info | Set them in the game: Settings, tab PATCHES (needs hidden settings on), or in a browser. |
 | **Browser** | ℹ️ Info | Address of ViceTuner: the IP of this PS5 and port 6160. |
-| **Instead of ViceTuner** | 📂 Submenu | Without ViceTuner (`GTM_Loader.elf`, `GTM.elf`): 60 FPS, 40 FPS, 1080p, 720p, weather fix, FOV, ultrawide 21:9 / 32:9, no vignette, no dark edges, no motion blur, no bloom. |
+| **Instead of ViceTuner** | 📂 Submenu | Without ViceTuner (the files without `+VT`): 60 FPS, 40 FPS, 1080p, 720p, weather fix, FOV, ultrawide 21:9 / 32:9, no vignette, no dark edges, no motion blur, no bloom. |
 
 ## 👁️ Info & Display
 

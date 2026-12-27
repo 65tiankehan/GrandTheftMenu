@@ -14,7 +14,7 @@
 [![Official website](https://img.shields.io/badge/Official%20website-E4167A?style=for-the-badge)](https://grandtheftmenu.com/)
 [![Support via PayPal](https://img.shields.io/badge/Donate-PayPal-FFD700?style=for-the-badge&logo=paypal&logoColor=003087)](https://www.paypal.com/paypalme/MauriceKertscher)
 
-## ⭐ [Download GTM Remote Loader v1.1.0 for Windows][loader]
+## ⭐ [Download GTM Remote Loader v1.2.0 for Windows][loader]
 
 **Recommended** · The easiest way to install GTM on PS5 or PC/XBOX.<br>
 Choose your platform and game version. The app downloads the files for you.
@@ -88,7 +88,7 @@ Use these packages for a USB setup, a separate payload sender or a manual PC ins
 | Game | Download | What to start |
 |---|---|---|
 | PS5 · **01.003.001** | [PS5 ZIP · v1.0.0][zip-new] | `GTM_1003_Loader.elf` |
-| PS5 · **01.002.001** | [PS5 ZIP · v1.0.0][zip-ps5] | `GTM_Loader.elf` |
+| PS5 · **01.002.001** | [PS5 ZIP · v1.0.0][zip-ps5] | `GTM_1002_Loader.elf` |
 | PC/XBOX · **1.0.2.1** | [Windows ZIP · v1.0.0][zip-pc] | Extract the entire ZIP and run `GTM_PC_Installer.bat`. |
 
 <details>
@@ -96,9 +96,9 @@ Use these packages for a USB setup, a separate payload sender or a manual PC ins
 
 | When to launch | 01.002.001 | 01.003.001 |
 |---|---|---|
-| Before GTA VI · menu only | `GTM_Loader.elf` | `GTM_1003_Loader.elf` |
-| Before GTA VI · with ViceTuner | `GTM+VT_Loader.elf` | `GTM+VT_1003_Loader.elf` |
-| After loading a story save · one session | `GTM.elf` | `GTM_1003.elf` |
+| Before GTA VI · menu only | `GTM_1002_Loader.elf` | `GTM_1003_Loader.elf` |
+| Before GTA VI · with ViceTuner | `GTM+VT_1002_Loader.elf` | `GTM+VT_1003_Loader.elf` |
+| After loading a story save · one session | `GTM_1002.elf` | `GTM_1003.elf` |
 
 For USB, copy one loader to a USB stick and launch it through **Payload Manager** before starting GTA VI. See the [PS5 installation guide](docs/INSTALLATION.md) for all methods.
 
@@ -173,7 +173,7 @@ Launch the **GTM + VT Loader** for your game version. Enable frame generation **
 
 GrandTheftMenu is an unofficial fan project and is not affiliated with Rockstar Games, Take-Two Interactive or Sony Interactive Entertainment.
 
-[loader]: https://github.com/APOTHEKKER/GrandTheftMenu/releases/download/v1.0.0/GTM-Remote-Loader_v1.1.0.exe
+[loader]: https://github.com/APOTHEKKER/GrandTheftMenu/releases/download/v1.0.0/GTM-Remote-Loader_v1.2.0.exe
 [stable]: https://github.com/APOTHEKKER/GrandTheftMenu/releases/tag/v1.0.0
 [ps5-new]: https://github.com/APOTHEKKER/GrandTheftMenu/releases/tag/v1.0.0
 [zip-new]: https://github.com/APOTHEKKER/GrandTheftMenu/releases/download/v1.0.0/GTM_v1.0.0_PS5-01.003.001.zip

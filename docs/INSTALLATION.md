@@ -45,7 +45,7 @@ Choose a method supported by your PS5 firmware; check the project's requirements
 
 ## ⬇️ 1. Download
 
-⭐ **Recommended** · Download [GTM Remote Loader v1.1.0](https://github.com/APOTHEKKER/GrandTheftMenu/releases/download/v1.0.0/GTM-Remote-Loader_v1.1.0.exe) for Windows. This is the easiest way to get the matching files and send them to your PS5. You can skip the ZIP.
+⭐ **Recommended** · Download [GTM Remote Loader v1.2.0](https://github.com/APOTHEKKER/GrandTheftMenu/releases/download/v1.0.0/GTM-Remote-Loader_v1.2.0.exe) for Windows. This is the easiest way to get the matching files and send them to your PS5. You can skip the ZIP.
 
 | GTA VI | Remote Loader selection | Manual download |
 |---|---|---|
@@ -56,9 +56,9 @@ Choose **one** file. Both loaders wait for story mode and then start the menu au
 
 | Launch time | 01.002.001 | 01.003.001 |
 |---|---|---|
-| Before starting GTA VI | `GTM_Loader.elf` | `GTM_1003_Loader.elf` |
-| Before starting GTA VI, with ViceTuner | `GTM+VT_Loader.elf` | `GTM+VT_1003_Loader.elf` |
-| After loading a story save, menu only | `GTM.elf` | `GTM_1003.elf` |
+| Before starting GTA VI | `GTM_1002_Loader.elf` | `GTM_1003_Loader.elf` |
+| Before starting GTA VI, with ViceTuner | `GTM+VT_1002_Loader.elf` | `GTM+VT_1003_Loader.elf` |
+| After loading a story save, menu only | `GTM_1002.elf` | `GTM_1003.elf` |
 
 ## 📤 2. Load it on the PS5
 
@@ -78,13 +78,13 @@ Choose **one** file. Both loaders wait for story mode and then start the menu au
 
 ### PS5Upload or another network sender
 
-With GTA VI closed and the ELF loader running, send your chosen loader to `<your-PS5-IP>:9021`. The examples use `GTM_Loader.elf` for 01.002.001. Substitute `GTM_1003_Loader.elf` for 01.003.001.
+With GTA VI closed and the ELF loader running, send your chosen loader to `<your-PS5-IP>:9021`. The examples use `GTM_1002_Loader.elf` for 01.002.001. Substitute `GTM_1003_Loader.elf` for 01.003.001.
 
 <details>
 <summary>Example with netcat (Linux / macOS / WSL)</summary>
 
 ```sh
-nc -q 1 192.168.178.50 9021 < GTM_Loader.elf
+nc -q 1 192.168.178.50 9021 < GTM_1002_Loader.elf
 ```
 
 Replace `192.168.178.50` with your PS5's IP.
@@ -97,7 +97,7 @@ Replace `192.168.178.50` with your PS5's IP.
 ```powershell
 $ip = "192.168.178.50"   # your PS5's IP
 $c = New-Object Net.Sockets.TcpClient($ip, 9021)
-$s = $c.GetStream(); $b = [IO.File]::ReadAllBytes("GTM_Loader.elf")
+$s = $c.GetStream(); $b = [IO.File]::ReadAllBytes("GTM_1002_Loader.elf")
 $s.Write($b, 0, $b.Length); $s.Close(); $c.Close()
 ```
 

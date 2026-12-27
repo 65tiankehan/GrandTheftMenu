@@ -35,20 +35,23 @@ const PS5_ZIP = { name: 'PS5 package', pattern: /^GTM_v[\d.]+_PS5\.zip$/i }
 const LOADER = { name: 'GTM Remote Loader', pattern: /^GTM-Remote-Loader_v[\d.]+\.exe$/i }
 const PS5_FILES = [
   {
-    name: 'GTM_Loader.elf',
+    name: 'GTM_1002_Loader.elf',
+    pattern: /^GTM(_1002)?_Loader\.elf$/,
     recommended: true,
     title: 'Loader + menu',
     text: 'The normal loader. Starts the menu on its own when you load a story save, without ViceTuner. The menu applies the most important patches itself.',
     points: ['Automatic startup', 'No ViceTuner needed', 'Important patches built in'],
   },
   {
-    name: 'GTM+VT_Loader.elf',
+    name: 'GTM+VT_1002_Loader.elf',
+    pattern: /^GTM\+VT(_1002)?_Loader\.elf$/,
     title: 'Loader + ViceTuner + menu',
     text: 'The same loader with ViceTuner included: frame generation, 120 Hz and the PATCHES tab. This was GTM_Loader.elf up to v0.8.6. Send only one of the two loaders.',
     points: ['Automatic startup', 'ViceTuner included', 'FPS, 120 Hz and frame generation'],
   },
   {
-    name: 'GTM.elf',
+    name: 'GTM_1002.elf',
+    pattern: /^GTM(_1002)?\.elf$/,
     title: 'Menu only',
     text: 'Just the menu, without ViceTuner. Send it once story mode has loaded – for when you run ViceTuner yourself or don’t want it.',
     points: ['Smallest setup', 'Send after story mode loaded', 'No FPS tools'],

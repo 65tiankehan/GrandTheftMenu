@@ -10,7 +10,7 @@ import { RELEASES_URL } from '../src/site/content/links.js'
 const release = RELEASES_FALLBACK.find(r => !r.prerelease)
 const assets = new Map()
 for (const asset of release?.assets || []) {
-  if (!/^(GTM(\+VT)?_Loader\.elf|GTM\.elf|GTM_PC_Installer\.bat|GTM-Remote-Loader_v[\d.]+\.exe|GTM_v[\d.]+_(PS5|PC-XBOX)\.zip)$/.test(asset.name)) continue
+  if (!/^(GTM(\+VT)?(_100[23])?_Loader\.elf|GTM(_100[23])?\.elf|GTM_PC_Installer\.bat|GTM-Remote-Loader_v[\d.]+\.exe|GTM_v[\d.]+_(PS5|PC-XBOX)\.zip)$/.test(asset.name)) continue
   if (!/^sha256:[a-f0-9]{64}$/.test(asset.digest)) continue
   if (asset.url !== `${RELEASES_URL}/download/${release.tag}/${encodeURIComponent(asset.name)}`) continue
   assets.set('downloads/' + asset.digest.slice(7) + '.bin', asset)
