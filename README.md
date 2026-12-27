@@ -14,7 +14,7 @@
 [![Official website](https://img.shields.io/badge/Official%20website-E4167A?style=for-the-badge)](https://grandtheftmenu.com/)
 [![Support via PayPal](https://img.shields.io/badge/Donate-PayPal-FFD700?style=for-the-badge&logo=paypal&logoColor=003087)](https://www.paypal.com/paypalme/MauriceKertscher)
 
-## ⭐ [Download GTM Remote Loader v1.2.0 for Windows][loader]
+## ⭐ [Download GTM Remote Loader v1.2.1 for Windows][loader]
 
 **Recommended** · The easiest way to install GTM on PS5 or PC/XBOX.<br>
 Choose your platform and game version. The app downloads the files for you.
@@ -25,16 +25,18 @@ Choose your platform and game version. The app downloads the files for you.
 
 ## Game versions
 
-Match your **GTA VI game version** to the **GTM release** below. Both PS5 builds use title ID `PPSA38500`.
+Match your **GTA VI game version** to the **GTM release** below. The PS5 loader recognizes `PPSA38500` and `PPSA01547`.
 
 | Platform | GTA VI | Select in Remote Loader |
 |---|---|---|
-| PS5 / PS5 Pro | **01.003.001** | [v1.0.0][ps5-new] · 🧪 Experimental |
-| PS5 / PS5 Pro | **01.002.001** | [v1.0.0][stable] · Stable |
-| PC/XBOX on Windows | **1.0.2.1** · Xbox Series build | [v1.0.0][stable] · Stable |
+| PS5 / PS5 Pro | **01.003.001** | [v1.0.1][stable] · 🧪 Experimental |
+| PS5 / PS5 Pro | **01.002.001** | [v1.0.1][stable] · Stable |
+| PC/XBOX on Windows | **1.0.2.1** · Xbox Series build | [v1.0.1][stable] · Stable |
 
 > [!IMPORTANT]
 > **Offline story mode only.** Back up your save first. Support for **01.003.001** is experimental. Select that version explicitly in Remote Loader and use only PS5 files with `_1003` in their name.
+>
+> **PS5 compatibility** · On firmware 14.40 with `PPSA01547`, the loader may find the game but fail to open the menu. Retail copies with execute-only game code on 14.42 remain unsupported. [Track issue #21](https://github.com/APOTHEKKER/GrandTheftMenu/issues/21).
 
 ## Quick start
 
@@ -87,9 +89,9 @@ Use these packages for a USB setup, a separate payload sender or a manual PC ins
 
 | Game | Download | What to start |
 |---|---|---|
-| PS5 · **01.003.001** | [PS5 ZIP · v1.0.0][zip-new] | `GTM_1003_Loader.elf` |
-| PS5 · **01.002.001** | [PS5 ZIP · v1.0.0][zip-ps5] | `GTM_1002_Loader.elf` |
-| PC/XBOX · **1.0.2.1** | [Windows ZIP · v1.0.0][zip-pc] | Extract the entire ZIP and run `GTM_PC_Installer.bat`. |
+| PS5 · **01.003.001** | [PS5 ZIP · v1.0.1][zip-new] | `GTM_1003_Loader.elf` |
+| PS5 · **01.002.001** | [PS5 ZIP · v1.0.1][zip-ps5] | `GTM_1002_Loader.elf` |
+| PC/XBOX · **1.0.2.1** | [Windows ZIP · v1.0.1][zip-pc] | Extract the entire ZIP and run `GTM_PC_Installer.bat`. |
 
 <details>
 <summary>Which PS5 file should I use?</summary>
@@ -173,10 +175,9 @@ Launch the **GTM + VT Loader** for your game version. Enable frame generation **
 
 GrandTheftMenu is an unofficial fan project and is not affiliated with Rockstar Games, Take-Two Interactive or Sony Interactive Entertainment.
 
-[loader]: https://github.com/APOTHEKKER/GrandTheftMenu/releases/download/v1.0.0/GTM-Remote-Loader_v1.2.0.exe
-[stable]: https://github.com/APOTHEKKER/GrandTheftMenu/releases/tag/v1.0.0
-[ps5-new]: https://github.com/APOTHEKKER/GrandTheftMenu/releases/tag/v1.0.0
-[zip-new]: https://github.com/APOTHEKKER/GrandTheftMenu/releases/download/v1.0.0/GTM_v1.0.0_PS5-01.003.001.zip
-[zip-ps5]: https://github.com/APOTHEKKER/GrandTheftMenu/releases/download/v1.0.0/GTM_v1.0.0_PS5.zip
-[zip-pc]: https://github.com/APOTHEKKER/GrandTheftMenu/releases/download/v1.0.0/GTM_v1.0.0_PC-XBOX.zip
-[bat]: https://github.com/APOTHEKKER/GrandTheftMenu/releases/download/v1.0.0/GTM_PC_Installer.bat
+[loader]: https://github.com/APOTHEKKER/GrandTheftMenu/releases/download/v1.0.1/GTM-Remote-Loader_v1.2.1.exe
+[stable]: https://github.com/APOTHEKKER/GrandTheftMenu/releases/latest
+[zip-new]: https://github.com/APOTHEKKER/GrandTheftMenu/releases/download/v1.0.1/GTM_v1.0.1_PS5-01.003.001.zip
+[zip-ps5]: https://github.com/APOTHEKKER/GrandTheftMenu/releases/download/v1.0.1/GTM_v1.0.1_PS5.zip
+[zip-pc]: https://github.com/APOTHEKKER/GrandTheftMenu/releases/download/v1.0.1/GTM_v1.0.1_PC-XBOX.zip
+[bat]: https://github.com/APOTHEKKER/GrandTheftMenu/releases/download/v1.0.1/GTM_PC_Installer.bat

@@ -14,16 +14,18 @@ How to get **GrandTheftMenu** onto your PS5 and how to use it.
 
 ## ✅ Requirements
 
-> **GTA VI 01.003.001** has experimental support. Use the files with `_1003` in their name. For **01.002.001**, choose the files without that suffix. Back up your save and play offline.
+> **GTA VI 01.003.001** has experimental support. Use the files with `_1003` in their name. For **01.002.001**, choose the files with `_1002`. Back up your save and play offline.
 
 | | |
 |---|---|
 | 🎮 **Console** | PS5 or PS5 Pro with a [jailbreak](#jailbreak-guides) — [Y2JB Autoloader](https://github.com/itsPLK/ps5-y2jb-autoloader) or [WebKit Autoloader](https://github.com/itsPLK/ps5-webkit-autoloader) |
 | 📦 **Payload loader** | **Payload Manager** for launching from a USB stick, or a running **ELF loader** on **port `9021`** for network loading (e.g. the one in etaHEN or `elfldr` from the ps5-payload-dev project) |
-| 💿 **Game** | **GTA VI 01.002.001** or **01.003.001** (experimental), title ID **`PPSA38500`** |
+| 💿 **Game** | **GTA VI 01.002.001** or **01.003.001** (experimental), title IDs `PPSA38500` and `PPSA01547` |
 | 💾 **USB / sender** | A Windows PC with **GTM Remote Loader**, another payload sender or a USB stick with the matching loader |
 | 🌐 **Network (network loading only)** | PS5 and sender on the same network. You find the PS5's IP address under *Settings → Network → Connection Status* |
 
+> **PS5 compatibility** · On firmware 14.40 with `PPSA01547`, the loader may find the game but fail to open the menu. Retail copies with execute-only game code on 14.42 remain unsupported. [Track issue #21](https://github.com/APOTHEKKER/GrandTheftMenu/issues/21).
+>
 > ⚠️ Other game versions are **not** supported. The menu will not find what it needs and may fail to start or crash the game.
 
 ---
@@ -45,12 +47,12 @@ Choose a method supported by your PS5 firmware; check the project's requirements
 
 ## ⬇️ 1. Download
 
-⭐ **Recommended** · Download [GTM Remote Loader v1.2.0](https://github.com/APOTHEKKER/GrandTheftMenu/releases/download/v1.0.0/GTM-Remote-Loader_v1.2.0.exe) for Windows. This is the easiest way to get the matching files and send them to your PS5. You can skip the ZIP.
+⭐ **Recommended** · Download [GTM Remote Loader v1.2.1][loader] for Windows. This is the easiest way to get the matching files and send them to your PS5. You can skip the ZIP.
 
 | GTA VI | Remote Loader selection | Manual download |
 |---|---|---|
-| **01.003.001** | v1.0.0 · GTA 01.003.001 · Experimental | [PS5 ZIP for 01.003.001](https://github.com/APOTHEKKER/GrandTheftMenu/releases/download/v1.0.0/GTM_v1.0.0_PS5-01.003.001.zip) |
-| **01.002.001** | v1.0.0 · GTA 01.002.001 | [PS5 ZIP for 01.002.001](https://github.com/APOTHEKKER/GrandTheftMenu/releases/download/v1.0.0/GTM_v1.0.0_PS5.zip) |
+| **01.003.001** | Latest stable GTM · GTA 01.003.001 · Experimental | [PS5 ZIP for 01.003.001][zip-new] |
+| **01.002.001** | Latest stable GTM · GTA 01.002.001 | [PS5 ZIP for 01.002.001][zip-ps5] |
 
 Choose **one** file. Both loaders wait for story mode and then start the menu automatically.
 
@@ -203,3 +205,7 @@ To delete the settings too, remove the folders **`/data/GTM`** and **`/data/vice
 [⬅️ Back to overview](../README.md)
 
 </div>
+
+[loader]: https://github.com/APOTHEKKER/GrandTheftMenu/releases/download/v1.0.1/GTM-Remote-Loader_v1.2.1.exe
+[zip-new]: https://github.com/APOTHEKKER/GrandTheftMenu/releases/download/v1.0.1/GTM_v1.0.1_PS5-01.003.001.zip
+[zip-ps5]: https://github.com/APOTHEKKER/GrandTheftMenu/releases/download/v1.0.1/GTM_v1.0.1_PS5.zip

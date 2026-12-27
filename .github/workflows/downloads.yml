@@ -1,0 +1,42 @@
+name: Update stable download links
+
+on:
+  release:
+    types: [published, released, edited, unpublished, deleted]
+  workflow_dispatch:
+  # Catch late asset uploads and releases created by another workflow.
+  schedule:
+    - cron: '27 5 * * *'
+
+permissions:
+  contents: write
+
+concurrency: stable-download-links
+
+jobs:
+  update:
+    if: github.repository == 'APOTHEKKER/GrandTheftMenu'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          sparse-checkout: |
+            .github
+            docs
+      - name: Check the latest stable release and refresh the guides
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh api "repos/$GITHUB_REPOSITORY/releases/latest" > "$RUNNER_TEMP/latest.json"
+          python3 .github/update_downloads.py "$RUNNER_TEMP/latest.json"
+      - name: Publish changed links
+        run: |
+          git add -- README.md docs/INSTALLATION.md docs/PC.md
+          if git diff --cached --quiet; then exit 0; fi
+          git diff --cached --check
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m 'Update downloads for the latest stable GTM release'
+          git push origin HEAD:main

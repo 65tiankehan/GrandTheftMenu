@@ -32,7 +32,7 @@ GrandTheftMenu for Windows uses the **Xbox Series build of GTA VI (1.0.2.1)**. T
 
 ### ⭐ GTM Remote Loader · Recommended
 
-The easiest way to install GTM is to use [GTM Remote Loader v1.2.0](https://github.com/APOTHEKKER/GrandTheftMenu/releases/download/v1.0.0/GTM-Remote-Loader_v1.2.0.exe) for Windows. It downloads the PC package and checks its SHA-256 hashes.
+The easiest way to install GTM is to use [GTM Remote Loader v1.2.1][loader] for Windows. It downloads the PC package and checks its SHA-256 hashes.
 
 1. Close GTA VI and your runner. Open Remote Loader and choose **PC**.
 2. Use **Search automatically** or select **Choose folder** or **Runner .exe**.
@@ -43,7 +43,7 @@ You can also remove GTM from the same app.
 
 ### Manual installation with the ZIP
 
-1. Download the [PC/XBOX ZIP](https://github.com/APOTHEKKER/GrandTheftMenu/releases/download/v1.0.0/GTM_v1.0.0_PC-XBOX.zip) and extract the entire archive.
+1. Download the [PC/XBOX ZIP][zip-pc] and extract the entire archive.
 2. Close the game and double-click **`GTM_PC_Installer.bat`**.
 3. Select your **runner folder**, its `bin` folder or its executable – for example the LarpCity folder (with `series-x.cmd` and `bin`), the larp-amd or Gimzzy folder (`bin\larp.exe`), the VODKA or vodka-rdna folder (`vodka.exe`), the MiniXS folder (`MiniXS.exe`) or the TEQUILA folder (`runner\bin\tequila.exe`). You can also drag the folder or executable onto the installer.
 
@@ -219,3 +219,6 @@ Delete `GTM_Host.dll` and the folder `GTM` from the runner's `mods` folder. File
 **GrandTheftMenu** is a fan project and is not affiliated with Rockstar Games, Take-Two Interactive, Microsoft, LarpCity or ScriptHook VI.
 
 </div>
+
+[loader]: https://github.com/APOTHEKKER/GrandTheftMenu/releases/download/v1.0.1/GTM-Remote-Loader_v1.2.1.exe
+[zip-pc]: https://github.com/APOTHEKKER/GrandTheftMenu/releases/download/v1.0.1/GTM_v1.0.1_PC-XBOX.zip

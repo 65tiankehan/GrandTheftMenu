@@ -14,6 +14,15 @@ Stable releases since v0.8.0 include PS5 and PC/XBOX packages. Pre-releases may 
 
 ---
 
+## 🏷️ v1.0.1 — 2026-12-27
+
+- 🐛 **PS5 startup** · Rebuilt the loaders and menu with a newer SDK to address startup crashes on firmware 14.23, 14.40 and 14.42.
+- 🔧 **GTM Remote Loader 1.2.1** · Updated the console check for newer PS5 firmware.
+- 🐛 **PS5 and PC/XBOX** · Refill ammo now restores reserve ammunition. Cancelling a teleport no longer leaves the character frozen.
+- ⚠️ **PS5 compatibility** · GTA VI 01.003.001 remains experimental. See [issue #21](https://github.com/APOTHEKKER/GrandTheftMenu/issues/21) for remaining issues on 14.40 and 14.42.
+
+---
+
 ## 🏷️ v1.0.0 — 2026-12-27
 
 ### 🎮💻 PS5 and PC
