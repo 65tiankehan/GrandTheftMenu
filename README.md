@@ -14,7 +14,7 @@
 [![Official website](https://img.shields.io/badge/Official%20website-E4167A?style=for-the-badge)](https://grandtheftmenu.com/)
 [![Support via PayPal](https://img.shields.io/badge/Donate-PayPal-FFD700?style=for-the-badge&logo=paypal&logoColor=003087)](https://www.paypal.com/paypalme/MauriceKertscher)
 
-## ⭐ [Download GTM Remote Loader v1.2.1 for Windows][loader]
+## ⭐ [Download GTM Remote Loader v1.2.2 for Windows][loader]
 
 **Recommended** · The easiest way to install GTM on PS5 or PC/XBOX.<br>
 Choose your platform and game version. The app downloads the files for you.
@@ -175,7 +175,7 @@ Launch the **GTM + VT Loader** for your game version. Enable frame generation **
 
 GrandTheftMenu is an unofficial fan project and is not affiliated with Rockstar Games, Take-Two Interactive or Sony Interactive Entertainment.
 
-[loader]: https://github.com/APOTHEKKER/GrandTheftMenu/releases/download/v1.0.1/GTM-Remote-Loader_v1.2.1.exe
+[loader]: https://github.com/APOTHEKKER/GrandTheftMenu/releases/download/v1.0.1/GTM-Remote-Loader_v1.2.2.exe
 [stable]: https://github.com/APOTHEKKER/GrandTheftMenu/releases/latest
 [zip-new]: https://github.com/APOTHEKKER/GrandTheftMenu/releases/download/v1.0.1/GTM_v1.0.1_PS5-01.003.001.zip
 [zip-ps5]: https://github.com/APOTHEKKER/GrandTheftMenu/releases/download/v1.0.1/GTM_v1.0.1_PS5.zip
