@@ -2,7 +2,7 @@
 
 # 💻 GrandTheftMenu for PC
 
-GrandTheftMenu for Windows uses the **Xbox Series build of GTA VI (1.0.2.1)**. The installer recognizes seven runner layouts. Earlier releases were tested in game with LarpCity and VODKA. Gameplay on the other runners still needs verification.
+GrandTheftMenu for Windows uses the **Xbox Series build of GTA VI (1.0.2.1)**. The installer recognizes eight runner layouts. Earlier releases were tested in game with LarpCity and VODKA. Gameplay on the other runners still needs verification.
 
 [⬅️ Back to overview](../README.md) &nbsp;·&nbsp; [All features](FEATURES.md) &nbsp;·&nbsp; [Changelog](../CHANGELOG.md) &nbsp;·&nbsp; [Credits](../CREDITS.md)
 
@@ -19,7 +19,7 @@ GrandTheftMenu for Windows uses the **Xbox Series build of GTA VI (1.0.2.1)**. T
 | | |
 |---|---|
 | 💿 **Game** | GTA VI **Xbox Series build 1.0.2.1** (`game_scarlett_master.exe`, build stamp `1794606036`) |
-| 🧩 **Runner** | **[LarpCity](https://github.com/larpcity/larp/releases)** (tested with v1.3.1-rc.4), **[larp-amd](https://github.com/iceboerg00/larp-amd)**, **[VODKA](https://github.com/skuza-oss/vodka)** (tested), **[vodka-rdna](https://github.com/VGLALALA/vodka-rdna)**, **[MiniXS](https://github.com/Androtim/MiniXS)**, **[TEQUILA](https://github.com/neon-agi/tequila)** or **Gimzzy LARP** |
+| 🧩 **Runner** | **[LarpCity](https://github.com/larpcity/larp/releases)** (tested with v1.3.1-rc.4), **[larp-amd](https://github.com/iceboerg00/larp-amd)**, **[VODKA](https://github.com/skuza-oss/vodka)** (tested), **[Vodka Continued](https://git.gtahub.st/ClemEsBot1/vodka-continued)** (keep its Native Renderer off), **[vodka-rdna](https://github.com/VGLALALA/vodka-rdna)**, **[MiniXS](https://github.com/Androtim/MiniXS)**, **[TEQUILA](https://github.com/neon-agi/tequila)** or **Gimzzy LARP** |
 | 🖥️ **System** | Windows 10 or 11, 64-bit, DirectX 12 |
 | 🕹️ **Input** | Keyboard, Xbox controller, DualSense or DualShock 4 |
 
@@ -47,7 +47,7 @@ You can also remove GTM from the same app.
 2. Close the game and double-click **`GTM_PC_Installer.bat`**.
 3. Select your **runner folder**, its `bin` folder or its executable – for example the LarpCity folder (with `series-x.cmd` and `bin`), the larp-amd or Gimzzy folder (`bin\larp.exe`), the VODKA or vodka-rdna folder (`vodka.exe`), the MiniXS folder (`MiniXS.exe`) or the TEQUILA folder (`runner\bin\tequila.exe`). You can also drag the folder or executable onto the installer.
 
-The installer finds the layout itself: LarpCity, larp-amd and Gimzzy keep `mods` next to `bin`; VODKA, vodka-rdna and MiniXS keep it next to the executable; TEQUILA uses `runner\mods`. A fork with a different executable name works too when exactly one executable is in the folder (or in `bin`).
+The installer finds the layout itself: LarpCity, larp-amd and Gimzzy keep `mods` next to `bin`; VODKA, Vodka Continued, vodka-rdna and MiniXS keep it next to the executable; TEQUILA uses `runner\mods`. A fork with a different executable name works too when exactly one executable is in the folder (or in `bin`).
 
 The installer then
 

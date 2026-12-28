@@ -57,7 +57,7 @@ On PS5, **Install** stores the file in Payload Manager for later. You still need
 2. Select **Search automatically**, **Choose folder** or **Runner .exe**, then choose **Install**. For an existing installation, use **Update / repair**.
 3. Start your runner, load a story save and press **F5** or **LS + RS + LB + RB**.
 
-GTM Host is included. The installer recognizes **seven runner layouts** across LarpCity, VODKA, larp-amd, Gimzzy LARP, MiniXS, vodka-rdna and TEQUILA. See the [PC guide](docs/PC.md) for requirements, manual setup and known issues.
+GTM Host is included. The installer recognizes **eight runner layouts** across LarpCity, VODKA, Vodka Continued, larp-amd, Gimzzy LARP, MiniXS, vodka-rdna and TEQUILA. See the [PC guide](docs/PC.md) for requirements, manual setup and known issues.
 
 ## Features
 

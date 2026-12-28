@@ -14,6 +14,15 @@ Stable releases since v0.8.0 include PS5 and PC/XBOX packages. Pre-releases may 
 
 ---
 
+## 🏷️ v1.0.2 — 2026-12-28
+
+- ✨ **PC/XBOX · Vodka Continued** · GTM Host and the installer recognize the runner. Keep its experimental Native Renderer off. ([#33](https://github.com/APOTHEKKER/GrandTheftMenu/issues/33))
+- 🐛 **PC/XBOX** · One known game crash while using superpowers is now caught by GTM.
+- ⚠️ **Known** · The game can still crash while using superpowers.
+- 🔧 **PS5** · No changes, the files are the same as in v1.0.1.
+
+---
+
 ## 🏷️ v1.0.1 — 2026-12-27
 
 - 🐛 **PS5 startup** · Rebuilt the loaders and menu with a newer SDK to address startup crashes on firmware 14.23, 14.40 and 14.42.

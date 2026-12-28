@@ -225,7 +225,7 @@ function Resolve-GtmRunner([string]$path) {
         $exe = $selected
     } else {
         Say '   Searching this folder and all subfolders for supported runner executables...' 'DarkGray'
-        $known = @('larp.exe','larp-amd.exe','Gimzzy.exe','GimzzyLarp.exe','vodka.exe','vodka-rdna.exe','MiniXS.exe','tequila.exe','victory-amd.exe')
+        $known = @('larp.exe','larp-amd.exe','Gimzzy.exe','GimzzyLarp.exe','vodka.exe','vodka-rdna.exe','MiniXS.exe','tequila.exe','vodka-continued.exe','victory-amd.exe')
         $candidates = @(Get-ChildItem -LiteralPath $selected.FullName -File -Filter '*.exe' -Recurse -ErrorAction SilentlyContinue)
         $matchesByName = @($candidates | Where-Object { $known -contains $_.Name })
         if ($matchesByName.Count -eq 1) { $exe = $matchesByName[0] }
@@ -248,7 +248,7 @@ function Select-Runner {
             try {
                 Add-Type -AssemblyName System.Windows.Forms
                 $dialog = New-Object System.Windows.Forms.FolderBrowserDialog
-                $dialog.Description = 'Select the folder of your runner (LarpCity, larp-amd, VODKA, vodka-rdna, MiniXS, TEQUILA or Gimzzy).'
+                $dialog.Description = 'Select the folder of your runner (LarpCity, larp-amd, VODKA, Vodka Continued, vodka-rdna, MiniXS, TEQUILA or Gimzzy).'
                 try {
                     if ($dialog.ShowDialog() -eq [System.Windows.Forms.DialogResult]::OK) { $folder = $dialog.SelectedPath }
                 } finally { $dialog.Dispose() }
