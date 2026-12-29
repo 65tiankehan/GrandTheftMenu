@@ -14,7 +14,7 @@ const MIN_MS = 60000
 const MAX_MS = 120000
 const RETRY_MS = 10000
 const SHOW_MS = 9000
-const PROMOS = ['release', 'police', 'star', 'updated', 'characters']
+const PROMOS = ['release', 'customize', 'police', 'sounds', 'star', 'versions', 'updated', 'characters']
 const NO_STAR = 'gtm-site-no-star-toast'
 
 function starMuted() {
@@ -101,6 +101,21 @@ export default function Toaster() {
       case 'release':
         return latest && {
           icon: 'sparkles', title: latest.tag + ' ' + tx('is out now!'), text: tx('For PC (XBOX) and PS5.'),
+          action: { label: tx('Get it here'), href: '#download' },
+        }
+      case 'customize':
+        return {
+          icon: 'sparkles', title: tx('Tune your car!'), text: tx('Paint, parts, neon and window tint.'),
+          action: { label: tx('Get it here'), href: '#download' },
+        }
+      case 'sounds':
+        return {
+          icon: 'zap', title: tx('Superpowers with sound'), text: tx('Heat vision, blasts and flight can now be heard.'),
+          action: { label: tx('Try it now'), href: '#superpowers' },
+        }
+      case 'versions':
+        return {
+          icon: 'playstation', title: tx('PS5 01.003.001 is supported'), text: tx('Pick your game version in the downloads.'),
           action: { label: tx('Get it here'), href: '#download' },
         }
       case 'police':

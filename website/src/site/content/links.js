@@ -16,7 +16,8 @@ export const DOCS = {
   vicetunerPatch: `${REPO_URL}/tree/main/vicetuner-patch`,
 }
 export const VICETUNER_URL = 'https://github.com/HSgod/ViceTuner'
-export const GAME = { version: '01.002.001', titleId: 'PPSA38500' }
+export const GAME = { versions: ['01.002.001', '01.003.001'], titleId: 'PPSA38500' }
+export const GAME_LABEL = GAME.versions.join(' / ')
 export const ELF_PORT = 9021
 export const VICETUNER_PORT = 6160
 export const MENU_BUTTONS = ['L3', 'R3', 'L1', 'R1']

@@ -3,7 +3,7 @@ import { useLocale } from '../Locale.jsx'
 // goes wrong -- the content of docs/INSTALLATION.md.
 import { useEffect, useRef, useState } from 'react'
 import { usePlatform } from '../Platform.jsx'
-import { PC, DOCS, ELF_PORT, GAME, VICETUNER_PORT } from '../content/links.js'
+import { PC, DOCS, ELF_PORT, VICETUNER_PORT } from '../content/links.js'
 import Section from '../ui/Section.jsx'
 import Reveal from '../ui/Reveal.jsx'
 import Md from '../ui/Md.jsx'
@@ -122,7 +122,7 @@ const ps5Steps = (tx, usb) => [
 const FAQ = [
   {
     q: 'The menu does not appear',
-    a: `Check the game version (**${GAME.version}**). Send the loader **before** starting the game, and wait until story mode has fully loaded.`,
+    a: 'Check the game version (**01.002.001** or **01.003.001**) and take the files for it. Send the loader **before** starting the game, and wait until story mode has fully loaded.',
   },
   {
     q: '“ALREADY RUNNING”, or the menu does not come back after sending again',

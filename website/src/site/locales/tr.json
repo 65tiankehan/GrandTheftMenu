@@ -473,7 +473,7 @@
   "The normal loader. Starts the menu on its own when you load a story save, without ViceTuner. The menu applies the most important patches itself.": "Normal loader. Hikaye kaydı yüklendiğinde menüyü ViceTuner olmadan kendiliğinden başlatır. Menü en önemli yamaları kendi uygular.",
   "No ViceTuner needed": "ViceTuner gerekmez",
   "Important patches built in": "Önemli yamalar dahil",
-  "The same loader with ViceTuner included: frame generation, 120 Hz and the PATCHES tab. This was GTM_Loader.elf up to v0.8.6. Send only one of the two loaders.": "Aynı loader ViceTuner ile: kare üretimi, 120 Hz ve PATCHES sekmesi. v0.8.6'ya kadar bu GTM_1002_Loader.elf idi. İki loader'dan yalnızca birini gönderin.",
+  "The same loader with ViceTuner included: frame generation, 120 Hz and the PATCHES tab. This was GTM_Loader.elf up to v0.8.6. Send only one of the two loaders.": "Aynı loader ViceTuner ile: kare üretimi, 120 Hz ve PATCHES sekmesi. v0.8.6'ya kadar bu GTM_Loader.elf idi. İki loader'dan yalnızca birini gönderin.",
   "All three ELF files and the quick start guide": "Üç ELF dosyası ve hızlı başlangıç kılavuzu",
   "Use GTM_1002_Loader.elf for automatic startup, or GTM+VT_1002_Loader.elf with ViceTuner.": "Otomatik başlangıç için GTM_1002_Loader.elf veya ViceTuner ile GTM+VT_1002_Loader.elf kullanın.",
   "Download GTM_1002_Loader.elf (or GTM+VT_1002_Loader.elf with ViceTuner) or extract them from the PS5 ZIP. For the menu-only file, follow the full guide.": "GTM_1002_Loader.elf (veya ViceTuner ile GTM+VT_1002_Loader.elf) indirin ya da PS5 ZIP'inden çıkarın. Yalnızca menü dosyası için tam kılavuzu izleyin.",
@@ -548,5 +548,14 @@
   "The Windows app finds your runner and installs, repairs, updates or removes the menu.": "Windows uygulaması runner’ını bulur; menüyü kurar, onarır, günceller veya kaldırır.",
   "The Windows app downloads the files and sends them to your PS5, or installs them in Payload Manager.": "Windows uygulaması dosyaları indirir, PS5’ine gönderir veya Payload Manager’a kurar.",
   "Or by hand:": "Ya da elle:",
-  "Your message becomes a public GitHub issue that everyone can read. Do not include personal details.": "Mesajın herkesin okuyabileceği herkese açık bir GitHub kaydı olur. Kişisel bilgi yazma."
+  "Your message becomes a public GitHub issue that everyone can read. Do not include personal details.": "Mesajın herkesin okuyabileceği herkese açık bir GitHub kaydı olur. Kişisel bilgi yazma.",
+  "Your game version": "Oyun sürümün",
+  ") · Take the files for your version. Game updates require a new menu version.": ") · Sürümüne ait dosyaları al. Oyun güncellemeleri yeni bir menü sürümü gerektirir.",
+  "Check the game version (**01.002.001** or **01.003.001**) and take the files for it. Send the loader **before** starting the game, and wait until story mode has fully loaded.": "Oyun sürümünü (**01.002.001** veya **01.003.001**) kontrol et ve ona ait dosyaları al. Loader’ı oyunu başlatmadan **önce** gönder ve hikâye modu tamamen yüklenene kadar bekle.",
+  "Tune your car!": "Aracını modifiye et!",
+  "Paint, parts, neon and window tint.": "Boya, parçalar, neon ve cam filmi.",
+  "Superpowers with sound": "Sesli süper güçler",
+  "Heat vision, blasts and flight can now be heard.": "Isı görüşü, patlamalar ve uçuş artık duyuluyor.",
+  "PS5 01.003.001 is supported": "PS5 01.003.001 destekleniyor",
+  "Pick your game version in the downloads.": "İndirmeler bölümünden sürümünü seç."
 }

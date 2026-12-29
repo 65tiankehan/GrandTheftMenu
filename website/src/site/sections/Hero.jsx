@@ -3,7 +3,7 @@ import { MenuDockSlot, useLiveMenu } from '../live/LiveMenu.jsx'
 import { PlatformSwitch, usePlatform } from '../Platform.jsx'
 import useReleases from '../lib/useReleases.js'
 import { STATS } from '../content/generated.js'
-import { GAME, PC, LATEST_URL } from '../content/links.js'
+import { GAME_LABEL, PC, LATEST_URL } from '../content/links.js'
 import { SiteIcon } from '../ui/icons.jsx'
 import './hero.css'
 
@@ -60,7 +60,7 @@ export default function Hero() {
 
           <PlatformSwitch />
           <p className="hero-build" aria-live="polite">
-            {pc ? <>{tx("Xbox Series build")} {PC.version} · {PC.runners}</> : <>GTA VI {GAME.version} {tx("· Jailbroken PS5 or PS5 Pro")}</>}
+            {pc ? <>{tx("Xbox Series build")} {PC.version} · {PC.runners}</> : <>GTA VI {GAME_LABEL} {tx("· Jailbroken PS5 or PS5 Pro")}</>}
           </p>
           <div className="hero-ctas">
             <a href="#download" className="btn btn-primary">

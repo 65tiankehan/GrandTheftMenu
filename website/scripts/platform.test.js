@@ -16,7 +16,7 @@ test('power wheel and menu share state, independent Gore and platform settings',
       send('select', { index })
       send('activate')
     }
-    assert.equal(rows('power_items').length, pc ? 24 : 21)
+    assert.equal(rows('power_items').length, pc ? 24 : 22)
     assert.equal(!!power('Extreme mass'), pc)
     if (pc) {
       assert.equal(power('Mass multiplier').val, 1000)
@@ -51,7 +51,7 @@ test('the preview wraps within the selected platform and resets on switch', () =
   assert.equal(buildModel(state).title, 'Info & Anzeige')
   state = reducer(state, { type: 'platform', lang: 'en', pc: true })
   assert.equal(buildModel(state).tabs.length, PC_ROOTS.length)
-  assert.equal(PC_ROOTS.length, 10)   // without Patches and Vice Extras
+  assert.equal(PC_ROOTS.length, 11)   // without Patches
   assert.equal(ROOTS.length, 12)
   state = reducer(state, { type: 'category', dir: -1 })
   assert.equal(buildModel(state).title, 'Info & Display')
@@ -91,11 +91,11 @@ test('current menu includes the police pages and the platform-specific controls'
       }
     }
     const model = rows('model_items')
-    assert.ok(model.some(row => row.raw.p === 'police_items'))
+    assert.ok(rows('police_tab_items').some(row => row.raw.p === 'police_items'))
     assert.ok(!model.some(row => /soft swap|^Mode$/i.test(row.label)))
-    assert.equal(model.some(row => row.label === 'Animal jump'), pc)
+    assert.ok(model.some(row => row.label === 'Animal jump'))
     assert.ok(!rows('police_items').some(row => row.label === 'Arrest button'))
-    assert.equal(rows('player_items').find(row => row.label === 'Jump height').max, 15)
+    assert.equal(rows('movement_items').find(row => row.label === 'Jump height').max, 15)
     assert.equal(rows('gtm_bodyguards_items').find(row => row.label === 'Count').max, 7)
     assert.ok(rows('gtm_bodyguards_items').find(row => row.label === 'Defend me').on)
     assert.equal(rows('veh_policeservice').length, 22)

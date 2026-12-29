@@ -468,7 +468,7 @@
   "The normal loader. Starts the menu on its own when you load a story save, without ViceTuner. The menu applies the most important patches itself.": "Le loader normal. Démarre le menu automatiquement au chargement d'une sauvegarde du mode histoire, sans ViceTuner. Le menu applique lui-même les correctifs les plus importants.",
   "No ViceTuner needed": "Pas besoin de ViceTuner",
   "Important patches built in": "Correctifs importants intégrés",
-  "The same loader with ViceTuner included: frame generation, 120 Hz and the PATCHES tab. This was GTM_Loader.elf up to v0.8.6. Send only one of the two loaders.": "Le même loader avec ViceTuner inclus : génération d'images, 120 Hz et l'onglet PATCHES. Jusqu'à v0.8.6, c'était GTM_1002_Loader.elf. N'envoie qu'un seul des deux loaders.",
+  "The same loader with ViceTuner included: frame generation, 120 Hz and the PATCHES tab. This was GTM_Loader.elf up to v0.8.6. Send only one of the two loaders.": "Le même loader avec ViceTuner inclus : génération d'images, 120 Hz et l'onglet PATCHES. Jusqu'à v0.8.6, c'était GTM_Loader.elf. N'envoie qu'un seul des deux loaders.",
   "All three ELF files and the quick start guide": "Les trois fichiers ELF et le guide de démarrage",
   "Use GTM_1002_Loader.elf for automatic startup, or GTM+VT_1002_Loader.elf with ViceTuner.": "Utilise GTM_1002_Loader.elf pour le démarrage automatique, ou GTM+VT_1002_Loader.elf avec ViceTuner.",
   "Download GTM_1002_Loader.elf (or GTM+VT_1002_Loader.elf with ViceTuner) or extract them from the PS5 ZIP. For the menu-only file, follow the full guide.": "Télécharge GTM_1002_Loader.elf (ou GTM+VT_1002_Loader.elf avec ViceTuner) ou extrais-les du ZIP PS5. Pour le fichier menu seul, suis le guide complet.",
@@ -543,5 +543,14 @@
   "The Windows app finds your runner and installs, repairs, updates or removes the menu.": "L’application Windows trouve ton runner et installe, répare, met à jour ou supprime le menu.",
   "The Windows app downloads the files and sends them to your PS5, or installs them in Payload Manager.": "L’application Windows télécharge les fichiers et les envoie à ta PS5, ou les installe dans Payload Manager.",
   "Or by hand:": "Ou à la main :",
-  "Your message becomes a public GitHub issue that everyone can read. Do not include personal details.": "Ton message devient un ticket GitHub public que tout le monde peut lire. N’y mets aucune donnée personnelle."
+  "Your message becomes a public GitHub issue that everyone can read. Do not include personal details.": "Ton message devient un ticket GitHub public que tout le monde peut lire. N’y mets aucune donnée personnelle.",
+  "Your game version": "La version de ton jeu",
+  ") · Take the files for your version. Game updates require a new menu version.": ") · Prends les fichiers de ta version. Les mises à jour du jeu demandent une nouvelle version du menu.",
+  "Check the game version (**01.002.001** or **01.003.001**) and take the files for it. Send the loader **before** starting the game, and wait until story mode has fully loaded.": "Vérifie la version du jeu (**01.002.001** ou **01.003.001**) et prends les fichiers correspondants. Envoie le loader **avant** de lancer le jeu et attends que le mode histoire soit entièrement chargé.",
+  "Tune your car!": "Tune ta voiture !",
+  "Paint, parts, neon and window tint.": "Peinture, pièces, néons et vitres teintées.",
+  "Superpowers with sound": "Des superpouvoirs avec du son",
+  "Heat vision, blasts and flight can now be heard.": "La vision thermique, les ondes de choc et le vol ont maintenant du son.",
+  "PS5 01.003.001 is supported": "PS5 01.003.001 est pris en charge",
+  "Pick your game version in the downloads.": "Choisis ta version dans les téléchargements."
 }

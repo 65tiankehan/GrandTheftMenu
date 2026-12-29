@@ -3,7 +3,7 @@ import { createPortal } from 'react-dom'
 import { useState } from 'react'
 import useReleases from '../lib/useReleases.js'
 import { PlatformSwitch, usePlatform } from '../Platform.jsx'
-import { DOCS, ELF_PORT, GAME, PC, RELEASES_URL } from '../content/links.js'
+import { DOCS, ELF_PORT, GAME, GAME_LABEL, PC, RELEASES_URL } from '../content/links.js'
 import Section from '../ui/Section.jsx'
 import Reveal from '../ui/Reveal.jsx'
 import LightningFrame from '../ui/LightningFrame.jsx'
@@ -31,7 +31,10 @@ const PC_FILES = [
   },
 ]
 
-const PS5_ZIP = { name: 'PS5 package', pattern: /^GTM_v[\d.]+_PS5\.zip$/i }
+const PS5_ZIPS = {
+  '01.002.001': { name: 'PS5 package', pattern: /^GTM_v[\d.]+_PS5\.zip$/i },
+  '01.003.001': { name: 'PS5 package 01.003.001', pattern: /^GTM_v[\d.]+_PS5-01\.003\.001\.zip$/i },
+}
 const LOADER = { name: 'GTM Remote Loader', pattern: /^GTM-Remote-Loader_v[\d.]+\.exe$/i }
 const PS5_FILES = [
   {
@@ -58,6 +61,12 @@ const PS5_FILES = [
   },
 ]
 
+// The same three files for 01.003.001.
+const PS5_FILES_1003 = PS5_FILES.map(file => {
+  const name = file.name.replace('1002', '1003')
+  return { ...file, name, pattern: new RegExp('^' + name.replace(/[+.]/g, '\\$&') + '$') }
+})
+
 const PC_REQUIREMENTS = [
   { icon: 'monitor', title: 'Windows 10 or 11', text: '64-bit with DirectX 12' },
   { icon: 'tag', title: 'GTA VI · Xbox Series ' + PC.version, text: 'Your own copy of game_scarlett_master.exe' },
@@ -69,7 +78,7 @@ const PS5_REQUIREMENTS = [
   { icon: 'playstation', title: 'PS5 or PS5 Pro', text: 'with a jailbreak' },
   { icon: 'cpu', title: 'USB · Payload Manager', text: 'Start directly on the PS5 from a USB drive. No shared network needed.' },
   { icon: 'terminal', title: 'Or via network', text: 'PS5 and sender on the same network · ELF loader on port', suffix: ' ' + ELF_PORT },
-  { icon: 'tag', title: `GTA VI ${GAME.version}`, text: 'title ID', suffix: ' ' + GAME.titleId },
+  { icon: 'tag', title: `GTA VI ${GAME_LABEL}`, text: 'title ID', suffix: ' ' + GAME.titleId },
 ]
 
 function matches(file, asset) {
@@ -123,13 +132,15 @@ export default function Download() {
   const { latest, releases, live, totalDownloads } = useReleases()
   const [showOld, setShowOld] = useState(false)
   const { pc, label } = usePlatform()
-  const files = pc ? PC_FILES : PS5_FILES
+  const [game, setGame] = useState(GAME.versions[0])
+  const files = pc ? PC_FILES : game === '01.003.001' ? PS5_FILES_1003 : PS5_FILES
+  const zipFile = PS5_ZIPS[game]
   const requirements = pc ? PC_REQUIREMENTS : PS5_REQUIREMENTS
   // a release can carry two loader versions: offer the higher one
   const asset = (file) => latest?.assets.filter(a => matches(file, a))
     .sort((a, b) => b.name.localeCompare(a.name, undefined, { numeric: true }))[0]
   const transfer = useDownload()
-  const zip = asset(PS5_ZIP)
+  const zip = asset(zipFile)
   const loader = asset(LOADER)
   const hashes = asset({ name: 'SHA256SUMS.txt' })
   const older = releases.filter((r) => r !== latest)
@@ -167,6 +178,14 @@ export default function Download() {
           <DownloadButton transfer={transfer} asset={loader} fallback={latest.url || RELEASES_URL} primary label={tx("Download Remote Loader")} />
         </article>
       )}
+      {!pc && (
+        <div className="dl-game">
+          <span>{tx('Your game version')}</span>
+          <div role="group" aria-label={tx('Your game version')} className="platform-switch">
+            {GAME.versions.map((v) => <button key={v} type="button" aria-pressed={game === v} onClick={() => setGame(v)}>GTA VI {v}</button>)}
+          </div>
+        </div>
+      )}
       <div className="dl-grid">
         {files.map((f, i) => <FileCard key={f.name} file={loader ? { ...f, recommended: false } : f} asset={asset(f)} release={latest} releases={releases} index={i} transfer={transfer} />)}
       </div>
@@ -175,7 +194,7 @@ export default function Download() {
         <article className="dl-bundle glass-card">
           <div>
             <h3>{zip?.name || 'PS5 ZIP'}</h3>
-            <p><Counter file={PS5_ZIP} asset={zip} releases={releases} /></p>
+            <p><Counter file={zipFile} asset={zip} releases={releases} /></p>
             <p>{tx("All three ELF files and the quick start guide")}{zip && ' · ' + formatBytes(zip.size)}</p>
           </div>
           <DownloadButton transfer={transfer} asset={zip} fallback={latest?.url || RELEASES_URL} label={tx("Download PS5 ZIP")} />
@@ -212,7 +231,7 @@ export default function Download() {
             {pc ? <>
               <li><b>{tx("Xbox Series")} {PC.version}</b> {tx("· Windows. Download the game and runner separately.")}</li>
               <li>{tx("English only. Mission replay and the handling editor are experimental. Settings reset on launch.")}</li>
-            </> : <li><b>GTA VI {GAME.version}</b> (<code className="site-code">{GAME.titleId}</code>{tx(") · Only this build is supported. Game updates require a new menu version.")}</li>}
+            </> : <li><b>GTA VI {GAME_LABEL}</b> (<code className="site-code">{GAME.titleId}</code>{tx(") · Take the files for your version. Game updates require a new menu version.")}</li>}
             <li>{tx("Use at your own risk.")} <b>{tx("Back up your save games first.")}</b></li>
           </ul>
         </Reveal>

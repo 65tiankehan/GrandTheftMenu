@@ -547,5 +547,14 @@
   "The Windows app finds your runner and installs, repairs, updates or removes the menu.": "Die Windows-App findet deinen Runner und installiert, repariert, aktualisiert oder entfernt das Menü.",
   "The Windows app downloads the files and sends them to your PS5, or installs them in Payload Manager.": "Die Windows-App lädt die Dateien herunter und sendet sie an deine PS5 oder installiert sie im Payload Manager.",
   "Or by hand:": "Oder von Hand:",
-  "Your message becomes a public GitHub issue that everyone can read. Do not include personal details.": "Deine Nachricht wird zu einem öffentlichen GitHub-Issue, das alle lesen können. Schreib keine persönlichen Daten hinein."
+  "Your message becomes a public GitHub issue that everyone can read. Do not include personal details.": "Deine Nachricht wird zu einem öffentlichen GitHub-Issue, das alle lesen können. Schreib keine persönlichen Daten hinein.",
+  "Your game version": "Deine Spielversion",
+  ") · Take the files for your version. Game updates require a new menu version.": ") · Nimm die Dateien für deine Version. Spiel-Updates brauchen eine neue Menü-Version.",
+  "Check the game version (**01.002.001** or **01.003.001**) and take the files for it. Send the loader **before** starting the game, and wait until story mode has fully loaded.": "Prüfe die Spielversion (**01.002.001** oder **01.003.001**) und nimm die passenden Dateien. Sende den Loader **vor** dem Spielstart und warte, bis der Story-Modus vollständig geladen ist.",
+  "Tune your car!": "Tune dein Auto!",
+  "Paint, parts, neon and window tint.": "Lack, Teile, Neon und Tönung.",
+  "Superpowers with sound": "Superkräfte mit Sound",
+  "Heat vision, blasts and flight can now be heard.": "Hitzeblick, Druckwellen und Flug sind jetzt hörbar.",
+  "PS5 01.003.001 is supported": "PS5 01.003.001 wird unterstützt",
+  "Pick your game version in the downloads.": "Wähle bei den Downloads deine Spielversion."
 }

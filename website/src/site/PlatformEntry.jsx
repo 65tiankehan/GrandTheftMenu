@@ -10,7 +10,7 @@ import './platform-entry.css'
 const assets = import.meta.env.BASE_URL + 'ui/'
 const choices = [
   { id: 'ps5', icon: 'playstation', name: 'PS5', detail: 'PlayStation 5 - Jailbreak needed',
-    patch: 'v' + GAME.version.replace(/^0+/, ''), portrait: 'lucia' },
+    patch: 'v' + GAME.versions.map(v => v.replace(/^0+/, '')).join(' / '), portrait: 'lucia' },
   { id: 'pc', icon: 'xbox', name: 'Xbox / PC',
     detail: 'Windows - ' + PC.runners,
     patch: 'v' + PC.version, portrait: 'mandy' },

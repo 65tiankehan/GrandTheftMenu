@@ -462,7 +462,7 @@
   "The normal loader. Starts the menu on its own when you load a story save, without ViceTuner. The menu applies the most important patches itself.": "De normale loader. Start het menu vanzelf wanneer je een verhaalopslag laadt, zonder ViceTuner. Het menu past de belangrijkste patches zelf toe.",
   "No ViceTuner needed": "Geen ViceTuner nodig",
   "Important patches built in": "Belangrijke patches ingebouwd",
-  "The same loader with ViceTuner included: frame generation, 120 Hz and the PATCHES tab. This was GTM_Loader.elf up to v0.8.6. Send only one of the two loaders.": "Dezelfde loader met ViceTuner inbegrepen: frame generation, 120 Hz en het tabblad PATCHES. Tot v0.8.6 was dit GTM_1002_Loader.elf. Stuur maar één van de twee loaders.",
+  "The same loader with ViceTuner included: frame generation, 120 Hz and the PATCHES tab. This was GTM_Loader.elf up to v0.8.6. Send only one of the two loaders.": "Dezelfde loader met ViceTuner inbegrepen: frame generation, 120 Hz en het tabblad PATCHES. Tot v0.8.6 was dit GTM_Loader.elf. Stuur maar één van de twee loaders.",
   "All three ELF files and the quick start guide": "Alle drie de ELF-bestanden en de snelstartgids",
   "Use GTM_1002_Loader.elf for automatic startup, or GTM+VT_1002_Loader.elf with ViceTuner.": "Gebruik GTM_1002_Loader.elf voor automatisch opstarten, of GTM+VT_1002_Loader.elf met ViceTuner.",
   "Download GTM_1002_Loader.elf (or GTM+VT_1002_Loader.elf with ViceTuner) or extract them from the PS5 ZIP. For the menu-only file, follow the full guide.": "Download GTM_1002_Loader.elf (of GTM+VT_1002_Loader.elf met ViceTuner) of pak ze uit de PS5-ZIP. Volg voor het bestand met alleen het menu de volledige gids.",
@@ -537,5 +537,14 @@
   "The Windows app finds your runner and installs, repairs, updates or removes the menu.": "De Windows-app vindt je runner en installeert, herstelt, updatet of verwijdert het menu.",
   "The Windows app downloads the files and sends them to your PS5, or installs them in Payload Manager.": "De Windows-app downloadt de bestanden en stuurt ze naar je PS5, of installeert ze in Payload Manager.",
   "Or by hand:": "Of met de hand:",
-  "Your message becomes a public GitHub issue that everyone can read. Do not include personal details.": "Je bericht wordt een openbare GitHub-issue die iedereen kan lezen. Zet er geen persoonlijke gegevens in."
+  "Your message becomes a public GitHub issue that everyone can read. Do not include personal details.": "Je bericht wordt een openbare GitHub-issue die iedereen kan lezen. Zet er geen persoonlijke gegevens in.",
+  "Your game version": "Jouw spelversie",
+  ") · Take the files for your version. Game updates require a new menu version.": ") · Neem de bestanden voor jouw versie. Game-updates vragen om een nieuwe menuversie.",
+  "Check the game version (**01.002.001** or **01.003.001**) and take the files for it. Send the loader **before** starting the game, and wait until story mode has fully loaded.": "Controleer de spelversie (**01.002.001** of **01.003.001**) en neem de bijbehorende bestanden. Stuur de loader **voordat** je het spel start en wacht tot de verhaalmodus volledig geladen is.",
+  "Tune your car!": "Tune je auto!",
+  "Paint, parts, neon and window tint.": "Lak, onderdelen, neon en getinte ruiten.",
+  "Superpowers with sound": "Superkrachten met geluid",
+  "Heat vision, blasts and flight can now be heard.": "Hittezicht, schokgolven en vliegen zijn nu te horen.",
+  "PS5 01.003.001 is supported": "PS5 01.003.001 wordt ondersteund",
+  "Pick your game version in the downloads.": "Kies je spelversie bij de downloads."
 }

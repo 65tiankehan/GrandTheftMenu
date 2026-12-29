@@ -479,7 +479,7 @@
   "The normal loader. Starts the menu on its own when you load a story save, without ViceTuner. The menu applies the most important patches itself.": "Обычный загрузчик. Сам запускает меню при загрузке сохранения сюжетного режима, без ViceTuner. Меню само применяет важнейшие патчи.",
   "No ViceTuner needed": "ViceTuner не нужен",
   "Important patches built in": "Важные патчи встроены",
-  "The same loader with ViceTuner included: frame generation, 120 Hz and the PATCHES tab. This was GTM_Loader.elf up to v0.8.6. Send only one of the two loaders.": "Тот же загрузчик с ViceTuner: генерация кадров, 120 Гц и вкладка PATCHES. До v0.8.6 это был GTM_1002_Loader.elf. Отправляйте только один из двух загрузчиков.",
+  "The same loader with ViceTuner included: frame generation, 120 Hz and the PATCHES tab. This was GTM_Loader.elf up to v0.8.6. Send only one of the two loaders.": "Тот же загрузчик с ViceTuner: генерация кадров, 120 Гц и вкладка PATCHES. До v0.8.6 это был GTM_Loader.elf. Отправляйте только один из двух загрузчиков.",
   "All three ELF files and the quick start guide": "Все три файла ELF и краткое руководство",
   "Use GTM_1002_Loader.elf for automatic startup, or GTM+VT_1002_Loader.elf with ViceTuner.": "Используйте GTM_1002_Loader.elf для автозапуска или GTM+VT_1002_Loader.elf с ViceTuner.",
   "Download GTM_1002_Loader.elf (or GTM+VT_1002_Loader.elf with ViceTuner) or extract them from the PS5 ZIP. For the menu-only file, follow the full guide.": "Скачайте GTM_1002_Loader.elf (или GTM+VT_1002_Loader.elf с ViceTuner) или извлеките их из PS5 ZIP. Для файла только с меню следуйте полному руководству.",
@@ -554,5 +554,14 @@
   "The Windows app finds your runner and installs, repairs, updates or removes the menu.": "Приложение для Windows найдёт твой раннер и установит, починит, обновит или удалит меню.",
   "The Windows app downloads the files and sends them to your PS5, or installs them in Payload Manager.": "Приложение для Windows скачивает файлы и отправляет их на PS5 или устанавливает в Payload Manager.",
   "Or by hand:": "Или вручную:",
-  "Your message becomes a public GitHub issue that everyone can read. Do not include personal details.": "Ваше сообщение станет публичной задачей на GitHub, которую может прочитать каждый. Не указывайте личные данные."
+  "Your message becomes a public GitHub issue that everyone can read. Do not include personal details.": "Ваше сообщение станет публичной задачей на GitHub, которую может прочитать каждый. Не указывайте личные данные.",
+  "Your game version": "Ваша версия игры",
+  ") · Take the files for your version. Game updates require a new menu version.": ") · Берите файлы для своей версии. После обновления игры нужна новая версия меню.",
+  "Check the game version (**01.002.001** or **01.003.001**) and take the files for it. Send the loader **before** starting the game, and wait until story mode has fully loaded.": "Проверьте версию игры (**01.002.001** или **01.003.001**) и возьмите файлы для неё. Отправьте загрузчик **до** запуска игры и дождитесь полной загрузки сюжетного режима.",
+  "Tune your car!": "Тюнингуй машину!",
+  "Paint, parts, neon and window tint.": "Покраска, детали, неон и тонировка.",
+  "Superpowers with sound": "Суперсилы со звуком",
+  "Heat vision, blasts and flight can now be heard.": "Тепловое зрение, взрывы и полёт теперь слышны.",
+  "PS5 01.003.001 is supported": "PS5 01.003.001 поддерживается",
+  "Pick your game version in the downloads.": "Выберите свою версию в загрузках."
 }
