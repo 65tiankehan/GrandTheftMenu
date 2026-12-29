@@ -213,6 +213,10 @@ Complete list of every entry in **GrandTheftMenu** (as of **v1.0.4**).
 | **Allow weapon drop** | 🔘 Toggle | Lets you drop any weapon, also ones the game normally keeps. |
 | **Hide weapon** | 🔘 Toggle | The weapon in your hand is not shown. |
 | **Explosive bullets** | 🔽 Choice | Every shot explodes where it hits. Pick the kind of explosion.<br>**Options:** Off \| Grenade \| Sticky bomb \| Molotov \| Big fire \| Hi-octane \| Car \| Plane \| Petrol pump \| Train \| Tanker \| Truck \| Helicopter \| Boat \| Rocket \| Torpedo \| Dynamite \| Dynamite stack \| Lightning \| Firework \| Gas canister \| Lantern \| Smoke \| Tear gas \| Steam \| Flame jet \| Water jet \| Extinguisher \| Bird crap |
+| **Aimbot** | 🔽 Choice | Hold L2 with a gun: the camera locks on the person near the crosshair and your shots go there. On foot.<br>**Options:** Off \| Head \| Body |
+| **Triggerbot** | 🔘 Toggle | Hold L2: a person right under the crosshair is shot at. |
+| **Teleport gun** | 🔘 Toggle | You are teleported to where your shot lands. |
+| **Gravity gun** | 🔘 Toggle | Hold L2 to grab what you aim at, R2 throws it. |
 | **Perfect aim** | ▶️ Action | Sets the accuracy of your character to 100 %. |
 | **Max combat ability** | ▶️ Action | Sets the fighting skill of your character to the highest level. |
 
@@ -333,6 +337,10 @@ Complete list of every entry in **GrandTheftMenu** (as of **v1.0.4**).
 
 | Feature | Type | Description |
 |---|---|---|
+| **Flying car** | 🔘 Toggle | Drive over 60 km/h and pull the stick back. Stick flies, R2 gas, L2 brake. |
+| **Drive under water** | 🔘 Toggle | Your vehicle keeps driving under water and you do not drown. |
+| **Drive on water** | 🔘 Toggle | The car glides on water: R2 gas, L2 brake and reverse, left stick steers. |
+| **Fly UFO** | 🔘 Toggle | A flying saucer that handles like a helicopter. |
 | **Boost top speed** | ▶️ Action | Raises the top speed of this vehicle. |
 | **Launch forward** | ▶️ Action | Shoots the vehicle forward at high speed. |
 | **Vehicle no gravity** | 🔘 Toggle | Switches off gravity for the vehicle. |

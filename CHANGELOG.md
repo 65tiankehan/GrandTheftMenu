@@ -14,6 +14,16 @@ Stable releases since v0.8.0 include PS5 and PC/XBOX packages. Pre-releases may 
 
 ---
 
+## 🏷️ v1.0.5 — 2026-12-29
+
+- ✨ **PS5 · PC/XBOX** · Weapons: **Aimbot**, **Triggerbot**, **Teleport gun**, **Gravity gun**.
+- ✨ **PS5 · PC/XBOX** · Vehicles > Driving: **Flying car** (GTA San Andreas style), **Drive on water**, **Drive under water**, **Fly UFO**. Flying car and water work with cars.
+- 🐛 **Open all interiors** could crash the game while moving fast.
+- 🐛 **Teleport** · The freeze is released only after you have arrived (new attempt at [#32](https://github.com/APOTHEKKER/GrandTheftMenu/issues/32), not run on a console yet).
+- ⚠️ Drive under water is limited on PC/XBOX. The 01.002.001 build has not been tried in game. The game can still crash while using superpowers.
+
+---
+
 ## 🏷️ v1.0.4 — 2026-12-29
 
 - ✨ **PS5 · PC/XBOX** · New **Vehicles > Customize**: paint by name or RGB, parts and styles, window tint, neon, max performance, remove tracker. On PC parts are numbered. ([#28](https://github.com/APOTHEKKER/GrandTheftMenu/issues/28))
