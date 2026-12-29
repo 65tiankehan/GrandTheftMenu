@@ -14,6 +14,16 @@ Stable releases since v0.8.0 include PS5 and PC/XBOX packages. Pre-releases may 
 
 ---
 
+## 🏷️ v1.0.4 — 2026-12-29
+
+- ✨ **PS5 · PC/XBOX** · New **Vehicles > Customize**: paint by name or RGB, parts and styles, window tint, neon, max performance, remove tracker. On PC parts are numbered. ([#28](https://github.com/APOTHEKKER/GrandTheftMenu/issues/28))
+- ✨ **Garage** slots save the fitted parts and paint and put them back.
+- 🐛 **PS5** · Backports with VI-Patch's "No clothing" built in: the menu finds its script call. ([#35](https://github.com/APOTHEKKER/GrandTheftMenu/issues/35), waiting for confirmation)
+- 🔧 **PC/XBOX** · Can start when the runner does not say where the game is (LarpMoreBetter, [#36](https://github.com/APOTHEKKER/GrandTheftMenu/issues/36), untested there).
+- ⚠️ The 01.002.001 build has not been tried in game. The game can still crash while using superpowers.
+
+---
+
 ## 🏷️ v1.0.3 — 2026-12-29
 
 - ✨ **PS5** · Superpowers have sounds: heat vision, charge blast, impacts, hero flight, super strength and Fus Ro Dah. New row **Power volume %**.

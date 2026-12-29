@@ -2,7 +2,7 @@
 
 # 📋 All Menu Features
 
-Complete list of every entry in **GrandTheftMenu** (as of **v1.0.3**).
+Complete list of every entry in **GrandTheftMenu** (as of **v1.0.4**).
 
 **12** categories · **325** vehicles · **111** weapons · **1,071** characters & animals · **111** missions · **377** visual effects · **15,105** objects · **565** interiors
 
@@ -270,13 +270,33 @@ Complete list of every entry in **GrandTheftMenu** (as of **v1.0.3**).
 | **Commercial & Utility** | 📂 Submenu | Trucks, vans and work vehicles. |
 | **Trains & Trailers** | 📂 Submenu | Train cars and trailers. Some may not drive or not appear. |
 | **Vehicle Godmode** | 🔘 Toggle | PS5 only. Your vehicle takes no damage. |
-| **Garage** | 📂 Submenu | 10 banks of 10 saved cars. |
+| **Customize** | 📂 Submenu | Paint and parts for the car you sit in. |
+| **Garage** | 📂 Submenu | 10 banks of 10 saved cars, with their parts and paint. |
 | **Vehicle convoy** | 📂 Submenu | Cars that follow you. |
 | **Vehicle care** | 📂 Submenu | Repair, clean, refuel and lock. |
 | **Vehicle protection** | 📂 Submenu | Make your vehicle hard to damage. |
 | **Driving** | 📂 Submenu | Speed, gravity, engine and sirens. |
 | **More actions** | 📂 Submenu | Nitro, doors, tyres, seats and explosion. |
 | **Handling** | 📂 Submenu | Change power, brakes, grip and weight. |
+
+### Vehicles / Customize
+
+| Feature | Type | Description |
+|---|---|---|
+| **Read this car** | ▶️ Action | Lists what fits the car you sit in. Do this first. |
+| **Styles (whole car)** | 📂 Submenu | Ready-made looks of this model. |
+| **Wheels** | 📂 Submenu | Rims, tyres, brakes, wheel size, width and camber. |
+| **Bodywork** | 📂 Submenu | Bumpers, spoilers and other body parts. |
+| **Lights & Windows** | 📂 Submenu | Headlights, window tint, neon. |
+| **Cosmetics** | 📂 Submenu | Liveries, stickers, badges, front plate. |
+| **Performance** | 📂 Submenu | Engine, suspension, brakes, gearbox, boost. |
+| **Interior** | 📂 Submenu | Seats, steering wheel and more. |
+| **Extras** | 📂 Submenu | Cargo, horn, flag. |
+| **Max performance** | ▶️ Action | The best brakes, induction, gearbox and boost. |
+| **Remove tracker** | ▶️ Action | Takes the tracker out of the car. |
+| **No trackers** | 🔘 Toggle | Removes the tracker from every car you get into. |
+| **Paint colours** | 📂 Submenu | The game's paints by colour, per paint zone. |
+| **Custom colour (RGB)** | 📂 Submenu | Mix a colour; the closest game paint is used. |
 
 ### Vehicles / Vehicle care
 
