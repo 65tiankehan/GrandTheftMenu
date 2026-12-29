@@ -4,6 +4,7 @@ import { PlatformSwitch, usePlatform } from '../Platform.jsx'
 import useReleases from '../lib/useReleases.js'
 import { STATS } from '../content/generated.js'
 import { GAME_LABEL, PC, LATEST_URL } from '../content/links.js'
+import { releasePage } from '../lib/releaseUrl.js'
 import { SiteIcon } from '../ui/icons.jsx'
 import './hero.css'
 
@@ -48,7 +49,7 @@ export default function Hero() {
       <div className="hero-inner">
         <div className="hero-copy">
           <div className="hero-eyebrow">
-            <a href={latest?.url || LATEST_URL} target="_blank" rel="noreferrer noopener">
+            <a href={releasePage(latest?.url) || LATEST_URL} target="_blank" rel="noreferrer noopener">
               <span className="dot-live" />{latest?.tag || tx("Releases")} <SiteIcon name="arrowUpRight" size={14} />
             </a>
             <span>GTA VI</span> {tx("Story mode only")}

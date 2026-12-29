@@ -1,5 +1,7 @@
 import { useLocale } from '../Locale.jsx'
 import Wildlife from './Wildlife.jsx'
+import Ufo from './Ufo.jsx'
+import Zombie from './Zombie.jsx'
 import { Patrol } from './Spotlights.jsx'
 import HeroPowers from './HeroPowers.jsx'
 import { trParts } from '../../menu/lang.js'
@@ -128,6 +130,8 @@ export default function Features() {
       <HeroPowers />
       <Patrol />
       <Wildlife />
+      <Ufo />
+      <Zombie />
       <div className="feat-grid">
         {cats.map((cat, i) => <CategoryCard key={cat.name} cat={cat} index={i} />)}
       </div>

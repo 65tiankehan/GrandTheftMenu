@@ -6,13 +6,26 @@
 //   latest = { tag, name, date, prerelease, url, assets: [{ name, size, downloads, url }] }
 import { useEffect, useState } from 'react'
 import { RELEASES_FALLBACK } from '../content/generated.js'
-import { REPO } from '../content/links.js'
+import { REPO, RELEASES_URL } from '../content/links.js'
+import { releasePage, trustedRepoUrl } from './releaseUrl.js'
 
 const CACHE_KEY = 'gtm-site-releases-v3'
 const CACHE_MS = 10 * 60 * 1000
 
+function cleanRelease(release) {
+  const assets = Array.isArray(release?.assets) ? release.assets : []
+  return {
+    ...release,
+    url: releasePage(release?.url) || trustedRepoUrl(release?.url) || RELEASES_URL,
+    assets: assets.flatMap((asset) => {
+      const url = trustedRepoUrl(asset?.url)
+      return url ? [{ ...asset, url }] : []
+    }),
+  }
+}
+
 function normalise(list) {
-  return list.map((r) => ({
+  return list.map((r) => cleanRelease({
     tag: r.tag_name,
     name: r.name || r.tag_name,
     date: r.published_at,
@@ -48,7 +61,9 @@ function fetchReleases() {
 function readCache() {
   try {
     const c = JSON.parse(sessionStorage.getItem(CACHE_KEY))
-    if (c && Date.now() - c.at < CACHE_MS && Array.isArray(c.list) && c.list.length) return c.list
+    if (c && Date.now() - c.at < CACHE_MS && Array.isArray(c.list) && c.list.length) {
+      return c.list.filter((release) => release && typeof release === 'object').map(cleanRelease)
+    }
   } catch {
     // no cache
   }

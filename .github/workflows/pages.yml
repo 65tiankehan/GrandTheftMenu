@@ -44,7 +44,7 @@ jobs:
           cache-dependency-path: website/package-lock.json
       - run: npm ci
         working-directory: website
-      - run: node --test scripts/platform.test.js
+      - run: node --test scripts/*.test.js
         working-directory: website
       - run: npm run build -- --base /
         working-directory: website

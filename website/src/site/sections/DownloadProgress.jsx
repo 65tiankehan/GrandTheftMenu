@@ -1,7 +1,9 @@
+import { allowDownload, downloadBlocked } from '../../browserCheck.js'
 import { useLocale } from '../Locale.jsx'
 import { useCallback, useEffect, useRef, useState } from 'react'
 import { RELEASES_FALLBACK } from '../content/generated.js'
-import { REPO_URL } from '../content/links.js'
+import { RELEASES_URL, REPO_URL } from '../content/links.js'
+import { releasePage } from '../lib/releaseUrl.js'
 import { SiteIcon } from '../ui/icons.jsx'
 import { notify } from '../ui/toast.js'
 
@@ -31,14 +33,14 @@ export function useDownload() {
   useEffect(() => () => current.current?.abort(), [])
 
   function start(asset) {
-    if (current.current) return
+    if (current.current || !allowDownload()) return
     const copy = bundled.find(a => a.url === asset.url && a.size === asset.size && a.digest &&
       (!asset.digest || asset.digest === a.digest))
     if (!copy) {
-      // A newer release may appear between site builds. Only the browser can track it.
-      setJob({ phase: 'external', asset })
-      confirm('Download started', asset.name, statuses.external)
-      window.location.assign(asset.url)
+      // A release that this build did not pin is not downloaded. The release page is the next step.
+      const page = releasePage(asset.url) || RELEASES_URL
+      setJob({ phase: 'external', asset: { ...asset, url: page } })
+      confirm('Open the release', asset.name, statuses.external)
       return
     }
     const xhr = new XMLHttpRequest()
@@ -55,15 +57,20 @@ export function useDownload() {
     xhr.onerror = xhr.ontimeout = () => update('failed')
     xhr.onabort = () => update('cancelled')
     xhr.onload = async () => {
+      if (xhr.status === 403 || xhr.status === 429) {
+        update('cancelled')
+        downloadBlocked(xhr.status, xhr.getResponseHeader('Retry-After'))
+        return
+      }
       const blob = xhr.response
       if (xhr.status !== 200 || blob.size !== asset.size) return update('failed')
       update('checking', blob.size)
       try {
-        if (window.crypto?.subtle) {
-          const hash = await crypto.subtle.digest('SHA-256', await blob.arrayBuffer())
-          const hex = Array.from(new Uint8Array(hash), b => b.toString(16).padStart(2, '0')).join('')
-          if ('sha256:' + hex !== copy.digest) return update('failed')
-        }
+        // Plain HTTP has no crypto.subtle. Saving there would skip the check.
+        if (!window.crypto?.subtle) return update('failed')
+        const hash = await crypto.subtle.digest('SHA-256', await blob.arrayBuffer())
+        const hex = Array.from(new Uint8Array(hash), b => b.toString(16).padStart(2, '0')).join('')
+        if ('sha256:' + hex !== copy.digest) return update('failed')
         if (current.current !== xhr) return
         save(blob, asset.name)
         update('ready', blob.size, blob)
@@ -151,7 +158,7 @@ export function DownloadButton({ transfer, asset, fallback, primary, label }) {
   const button = useRef(null)
   useEffect(() => () => setChecking(current => current === url ? null : current), [url, setChecking])
   const css = `btn ${primary ? 'btn-primary' : 'btn-ghost'} dl-btn ${working ? 'is-working' : ''}`
-  if (!asset) return <a className={css} href={fallback}>{tx("View release files")}</a>
+  if (!asset) return <a className={css} href={releasePage(fallback) || RELEASES_URL}>{tx("View release files")}</a>
   if (checking === url) {
     return <QuickCheck key={url} onCancel={() => {
       setChecking(null)
@@ -174,7 +181,7 @@ const statuses = {
   connecting: 'Connecting…', receiving: 'Downloading', checking: 'Checking file…',
   ready: 'File received. Check your browser downloads.',
   cancelled: 'Download cancelled', failed: 'Download failed. Retry or use GitHub.',
-  external: 'Download handed to your browser. Track it there.',
+  external: 'This file is not checked by this site build. Open its release page on GitHub.',
 }
 
 export default function DownloadProgress({ transfer }) {
@@ -209,7 +216,9 @@ export default function DownloadProgress({ transfer }) {
         {phase === 'receiving' && <b>{formatBytes(loaded)} / {formatBytes(asset.size)} · {percent}%</b>}
         {blob && <button type="button" onClick={() => save(blob, asset.name)}>{tx("Save again")}</button>}
         {['failed', 'cancelled'].includes(phase) && <button type="button" onClick={() => start(asset)}>{tx("Retry")}</button>}
-        {['failed', 'external'].includes(phase) && <a href={asset.url}>{tx("GitHub ↗")}</a>}
+        {['failed', 'external'].includes(phase) && (
+          <a href={releasePage(asset.url) || RELEASES_URL} target="_blank" rel="noreferrer noopener">{tx("GitHub ↗")}</a>
+        )}
       </div>
     </aside>
   )

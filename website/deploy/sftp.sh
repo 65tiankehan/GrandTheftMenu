@@ -5,6 +5,7 @@ set -euo pipefail
 dist=$(cd "${1:?usage: sftp.sh <dist folder>}" && pwd)
 : "${SFTP_HOST:?missing}" "${SFTP_USER:?missing}" "${LFTP_PASSWORD:?missing}" "${KNOWN_HOSTS:?missing}"
 [ -s "$dist/index.html" ] || { echo "no built site in $dist"; exit 1; }
+[ -s "$dist/guard.php" ] && [ -s "$dist/.htaccess" ] || { echo "incomplete browser guard"; exit 1; }
 tmp=$(mktemp -d)
 trap 'rm -rf -- "$tmp"' EXIT
 printf '%s\n' "$KNOWN_HOSTS" > "$tmp/known_hosts"
@@ -25,9 +26,12 @@ grep -q GrandTheftMenu "$tmp/remote.html" || { echo "the folder on the server is
 
 dry=; [ "${DRY_RUN:-}" = true ] && dry=--dry-run
 # --ignore-time: every build has new file times; hashed assets and downloads differ by name, the rest by size.
-echo "mirror -R $dry --verbose --ignore-time --no-perms --parallel=3 --exclude ^index\\.html\$ \"$dist\" ." | run
+echo "mirror -R $dry --verbose --ignore-time --no-perms --parallel=3 --exclude ^guard\\.php\$ --exclude ^\\.htaccess\$ --exclude ^index\\.html\$ \"$dist\" ." | run
 if [ -n "$dry" ]; then echo "dry run: index.html and the clean-up skipped"; exit 0; fi
+# The PHP guard is not fingerprinted and can change without changing size.
+echo "put \"$dist/guard.php\" -o guard.php" | run
 echo "put \"$dist/index.html\" -o index.html" | run
+if [ -f "$dist/.htaccess" ]; then echo "put \"$dist/.htaccess\" -o .htaccess" | run; fi
 
 # Copies of older releases (about 200 MB each). Only files named like the build names them.
 echo "cls -1 downloads/" | run > "$tmp/list"

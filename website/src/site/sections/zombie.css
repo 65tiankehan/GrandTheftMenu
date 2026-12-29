@@ -1,0 +1,180 @@
+.zombie {
+  --glow: #ff8296;
+  --play: paused;
+  --shot: 7s;
+  container-type: inline-size;
+  isolation: isolate;
+  position: relative;
+  overflow: hidden;
+  border-radius: 28px;
+  border: 1px solid #ff63895c;
+  background: radial-gradient(ellipse at 68% 115%, #45182d, transparent 65%), #100d1c;
+  margin-bottom: 24px;
+  scroll-margin-top: 70px;
+}
+.zombie.is-live[data-paused=false] { --play: running; }
+.zombie .sc-copy {
+  position: relative;
+  width: 44%;
+  margin-left: auto;
+  min-height: 37cqw;
+  justify-content: center;
+  padding: 3.5cqw 3.8cqw 3.5cqw 0;
+  gap: clamp(12px, 1.45cqw, 18px);
+}
+.zombie .sc-kicker { color: var(--glow); letter-spacing: .14em; }
+.zombie .sc-title {
+  font-size: 4.8cqw;
+  font-weight: 900;
+  transform: skewX(-5deg);
+  text-wrap: balance;
+  overflow-wrap: anywhere;
+}
+.zombie .sc-title strong {
+  display: block;
+  font-size: 1.68em;
+  color: transparent;
+  background: linear-gradient(175deg, #fff1d2, #ff6376 48%, #f31b63 88%) text;
+}
+.zombie .sc-text { max-width: 39ch; line-height: 1.5; }
+.zombie .wild-controls { container-type: inline-size; flex-wrap: wrap; }
+.zombie .wild-controls span { position: relative; background: #60132c; }
+.zombie .wild-controls button span img {
+  position: absolute;
+  top: -1px;
+  left: 0;
+  transform: scale(2.85);
+  transform-origin: 50% 0;
+}
+.zombie .wild-controls button:nth-child(2) img { transform: scale(1.7); }
+.zombie .wild-controls img:first-child:not(:only-child) { left: -32%; top: 5px; }
+.zombie .wild-controls img:nth-child(2) { left: 32%; top: 4px; }
+
+.zombie-stage {
+  position: absolute;
+  inset: 0 36% 0 0;
+  pointer-events: none;
+  mask-image: linear-gradient(90deg, black 64%, transparent 98%);
+  background: radial-gradient(ellipse at 63% 45%, #29889a, transparent 50%),
+    radial-gradient(ellipse at 22% 55%, #ff4058, transparent 53%), #110e23;
+}
+.zombie-bay, .zombie-horde, .zombie-embers { position: absolute; inset: 0; }
+.zombie-bay {
+  background: url('/ui/bay.webp') center / cover;
+  filter: grayscale(1) contrast(1.32);
+  mix-blend-mode: luminosity;
+  opacity: .63;
+  mask-image: linear-gradient(black 52%, transparent 80%);
+}
+.zombie-horde { opacity: 0; }
+.zombie[data-shot=horde] .zombie-horde { opacity: 1; }
+.zombie-horde img {
+  position: absolute;
+  max-width: none;
+  height: 110%;
+  width: auto;
+  top: 28%;
+  left: 17%;
+  translate: -50% 0;
+  filter: brightness(.15) blur(1.8px);
+  transform-origin: center bottom;
+}
+.zombie-horde img:nth-child(even) { scale: -1 1; }
+.zombie-horde img:nth-child(2) { left: 29%; top: 36%; height: 83%; rotate: 5deg; }
+.zombie-horde img:nth-child(3) { left: 62%; top: 31%; height: 86%; rotate: -7deg; }
+.zombie-horde img:nth-child(4) { left: 72%; top: 23%; height: 126%; }
+.zombie-horde img:nth-child(5) { left: 82%; top: 38%; height: 90%; }
+.zombie-horde img:nth-child(6) { left: 1%; top: 18%; height: 141%; rotate: -4deg; }
+.zombie-mist {
+  position: absolute;
+  inset: 35% -15% -15%;
+  background: radial-gradient(ellipse at 65% 48%, #69edff70, transparent 45%),
+    radial-gradient(ellipse at 20% 44%, #ff476e94, transparent 43%),
+    linear-gradient(transparent, #100819 85%);
+}
+.zombie-closeup {
+  position: absolute;
+  left: 44%;
+  top: 2%;
+  height: 208%;
+  aspect-ratio: 3 / 4;
+  translate: -50% 0;
+  transform-origin: center top;
+}
+.zombie[data-shot=horde] .zombie-closeup { scale: .68; translate: -50% 3%; }
+.zombie-walker { position: absolute; inset: 0; }
+.zombie-walker img { width: 100%; height: 100%; }
+.zombie-walker i {
+  position: absolute;
+  left: 48.2%;
+  top: 11.35%;
+  width: 1.85%;
+  height: .63%;
+  translate: -50% -50%;
+  rotate: -14deg;
+  border-radius: 50%;
+  background: #eaffff;
+  box-shadow: 0 0 4px #80faff, 0 0 12px 2px #23fffe;
+  opacity: .8;
+}
+.zombie-walker i + i { left: 53.25%; top: 10.55%; }
+.zombie-embers {
+  background:
+    radial-gradient(2px 3px at 10% 47%, #fff8cc, #ff5b37 44%, transparent) 0 0 / 133px 168px,
+    radial-gradient(2px 2px at 55% 9%, #ffab83, transparent) 0 0 / 87px 126px,
+    radial-gradient(4px 5px at 40% 15%, #ff564a99, transparent) 0 0 / 311px 230px;
+  mask-image: linear-gradient(transparent 8%, black 95%);
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .zombie .wild-toggle circle { animation: wild-clock var(--shot) linear both; }
+  .zombie[data-paused=false] .zombie-closeup { transition: scale 1.2s, translate 1.2s; }
+  .zombie[data-paused=false] .zombie-horde { transition: opacity 1s; }
+  .zombie-bay { transform: translateX(var(--drift, 0%)) scale(1.06); transition: transform .6s; }
+  .zombie[data-paused=true] .zombie-bay { transform: scale(1.06); }
+  .zombie-walker i { animation: zombie-glow 3.4s ease-in-out infinite; }
+  .zombie-mist { animation: zombie-fog 6s ease-in-out infinite alternate; }
+  .zombie-embers { animation: zombie-ash 12s linear infinite; }
+  .zombie:where([data-shot=horde]) .zombie-horde { animation: zombie-approach var(--shot) ease-out both; }
+  .zombie :is(.zombie-stage *, .wild-toggle circle) { animation-play-state: var(--play); }
+}
+@keyframes zombie-glow {
+  0%, 100% { opacity: .28; }
+  40%, 65% { opacity: .95; }
+}
+@keyframes zombie-fog {
+  from { transform: translateX(-8%); opacity: .65; }
+  to { transform: translateX(9%); opacity: 1; }
+}
+@keyframes zombie-ash {
+  to { background-position: 133px -504px, 87px -252px, 311px -920px; }
+}
+@keyframes zombie-approach {
+  from { transform: translateY(7%) scale(.91); }
+  to { transform: scale(1.06); }
+}
+@media (max-width: 900px) {
+  .zombie .wild-controls { gap: 6px; }
+  .zombie .wild-controls button:not(.wild-toggle) { font-size: 13px; padding-right: 10px; gap: 5px; }
+}
+@container (max-width: 300px) {
+  .zombie .wild-controls span { display: none; }
+  .zombie .wild-controls button:not(.wild-toggle) { padding-inline: 9px; }
+}
+@media (max-width: 760px) {
+  .zombie .sc-copy { width: 100%; padding: 0 6cqw 24px; }
+  .zombie .sc-title { font-size: min(9.8cqw, 54px); }
+  .zombie .sc-text { font-size: 15px; max-width: none; }
+  .zombie-stage {
+    position: relative;
+    overflow: hidden;
+    inset: auto;
+    height: 75cqw;
+    margin-bottom: -2cqw;
+    mask-image: linear-gradient(black 68%, transparent 98%);
+  }
+  .zombie-closeup { left: 50%; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .zombie .wild-toggle { display: none; }
+}

@@ -4,6 +4,7 @@ import { useState } from 'react'
 import useReleases from '../lib/useReleases.js'
 import { PlatformSwitch, usePlatform } from '../Platform.jsx'
 import { DOCS, ELF_PORT, GAME, GAME_LABEL, PC, RELEASES_URL } from '../content/links.js'
+import { releasePage, trustedRepoUrl } from '../lib/releaseUrl.js'
 import Section from '../ui/Section.jsx'
 import Reveal from '../ui/Reveal.jsx'
 import LightningFrame from '../ui/LightningFrame.jsx'
@@ -161,7 +162,7 @@ export default function Download() {
           <b>{latest.tag}</b>
           <span>({formatNumber(totalDownloads)} {tx('downloads')} · {tx('Across all releases')})</span>
           <span>{formatDate(latest.date)}</span>
-          <a href={latest.url || RELEASES_URL} target="_blank" rel="noreferrer noopener" className="site-link">
+          <a href={releasePage(latest.url) || RELEASES_URL} target="_blank" rel="noreferrer noopener" className="site-link">
             {tx("Release notes")} <SiteIcon name="external" size={13} />
           </a>
         </div>
@@ -205,7 +206,7 @@ export default function Download() {
       <Reveal className="dl-once">
         <SiteIcon name="info" size={18} />
         <a href="#install" className="site-link">{tx("Install on")} {label}</a>
-        {hashes && <a className="site-link" href={hashes.url}>{tx("SHA-256 checksums")}</a>}
+        {hashes && <a className="site-link" href={trustedRepoUrl(hashes.url) || RELEASES_URL} target="_blank" rel="noreferrer noopener">{tx("SHA-256 checksums")}</a>}
       </Reveal>
 
       <div className="dl-lower">
@@ -248,7 +249,7 @@ export default function Download() {
               <ul>
                 {older.map((r) => (
                   <li key={r.tag}>
-                    <a href={r.url} target="_blank" rel="noreferrer noopener">
+                    <a href={releasePage(r.url) || RELEASES_URL} target="_blank" rel="noreferrer noopener">
                       <b>{r.tag}</b>
                       <span>{formatDate(r.date)}</span>
                       <span className="dl-older-assets">{r.assets.map((a) => a.name).join(' · ')}</span>

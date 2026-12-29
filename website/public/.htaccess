@@ -1,0 +1,35 @@
+# Canonical host, HTTPS, and response headers for grandtheftmenu.com.
+# A request counts as secure when Apache, the CDN (X-Forwarded-Proto) or port 443 says so.
+# Redirecting only when all three look insecure avoids a loop behind the IONOS CDN.
+<IfModule mod_rewrite.c>
+  RewriteEngine On
+  RewriteCond %{HTTP_HOST} ^www\.grandtheftmenu\.com(?::\d+)?$ [NC]
+  RewriteRule ^ https://grandtheftmenu.com%{REQUEST_URI} [R=301,L,QSA]
+  RewriteCond %{HTTP_HOST} ^grandtheftmenu\.com(?::\d+)?$ [NC]
+  RewriteCond %{HTTPS} !=on
+  RewriteCond %{HTTP:X-Forwarded-Proto} !=https
+  RewriteCond %{SERVER_PORT} !=443
+  RewriteRule ^ https://grandtheftmenu.com%{REQUEST_URI} [R=301,L,QSA]
+</IfModule>
+
+<IfModule mod_setenvif.c>
+  SetEnvIf HTTPS "^on$" GTM_HTTPS
+  SetEnvIf X-Forwarded-Proto "^https$" GTM_HTTPS
+</IfModule>
+
+<IfModule mod_headers.c>
+  # Browsers ignore this on plain HTTP. One year, this host only.
+  Header always set Strict-Transport-Security "max-age=31536000" env=GTM_HTTPS
+  Header always set X-Content-Type-Options "nosniff"
+  Header always set X-Frame-Options "DENY"
+  Header always set Referrer-Policy "strict-origin-when-cross-origin"
+  Header always set Permissions-Policy "camera=(), microphone=(), geolocation=(), payment=(), usb=()"
+  Header always set Content-Security-Policy "default-src 'self'; script-src 'self' https://www.youtube.com https://www.youtube-nocookie.com https://s.ytimg.com; style-src 'self' 'unsafe-inline'; img-src 'self' data: https://i.ytimg.com; font-src 'self'; connect-src 'self' https://api.github.com https://api.visitorbadge.io https://www.youtube.com https://www.youtube-nocookie.com; frame-src https://www.youtube.com https://www.youtube-nocookie.com; media-src 'none'; object-src 'none'; base-uri 'self'; form-action 'self'; frame-ancestors 'none'; upgrade-insecure-requests"
+</IfModule>
+
+# Route the page and every locally mirrored release through the same gate.
+# Replacing the query string prevents client input from changing the mapped file.
+RewriteEngine On
+RewriteRule ^(?:index\.html)?$ guard.php [END,QSD,NC]
+RewriteRule ^downloads/([a-f0-9]{64})\.bin$ guard.php?file=$1 [END,NC]
+RewriteRule ^downloads(?:/|$) - [F,NC]
