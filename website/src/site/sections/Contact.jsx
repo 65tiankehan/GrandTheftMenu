@@ -10,10 +10,11 @@ import { GitHubMark, SiteIcon } from '../ui/icons.jsx'
 import './contact.css'
 
 const TOPICS = ['Bug report', 'Feedback', 'Question', 'Something else']
+const PUBLIC_NOTE = 'Your message becomes a public GitHub issue that everyone can read. Do not include personal details.'
 
+// Without an inbox the message goes into a public GitHub issue: no name and no email address are asked for.
 function messageOf(draft) {
-  const signed = `${draft.message}\n\n— ${draft.name} (${draft.email})`
-  return `[GrandTheftMenu] ${draft.subject}\n\n${signed}`
+  return `[GrandTheftMenu] ${draft.subject}\n\n${draft.message}`
 }
 
 export default function Contact() {
@@ -52,7 +53,7 @@ export default function Contact() {
 
   const issue = draft && (ISSUES_URL + '/new?' + new URLSearchParams({
     title: `[Contact] ${draft.subject}`,
-    body: `### From\n${draft.name} <${draft.email}>\n\n### Message\n${draft.message}`,
+    body: `### Message\n${draft.message}`,
   }))
 
   return (
@@ -78,14 +79,18 @@ export default function Contact() {
 
         <Reveal delay={120} className="contact-card glass-card has-rim">
           <form onSubmit={submit} onChange={() => { if (draft) setDraft(null); if (notice) setNotice('') }}>
-            <div className="contact-row">
-              <label>{tx('Name')}
-                <input name="name" required maxLength={80} autoComplete="name" />
-              </label>
-              <label>{tx('Email')}
-                <input name="email" type="email" required maxLength={120} autoComplete="email" />
-              </label>
-            </div>
+            {CONTACT_EMAIL ? (
+              <div className="contact-row">
+                <label>{tx('Name')}
+                  <input name="name" required maxLength={80} autoComplete="name" />
+                </label>
+                <label>{tx('Email')}
+                  <input name="email" type="email" required maxLength={120} autoComplete="email" />
+                </label>
+              </div>
+            ) : (
+              <p>{tx(PUBLIC_NOTE)}</p>
+            )}
             <label>{tx('Subject')}
               <select name="subject" defaultValue={TOPICS[0]}>
                 {TOPICS.map(t => <option key={t}>{tx(t)}</option>)}

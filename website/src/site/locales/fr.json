@@ -542,5 +542,6 @@
   "Easiest way: GTM Remote Loader": "Le plus simple : GTM Remote Loader",
   "The Windows app finds your runner and installs, repairs, updates or removes the menu.": "L’application Windows trouve ton runner et installe, répare, met à jour ou supprime le menu.",
   "The Windows app downloads the files and sends them to your PS5, or installs them in Payload Manager.": "L’application Windows télécharge les fichiers et les envoie à ta PS5, ou les installe dans Payload Manager.",
-  "Or by hand:": "Ou à la main :"
+  "Or by hand:": "Ou à la main :",
+  "Your message becomes a public GitHub issue that everyone can read. Do not include personal details.": "Ton message devient un ticket GitHub public que tout le monde peut lire. N’y mets aucune donnée personnelle."
 }

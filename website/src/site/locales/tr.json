@@ -547,5 +547,6 @@
   "Easiest way: GTM Remote Loader": "En kolay yol: GTM Remote Loader",
   "The Windows app finds your runner and installs, repairs, updates or removes the menu.": "Windows uygulaması runner’ını bulur; menüyü kurar, onarır, günceller veya kaldırır.",
   "The Windows app downloads the files and sends them to your PS5, or installs them in Payload Manager.": "Windows uygulaması dosyaları indirir, PS5’ine gönderir veya Payload Manager’a kurar.",
-  "Or by hand:": "Ya da elle:"
+  "Or by hand:": "Ya da elle:",
+  "Your message becomes a public GitHub issue that everyone can read. Do not include personal details.": "Mesajın herkesin okuyabileceği herkese açık bir GitHub kaydı olur. Kişisel bilgi yazma."
 }
