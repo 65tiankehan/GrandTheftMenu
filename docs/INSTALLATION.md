@@ -47,7 +47,7 @@ Choose a method supported by your PS5 firmware; check the project's requirements
 
 ## ⬇️ 1. Download
 
-⭐ **Recommended** · Download [GTM Remote Loader v1.2.2][loader] for Windows. This is the easiest way to get the matching files and send them to your PS5. You can skip the ZIP.
+⭐ **Recommended** · Download [GTM Remote Loader v1.3.0][loader] for Windows. This is the easiest way to get the matching files and send them to your PS5. You can skip the ZIP.
 
 | GTA VI | Remote Loader selection | Manual download |
 |---|---|---|
@@ -206,6 +206,6 @@ To delete the settings too, remove the folders **`/data/GTM`** and **`/data/vice
 
 </div>
 
-[loader]: https://github.com/APOTHEKKER/GrandTheftMenu/releases/download/v1.0.5/GTM-Remote-Loader_v1.2.2.exe
+[loader]: https://github.com/APOTHEKKER/GrandTheftMenu/releases/download/v1.0.5/GTM-Remote-Loader_v1.3.0.exe
 [zip-new]: https://github.com/APOTHEKKER/GrandTheftMenu/releases/download/v1.0.5/GTM_v1.0.5_PS5-01.003.001.zip
 [zip-ps5]: https://github.com/APOTHEKKER/GrandTheftMenu/releases/download/v1.0.5/GTM_v1.0.5_PS5.zip
