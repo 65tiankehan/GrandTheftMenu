@@ -206,6 +206,6 @@ To delete the settings too, remove the folders **`/data/GTM`** and **`/data/vice
 
 </div>
 
-[loader]: https://github.com/APOTHEKKER/GrandTheftMenu/releases/download/v1.0.3/GTM-Remote-Loader_v1.2.2.exe
-[zip-new]: https://github.com/APOTHEKKER/GrandTheftMenu/releases/download/v1.0.3/GTM_v1.0.3_PS5-01.003.001.zip
-[zip-ps5]: https://github.com/APOTHEKKER/GrandTheftMenu/releases/download/v1.0.3/GTM_v1.0.3_PS5.zip
+[loader]: https://github.com/APOTHEKKER/GrandTheftMenu/releases/download/v1.0.4/GTM-Remote-Loader_v1.2.2.exe
+[zip-new]: https://github.com/APOTHEKKER/GrandTheftMenu/releases/download/v1.0.4/GTM_v1.0.4_PS5-01.003.001.zip
+[zip-ps5]: https://github.com/APOTHEKKER/GrandTheftMenu/releases/download/v1.0.4/GTM_v1.0.4_PS5.zip

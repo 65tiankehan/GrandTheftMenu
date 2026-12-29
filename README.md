@@ -29,9 +29,9 @@ Match your **GTA VI game version** to the **GTM release** below. The PS5 loader 
 
 | Platform | GTA VI | Select in Remote Loader |
 |---|---|---|
-| PS5 / PS5 Pro | **01.003.001** | [v1.0.3][stable] · 🧪 Experimental |
-| PS5 / PS5 Pro | **01.002.001** | [v1.0.3][stable] · Stable |
-| PC/XBOX on Windows | **1.0.2.1** · Xbox Series build | [v1.0.3][stable] · Stable |
+| PS5 / PS5 Pro | **01.003.001** | [v1.0.4][stable] · 🧪 Experimental |
+| PS5 / PS5 Pro | **01.002.001** | [v1.0.4][stable] · Stable |
+| PC/XBOX on Windows | **1.0.2.1** · Xbox Series build | [v1.0.4][stable] · Stable |
 
 > [!IMPORTANT]
 > **Offline story mode only.** Back up your save first. Support for **01.003.001** is experimental. Select that version explicitly in Remote Loader and use only PS5 files with `_1003` in their name.
@@ -89,9 +89,9 @@ Use these packages for a USB setup, a separate payload sender or a manual PC ins
 
 | Game | Download | What to start |
 |---|---|---|
-| PS5 · **01.003.001** | [PS5 ZIP · v1.0.3][zip-new] | `GTM_1003_Loader.elf` |
-| PS5 · **01.002.001** | [PS5 ZIP · v1.0.3][zip-ps5] | `GTM_1002_Loader.elf` |
-| PC/XBOX · **1.0.2.1** | [Windows ZIP · v1.0.3][zip-pc] | Extract the entire ZIP and run `GTM_PC_Installer.bat`. |
+| PS5 · **01.003.001** | [PS5 ZIP · v1.0.4][zip-new] | `GTM_1003_Loader.elf` |
+| PS5 · **01.002.001** | [PS5 ZIP · v1.0.4][zip-ps5] | `GTM_1002_Loader.elf` |
+| PC/XBOX · **1.0.2.1** | [Windows ZIP · v1.0.4][zip-pc] | Extract the entire ZIP and run `GTM_PC_Installer.bat`. |
 
 <details>
 <summary>Which PS5 file should I use?</summary>
@@ -175,9 +175,9 @@ Launch the **GTM + VT Loader** for your game version. Enable frame generation **
 
 GrandTheftMenu is an unofficial fan project and is not affiliated with Rockstar Games, Take-Two Interactive or Sony Interactive Entertainment.
 
-[loader]: https://github.com/APOTHEKKER/GrandTheftMenu/releases/download/v1.0.3/GTM-Remote-Loader_v1.2.2.exe
+[loader]: https://github.com/APOTHEKKER/GrandTheftMenu/releases/download/v1.0.4/GTM-Remote-Loader_v1.2.2.exe
 [stable]: https://github.com/APOTHEKKER/GrandTheftMenu/releases/latest
-[zip-new]: https://github.com/APOTHEKKER/GrandTheftMenu/releases/download/v1.0.3/GTM_v1.0.3_PS5-01.003.001.zip
-[zip-ps5]: https://github.com/APOTHEKKER/GrandTheftMenu/releases/download/v1.0.3/GTM_v1.0.3_PS5.zip
-[zip-pc]: https://github.com/APOTHEKKER/GrandTheftMenu/releases/download/v1.0.3/GTM_v1.0.3_PC-XBOX.zip
-[bat]: https://github.com/APOTHEKKER/GrandTheftMenu/releases/download/v1.0.3/GTM_PC_Installer.bat
+[zip-new]: https://github.com/APOTHEKKER/GrandTheftMenu/releases/download/v1.0.4/GTM_v1.0.4_PS5-01.003.001.zip
+[zip-ps5]: https://github.com/APOTHEKKER/GrandTheftMenu/releases/download/v1.0.4/GTM_v1.0.4_PS5.zip
+[zip-pc]: https://github.com/APOTHEKKER/GrandTheftMenu/releases/download/v1.0.4/GTM_v1.0.4_PC-XBOX.zip
+[bat]: https://github.com/APOTHEKKER/GrandTheftMenu/releases/download/v1.0.4/GTM_PC_Installer.bat
