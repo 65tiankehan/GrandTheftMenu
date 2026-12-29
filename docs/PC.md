@@ -220,5 +220,5 @@ Delete `GTM_Host.dll` and the folder `GTM` from the runner's `mods` folder. File
 
 </div>
 
-[loader]: https://github.com/APOTHEKKER/GrandTheftMenu/releases/download/v1.0.4/GTM-Remote-Loader_v1.2.2.exe
-[zip-pc]: https://github.com/APOTHEKKER/GrandTheftMenu/releases/download/v1.0.4/GTM_v1.0.4_PC-XBOX.zip
+[loader]: https://github.com/APOTHEKKER/GrandTheftMenu/releases/download/v1.0.5/GTM-Remote-Loader_v1.2.2.exe
+[zip-pc]: https://github.com/APOTHEKKER/GrandTheftMenu/releases/download/v1.0.5/GTM_v1.0.5_PC-XBOX.zip
