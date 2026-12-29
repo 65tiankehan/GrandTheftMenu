@@ -5,7 +5,7 @@ set -euo pipefail
 dist=$(cd "${1:?usage: sftp.sh <dist folder>}" && pwd)
 : "${SFTP_HOST:?missing}" "${SFTP_USER:?missing}" "${LFTP_PASSWORD:?missing}" "${KNOWN_HOSTS:?missing}"
 [ -s "$dist/index.html" ] || { echo "no built site in $dist"; exit 1; }
-[ -s "$dist/guard.php" ] && [ -s "$dist/.htaccess" ] || { echo "incomplete browser guard"; exit 1; }
+[ -s "$dist/guard.php" ] && [ -s "$dist/rate.php" ] && [ -s "$dist/.htaccess" ] || { echo "incomplete browser guard"; exit 1; }
 tmp=$(mktemp -d)
 trap 'rm -rf -- "$tmp"' EXIT
 printf '%s\n' "$KNOWN_HOSTS" > "$tmp/known_hosts"
@@ -36,6 +36,7 @@ done | run
 if [ -n "$dry" ]; then echo "dry run: index.html and the clean-up skipped"; exit 0; fi
 # The PHP guard is not fingerprinted and can change without changing size.
 echo "put \"$dist/guard.php\" -o guard.php" | run
+echo "put \"$dist/rate.php\" -o rate.php" | run
 echo "put \"$dist/index.html\" -o index.html" | run
 if ! cmp -s "$tmp/remote.conf" "$tmp/site.conf"; then
   echo "put \"$tmp/site.conf\" -o .htaccess" | run

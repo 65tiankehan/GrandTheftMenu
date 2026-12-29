@@ -7,6 +7,7 @@ import { LocaleProvider } from './Locale.jsx'
 import PlatformEntry from './PlatformEntry.jsx'
 import MusicPlayer from './ui/MusicPlayer.jsx'
 import Toaster from './ui/Toaster.jsx'
+import RatePrompt from './ui/RatePrompt.jsx'
 import Nav from './sections/Nav.jsx'
 import Hero from './sections/Hero.jsx'
 import Features from './sections/Features.jsx'
@@ -91,6 +92,7 @@ function SiteContent() {
       </main>
       <Footer />
       <Toaster />
+      <RatePrompt />
     </LiveMenuProvider>
   )
 }

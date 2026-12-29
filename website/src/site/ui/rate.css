@@ -1,0 +1,25 @@
+.rate {
+  margin: auto;
+  width: min(420px, calc(100vw - 32px));
+  max-height: calc(100dvh - 32px);
+  padding: 24px;
+  color: inherit;
+  background: #0f0915;
+  border: 1px solid rgba(255, 24, 139, 0.45);
+  text-align: center;
+}
+.rate[open] { display: grid; gap: 12px; justify-items: center; }
+.rate::backdrop { background: rgba(5, 3, 10, 0.75); backdrop-filter: blur(4px); }
+.rate h2 { font-size: 1.35rem; font-weight: 700; }
+.rate-heart { font-size: 2.4rem; line-height: 1; color: #ff188b; text-shadow: 0 0 18px rgba(255, 24, 139, 0.6); }
+.rate fieldset { display: grid; gap: 10px; justify-items: center; border: 0; padding: 0; min-width: 0; }
+.rate legend { margin: 6px auto 8px; font-weight: 600; }
+.rate-stars { display: flex; justify-content: center; }
+.rate-stars label { position: relative; min-width: 38px; cursor: pointer; font-size: 1.9rem; line-height: 1.3; color: #5b5066; }
+.rate-stars label.is-on { color: #ffc43d; }
+.rate-stars .rate-zero { font-size: 1rem; line-height: 2.5; font-weight: 700; margin-right: 6px; }
+.rate-stars .rate-zero:has(:checked) { color: #ff188b; }
+.rate-stars label:has(:focus-visible) { outline: 2px solid #ff188b; border-radius: 6px; }
+.rate-stars input { position: absolute; inset: 0; opacity: 0; cursor: pointer; }
+.rate fieldset .btn:disabled { opacity: 0.45; cursor: default; }
+.rate-note { font-size: 0.82rem; opacity: 0.7; }

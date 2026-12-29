@@ -263,6 +263,35 @@ function Select-Runner {
     return $runner
 }
 
+function Invoke-GtmFeedback {
+    # Optional: a GitHub star and a 0-6 rating. Never changes the result of the installation.
+    if ($env:GTM_NO_PAUSE -or [Console]::IsInputRedirected) { return }
+    $done = Join-Path $env:LOCALAPPDATA 'GTM\rated.txt'
+    if (Test-Path -LiteralPath $done) { return }
+    $answered = $false
+    Write-Host ''
+    Say '  <3  Enjoying Grand Theft Menu? Leave us a heart on GitHub.' 'Magenta'
+    $open = Read-Host '   Open the page now? Then click "Star" at the top right. [y/N]'
+    if ("$open".Trim() -match '^(y|yes|j|ja)$') {
+        Start-Process "https://github.com/$repo"
+        $answered = $true
+    }
+    $stars = "$(Read-Host '   Your rating from 0 to 6 stars (Enter = not now)')".Trim()
+    if ($stars -match '^[0-6]$') {
+        try {
+            $reply = Invoke-WebRequest -UseBasicParsing -TimeoutSec 8 -Method Post -Uri 'https://grandtheftmenu.com/rate.php' `
+                -Body @{ stars = $stars; source = 'installer'; lang = (Get-Culture).TwoLetterISOLanguageName }
+            if ($reply.StatusCode -ne 204) { throw 'not stored' }
+            Say '   Thank you for your rating!' 'Green'
+            $answered = $true
+        } catch { Say '   The rating could not be sent. Your installation is not affected.' 'Yellow' }
+    }
+    if ($answered) {
+        [IO.Directory]::CreateDirectory((Split-Path -Parent $done)) | Out-Null
+        [IO.File]::WriteAllText($done, 'done')
+    }
+}
+
 function Assert-RunnerClosed($runner) {
     foreach ($process in @(Get-Process -Name $runner.Name -ErrorAction SilentlyContinue)) {
         if (!$process.Path -or $process.Path -eq $runner.Exe) { throw "Close $($runner.Name).exe in the selected installation before continuing." }
@@ -412,6 +441,7 @@ try {
         Remove-Item -LiteralPath $temp -Recurse -Force -ErrorAction SilentlyContinue
     }
 }
+if ($complete) { try { Invoke-GtmFeedback } catch { } }
 if (!$env:GTM_NO_PAUSE) {
     Write-Host ''
     Write-Host 'Press any key to close this window...' -NoNewline -ForegroundColor DarkGray
