@@ -24,14 +24,22 @@ run() {   # one lftp session; the commands come from stdin
 echo "get index.html -o $tmp/remote.html" | run || { echo "no index.html in the folder on the server, nothing uploaded"; exit 1; }
 grep -q GrandTheftMenu "$tmp/remote.html" || { echo "the folder on the server is not the website's folder, nothing uploaded"; exit 1; }
 
+# The web root is shared. Keep locally configured policies and redirects on the host.
+echo "get .htaccess -o $tmp/remote.conf" | run
+awk -f "$(dirname "$0")/server-rules.awk" "$tmp/remote.conf" "$dist/.htaccess" > "$tmp/site.conf"
+
 dry=; [ "${DRY_RUN:-}" = true ] && dry=--dry-run
-# --ignore-time: every build has new file times; hashed assets and downloads differ by name, the rest by size.
-echo "mirror -R $dry --verbose --ignore-time --no-perms --parallel=3 --exclude ^guard\\.php\$ --exclude ^\\.htaccess\$ --exclude ^index\\.html\$ \"$dist\" ." | run
+# Only upload directories owned by this site, even when dist contains other apps.
+for dir in assets downloads fonts ui; do
+  echo "mirror -R $dry --verbose --ignore-time --no-perms --parallel=3 \"$dist/$dir\" \"$dir\""
+done | run
 if [ -n "$dry" ]; then echo "dry run: index.html and the clean-up skipped"; exit 0; fi
 # The PHP guard is not fingerprinted and can change without changing size.
 echo "put \"$dist/guard.php\" -o guard.php" | run
 echo "put \"$dist/index.html\" -o index.html" | run
-if [ -f "$dist/.htaccess" ]; then echo "put \"$dist/.htaccess\" -o .htaccess" | run; fi
+if ! cmp -s "$tmp/remote.conf" "$tmp/site.conf"; then
+  echo "put \"$tmp/site.conf\" -o .htaccess" | run
+fi
 
 # Copies of older releases (about 200 MB each). Only files named like the build names them.
 echo "cls -1 downloads/" | run > "$tmp/list"

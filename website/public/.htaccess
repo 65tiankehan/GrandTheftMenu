@@ -15,6 +15,7 @@
 <IfModule mod_setenvif.c>
   SetEnvIf HTTPS "^on$" GTM_HTTPS
   SetEnvIf X-Forwarded-Proto "^https$" GTM_HTTPS
+  # Server-local policy exceptions
 </IfModule>
 
 <IfModule mod_headers.c>
@@ -22,9 +23,9 @@
   Header always set Strict-Transport-Security "max-age=31536000" env=GTM_HTTPS
   Header always set X-Content-Type-Options "nosniff"
   Header always set X-Frame-Options "DENY"
-  Header always set Referrer-Policy "strict-origin-when-cross-origin"
+  Header always set Referrer-Policy "strict-origin-when-cross-origin" env=!GTM_OWN_POLICY
   Header always set Permissions-Policy "camera=(), microphone=(), geolocation=(), payment=(), usb=()"
-  Header always set Content-Security-Policy "default-src 'self'; script-src 'self' https://www.youtube.com https://www.youtube-nocookie.com https://s.ytimg.com; style-src 'self' 'unsafe-inline'; img-src 'self' data: https://i.ytimg.com; font-src 'self'; connect-src 'self' https://api.github.com https://api.visitorbadge.io https://www.youtube.com https://www.youtube-nocookie.com; frame-src https://www.youtube.com https://www.youtube-nocookie.com; media-src 'none'; object-src 'none'; base-uri 'self'; form-action 'self'; frame-ancestors 'none'; upgrade-insecure-requests"
+  Header always set Content-Security-Policy "default-src 'self'; script-src 'self' https://www.youtube.com https://www.youtube-nocookie.com https://s.ytimg.com; style-src 'self' 'unsafe-inline'; img-src 'self' data: https://i.ytimg.com; font-src 'self'; connect-src 'self' https://api.github.com https://api.visitorbadge.io https://www.youtube.com https://www.youtube-nocookie.com; frame-src https://www.youtube.com https://www.youtube-nocookie.com; media-src 'none'; object-src 'none'; base-uri 'self'; form-action 'self'; frame-ancestors 'none'; upgrade-insecure-requests" env=!GTM_OWN_POLICY
 </IfModule>
 
 # Route the page and every locally mirrored release through the same gate.
@@ -33,3 +34,4 @@ RewriteEngine On
 RewriteRule ^(?:index\.html)?$ guard.php [END,QSD,NC]
 RewriteRule ^downloads/([a-f0-9]{64})\.bin$ guard.php?file=$1 [END,NC]
 RewriteRule ^downloads(?:/|$) - [F,NC]
+# Server-local redirects

@@ -1,2 +1,10 @@
 node_modules/
 dist/
+/*private/
+*.enc
+*.key
+
+# Only the site's own asset folders belong in the public build.
+/public/*/
+!/public/fonts/
+!/public/ui/
