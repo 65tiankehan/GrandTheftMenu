@@ -14,6 +14,16 @@ Stable releases since v0.8.0 include PS5 and PC/XBOX packages. Pre-releases may 
 
 ---
 
+## 🏷️ v1.0.3 — 2026-12-29
+
+- ✨ **PS5** · Superpowers have sounds: heat vision, charge blast, impacts, hero flight, super strength and Fus Ro Dah. New row **Power volume %**.
+- ✨ **PC/XBOX** · German is built in. Launch, impact, stomp and shout have their own sounds.
+- 🐛 **PS5 · PC/XBOX** · You no longer stay frozen after a teleport. ([#32](https://github.com/APOTHEKKER/GrandTheftMenu/issues/32))
+- 🔧 **PS5** · Game copies with execute-only code now get a clear message; nothing is changed there. ([#21](https://github.com/APOTHEKKER/GrandTheftMenu/issues/21))
+- ⚠️ The game can still crash while using superpowers.
+
+---
+
 ## 🏷️ v1.0.2 — 2026-12-28
 
 - ✨ **PC/XBOX · Vodka Continued** · GTM Host and the installer recognize the runner. Keep its experimental Native Renderer off. ([#33](https://github.com/APOTHEKKER/GrandTheftMenu/issues/33))

@@ -78,6 +78,38 @@ export const FEATURES_VERSION = {
 
 export const CHANGELOG = [
  {
+  "version": "v1.0.3",
+  "date": "2026-12-29",
+  "title": "",
+  "groups": [
+   {
+    "title": "",
+    "items": [
+     {
+      "kind": "new",
+      "text": "**PS5** · Superpowers have sounds: heat vision, charge blast, impacts, hero flight, super strength and Fus Ro Dah. New row **Power volume %**."
+     },
+     {
+      "kind": "new",
+      "text": "**PC/XBOX** · German is built in. Launch, impact, stomp and shout have their own sounds."
+     },
+     {
+      "kind": "fixed",
+      "text": "**PS5 · PC/XBOX** · You no longer stay frozen after a teleport. ([#32](https://github.com/APOTHEKKER/GrandTheftMenu/issues/32))"
+     },
+     {
+      "kind": "changed",
+      "text": "**PS5** · Game copies with execute-only code now get a clear message; nothing is changed there. ([#21](https://github.com/APOTHEKKER/GrandTheftMenu/issues/21))"
+     },
+     {
+      "kind": "known",
+      "text": "The game can still crash while using superpowers."
+     }
+    ]
+   }
+  ]
+ },
+ {
   "version": "v1.0.2",
   "date": "2026-12-28",
   "title": "",
@@ -1977,6 +2009,12 @@ export const FEATURE_CATEGORIES = [
       "range": "5 to 100"
      },
      {
+      "name": "Power volume %",
+      "type": "value",
+      "desc": "Volume of the superpower sounds. 0 is silent.",
+      "range": "0 to 100"
+     },
+     {
       "name": "Speed HUD",
       "type": "toggle",
       "desc": "Show your speed in km/h during super speed or slow motion."
@@ -2369,7 +2407,7 @@ export const FEATURE_CATEGORIES = [
     ]
    }
   ],
-  "count": 119
+  "count": 120
  },
  {
   "emoji": "🔫",
@@ -7551,85 +7589,178 @@ export const RELEASES_FALLBACK = [
  {
   "assets": [
    {
-    "digest": "sha256:c38d978a58ac9bbdd50084c8d1e603b234df146e8df290fd15b2e454b34810c2",
+    "digest": "sha256:a045422407af09af2b9ea6fbb761948d58981787eb7faa54cf4c4fa0d34b4c22",
     "downloads": 0,
     "name": "GTM+VT_1002_Loader.elf",
-    "size": 54253760,
-    "url": "https://github.com/APOTHEKKER/GrandTheftMenu/releases/download/v1.0.2/GTM%2BVT_1002_Loader.elf"
+    "size": 54270144,
+    "url": "https://github.com/APOTHEKKER/GrandTheftMenu/releases/download/v1.0.3/GTM%2BVT_1002_Loader.elf"
    },
    {
-    "digest": "sha256:d571f10e810b7ea42753e8e348f24adcf2fe56bec370c8ccde90f3fed56e8706",
+    "digest": "sha256:df7cc4eccc175635199120f276951bef01a4830c31addcff993d205b083ef69c",
     "downloads": 0,
     "name": "GTM+VT_1003_Loader.elf",
     "size": 54253624,
-    "url": "https://github.com/APOTHEKKER/GrandTheftMenu/releases/download/v1.0.2/GTM%2BVT_1003_Loader.elf"
+    "url": "https://github.com/APOTHEKKER/GrandTheftMenu/releases/download/v1.0.3/GTM%2BVT_1003_Loader.elf"
    },
    {
     "digest": "sha256:cab357c2aaac83f7ef6251a320978259c51335245fbfc37a9a6daeeb889f4bb6",
     "downloads": 0,
     "name": "GTM-Remote-Loader_v1.2.2.exe",
     "size": 9263616,
-    "url": "https://github.com/APOTHEKKER/GrandTheftMenu/releases/download/v1.0.2/GTM-Remote-Loader_v1.2.2.exe"
+    "url": "https://github.com/APOTHEKKER/GrandTheftMenu/releases/download/v1.0.3/GTM-Remote-Loader_v1.2.2.exe"
    },
    {
-    "digest": "sha256:878469472621aff57860492b15d7720ba4cb05a52f099dda589197ec255bb231",
+    "digest": "sha256:3ea3c3a9a4861b7f151d9e91b553d2c611a4a58f5249ed15870f3d5cebc311e5",
     "downloads": 0,
     "name": "GTM_1002.elf",
-    "size": 53580752,
-    "url": "https://github.com/APOTHEKKER/GrandTheftMenu/releases/download/v1.0.2/GTM_1002.elf"
+    "size": 53587232,
+    "url": "https://github.com/APOTHEKKER/GrandTheftMenu/releases/download/v1.0.3/GTM_1002.elf"
    },
    {
-    "digest": "sha256:4da20b46c7268dfa6865477410547930326dd41d2017fb094e731308e7a44055",
+    "digest": "sha256:c62bc63d9e9c19aabd353fa3a5f685b0ea1aa4ff519d5ac14e6b03bcd5a4110c",
     "downloads": 0,
     "name": "GTM_1002_Loader.elf",
     "size": 53712624,
-    "url": "https://github.com/APOTHEKKER/GrandTheftMenu/releases/download/v1.0.2/GTM_1002_Loader.elf"
+    "url": "https://github.com/APOTHEKKER/GrandTheftMenu/releases/download/v1.0.3/GTM_1002_Loader.elf"
    },
    {
-    "digest": "sha256:8cde1708d55785bf29d658838ffc537f18e63c1227d575a89d88bae34dacec6e",
+    "digest": "sha256:a66f638190dd016cec16407585d8888591f8f18f49f639d17262c8c0fff77a75",
     "downloads": 0,
     "name": "GTM_1003.elf",
-    "size": 53569488,
-    "url": "https://github.com/APOTHEKKER/GrandTheftMenu/releases/download/v1.0.2/GTM_1003.elf"
+    "size": 53573912,
+    "url": "https://github.com/APOTHEKKER/GrandTheftMenu/releases/download/v1.0.3/GTM_1003.elf"
    },
    {
-    "digest": "sha256:60bcf5b750139c43d6f03bbb448f2e79c6c9d7b0d6ba2d7127483febe680d034",
+    "digest": "sha256:42a256e602cbaafda722e77978ba0e0ca02d614d29fb03e92211727dbec3d553",
     "downloads": 0,
     "name": "GTM_1003_Loader.elf",
-    "size": 53696112,
-    "url": "https://github.com/APOTHEKKER/GrandTheftMenu/releases/download/v1.0.2/GTM_1003_Loader.elf"
+    "size": 53712496,
+    "url": "https://github.com/APOTHEKKER/GrandTheftMenu/releases/download/v1.0.3/GTM_1003_Loader.elf"
    },
    {
     "digest": "sha256:9b2965a9ae6d675d7cd2853e36745c74ec25427bccbd99a0c037767756df6c6e",
     "downloads": 0,
     "name": "GTM_PC_Installer.bat",
     "size": 30189,
+    "url": "https://github.com/APOTHEKKER/GrandTheftMenu/releases/download/v1.0.3/GTM_PC_Installer.bat"
+   },
+   {
+    "digest": "sha256:c3530b233349a097007d99e6e2aa8cf4794940b99fc9811ffabc3f511f47cb29",
+    "downloads": 0,
+    "name": "GTM_v1.0.3_PC-XBOX.zip",
+    "size": 36534154,
+    "url": "https://github.com/APOTHEKKER/GrandTheftMenu/releases/download/v1.0.3/GTM_v1.0.3_PC-XBOX.zip"
+   },
+   {
+    "digest": "sha256:6941ad5eb1c0456dff16517ccd0784ad86e907926d5af76142e9ac693dde6c4d",
+    "downloads": 0,
+    "name": "GTM_v1.0.3_PS5-01.003.001.zip",
+    "size": 108524950,
+    "url": "https://github.com/APOTHEKKER/GrandTheftMenu/releases/download/v1.0.3/GTM_v1.0.3_PS5-01.003.001.zip"
+   },
+   {
+    "digest": "sha256:87ab1dea7d52b74d64998d595df6edb3c5f88ca128bd4b3d37f14bfaffcd9c0d",
+    "downloads": 0,
+    "name": "GTM_v1.0.3_PS5.zip",
+    "size": 108544098,
+    "url": "https://github.com/APOTHEKKER/GrandTheftMenu/releases/download/v1.0.3/GTM_v1.0.3_PS5.zip"
+   },
+   {
+    "digest": "sha256:8c2672316a1a367d7d1bae44bc03aa387c808f5e8251a381e24c7d7b8efff270",
+    "downloads": 0,
+    "name": "SHA256SUMS.txt",
+    "size": 960,
+    "url": "https://github.com/APOTHEKKER/GrandTheftMenu/releases/download/v1.0.3/SHA256SUMS.txt"
+   }
+  ],
+  "date": "2026-12-29T02:02:26Z",
+  "name": "GTM [v1.0.3] – PS5 & PC (XBOX) (XBOX)",
+  "prerelease": false,
+  "tag": "v1.0.3",
+  "url": "https://github.com/APOTHEKKER/GrandTheftMenu/releases/tag/v1.0.3"
+ },
+ {
+  "assets": [
+   {
+    "digest": "sha256:c38d978a58ac9bbdd50084c8d1e603b234df146e8df290fd15b2e454b34810c2",
+    "downloads": 30,
+    "name": "GTM+VT_1002_Loader.elf",
+    "size": 54253760,
+    "url": "https://github.com/APOTHEKKER/GrandTheftMenu/releases/download/v1.0.2/GTM%2BVT_1002_Loader.elf"
+   },
+   {
+    "digest": "sha256:d571f10e810b7ea42753e8e348f24adcf2fe56bec370c8ccde90f3fed56e8706",
+    "downloads": 49,
+    "name": "GTM+VT_1003_Loader.elf",
+    "size": 54253624,
+    "url": "https://github.com/APOTHEKKER/GrandTheftMenu/releases/download/v1.0.2/GTM%2BVT_1003_Loader.elf"
+   },
+   {
+    "digest": "sha256:cab357c2aaac83f7ef6251a320978259c51335245fbfc37a9a6daeeb889f4bb6",
+    "downloads": 65,
+    "name": "GTM-Remote-Loader_v1.2.2.exe",
+    "size": 9263616,
+    "url": "https://github.com/APOTHEKKER/GrandTheftMenu/releases/download/v1.0.2/GTM-Remote-Loader_v1.2.2.exe"
+   },
+   {
+    "digest": "sha256:878469472621aff57860492b15d7720ba4cb05a52f099dda589197ec255bb231",
+    "downloads": 21,
+    "name": "GTM_1002.elf",
+    "size": 53580752,
+    "url": "https://github.com/APOTHEKKER/GrandTheftMenu/releases/download/v1.0.2/GTM_1002.elf"
+   },
+   {
+    "digest": "sha256:4da20b46c7268dfa6865477410547930326dd41d2017fb094e731308e7a44055",
+    "downloads": 20,
+    "name": "GTM_1002_Loader.elf",
+    "size": 53712624,
+    "url": "https://github.com/APOTHEKKER/GrandTheftMenu/releases/download/v1.0.2/GTM_1002_Loader.elf"
+   },
+   {
+    "digest": "sha256:8cde1708d55785bf29d658838ffc537f18e63c1227d575a89d88bae34dacec6e",
+    "downloads": 31,
+    "name": "GTM_1003.elf",
+    "size": 53569488,
+    "url": "https://github.com/APOTHEKKER/GrandTheftMenu/releases/download/v1.0.2/GTM_1003.elf"
+   },
+   {
+    "digest": "sha256:60bcf5b750139c43d6f03bbb448f2e79c6c9d7b0d6ba2d7127483febe680d034",
+    "downloads": 43,
+    "name": "GTM_1003_Loader.elf",
+    "size": 53696112,
+    "url": "https://github.com/APOTHEKKER/GrandTheftMenu/releases/download/v1.0.2/GTM_1003_Loader.elf"
+   },
+   {
+    "digest": "sha256:9b2965a9ae6d675d7cd2853e36745c74ec25427bccbd99a0c037767756df6c6e",
+    "downloads": 22,
+    "name": "GTM_PC_Installer.bat",
+    "size": 30189,
     "url": "https://github.com/APOTHEKKER/GrandTheftMenu/releases/download/v1.0.2/GTM_PC_Installer.bat"
    },
    {
     "digest": "sha256:24795a6257f818e6870f52cc02e04389cd9eb307718c8057176280b8ed8db30b",
-    "downloads": 0,
+    "downloads": 112,
     "name": "GTM_v1.0.2_PC-XBOX.zip",
     "size": 36505364,
     "url": "https://github.com/APOTHEKKER/GrandTheftMenu/releases/download/v1.0.2/GTM_v1.0.2_PC-XBOX.zip"
    },
    {
     "digest": "sha256:8844876deea42907b6ae8929d4295dd2877819efbbc689e6e853a69f65b1a2a0",
-    "downloads": 0,
+    "downloads": 72,
     "name": "GTM_v1.0.2_PS5-01.003.001.zip",
     "size": 108504015,
     "url": "https://github.com/APOTHEKKER/GrandTheftMenu/releases/download/v1.0.2/GTM_v1.0.2_PS5-01.003.001.zip"
    },
    {
     "digest": "sha256:2ca493c5fcb16eb45b48fbd304938bb04f3f8383bc7895a3ed43cc91cce8fe9b",
-    "downloads": 0,
+    "downloads": 40,
     "name": "GTM_v1.0.2_PS5.zip",
     "size": 108521888,
     "url": "https://github.com/APOTHEKKER/GrandTheftMenu/releases/download/v1.0.2/GTM_v1.0.2_PS5.zip"
    },
    {
     "digest": "sha256:d52119dca95c04cef7a480f389417c49927d119c5d77003dbc70a5cec4ab037c",
-    "downloads": 0,
+    "downloads": 54,
     "name": "SHA256SUMS.txt",
     "size": 960,
     "url": "https://github.com/APOTHEKKER/GrandTheftMenu/releases/download/v1.0.2/SHA256SUMS.txt"
@@ -7652,7 +7783,7 @@ export const RELEASES_FALLBACK = [
    },
    {
     "digest": "sha256:b2af2bf3c6a755409aaa6332f6ef15ca2cdda29ec07a615a281ca65cab549885",
-    "downloads": 178,
+    "downloads": 180,
     "name": "GTM_1003_JP_Loader.elf",
     "size": 53696112,
     "url": "https://github.com/APOTHEKKER/GrandTheftMenu/releases/download/v1.0.2-jp.1/GTM_1003_JP_Loader.elf"
@@ -7675,35 +7806,35 @@ export const RELEASES_FALLBACK = [
   "assets": [
    {
     "digest": "sha256:c38d978a58ac9bbdd50084c8d1e603b234df146e8df290fd15b2e454b34810c2",
-    "downloads": 148,
+    "downloads": 149,
     "name": "GTM+VT_1002_Loader.elf",
     "size": 54253760,
     "url": "https://github.com/APOTHEKKER/GrandTheftMenu/releases/download/v1.0.1/GTM%2BVT_1002_Loader.elf"
    },
    {
     "digest": "sha256:d571f10e810b7ea42753e8e348f24adcf2fe56bec370c8ccde90f3fed56e8706",
-    "downloads": 231,
+    "downloads": 232,
     "name": "GTM+VT_1003_Loader.elf",
     "size": 54253624,
     "url": "https://github.com/APOTHEKKER/GrandTheftMenu/releases/download/v1.0.1/GTM%2BVT_1003_Loader.elf"
    },
    {
     "digest": "sha256:cab357c2aaac83f7ef6251a320978259c51335245fbfc37a9a6daeeb889f4bb6",
-    "downloads": 28,
+    "downloads": 41,
     "name": "GTM-Remote-Loader_v1.2.2.exe",
     "size": 9263616,
     "url": "https://github.com/APOTHEKKER/GrandTheftMenu/releases/download/v1.0.1/GTM-Remote-Loader_v1.2.2.exe"
    },
    {
     "digest": "sha256:878469472621aff57860492b15d7720ba4cb05a52f099dda589197ec255bb231",
-    "downloads": 71,
+    "downloads": 73,
     "name": "GTM_1002.elf",
     "size": 53580752,
     "url": "https://github.com/APOTHEKKER/GrandTheftMenu/releases/download/v1.0.1/GTM_1002.elf"
    },
    {
     "digest": "sha256:4da20b46c7268dfa6865477410547930326dd41d2017fb094e731308e7a44055",
-    "downloads": 126,
+    "downloads": 127,
     "name": "GTM_1002_Loader.elf",
     "size": 53712624,
     "url": "https://github.com/APOTHEKKER/GrandTheftMenu/releases/download/v1.0.1/GTM_1002_Loader.elf"
@@ -7731,28 +7862,28 @@ export const RELEASES_FALLBACK = [
    },
    {
     "digest": "sha256:378b23f37a6392df64e06dc5d1f4fa1897be6c059734262cf765d1439b0592c3",
-    "downloads": 894,
+    "downloads": 922,
     "name": "GTM_v1.0.1_PC-XBOX.zip",
     "size": 36505313,
     "url": "https://github.com/APOTHEKKER/GrandTheftMenu/releases/download/v1.0.1/GTM_v1.0.1_PC-XBOX.zip"
    },
    {
     "digest": "sha256:cde56b07f1224d29e762f9ee4ba58fbf60a19e12d737f2ed6aa11c76f46ae713",
-    "downloads": 756,
+    "downloads": 764,
     "name": "GTM_v1.0.1_PS5-01.003.001.zip",
     "size": 108503987,
     "url": "https://github.com/APOTHEKKER/GrandTheftMenu/releases/download/v1.0.1/GTM_v1.0.1_PS5-01.003.001.zip"
    },
    {
     "digest": "sha256:73c00f8e1f3b356498df3f9468cd04be694b113949cb0fb1c7c51bc8d041cc9f",
-    "downloads": 357,
+    "downloads": 363,
     "name": "GTM_v1.0.1_PS5.zip",
     "size": 108521861,
     "url": "https://github.com/APOTHEKKER/GrandTheftMenu/releases/download/v1.0.1/GTM_v1.0.1_PS5.zip"
    },
    {
     "digest": "sha256:34a7d1a193cd64d81246acf93057ec187542db812f4495c5ff5947316114ff40",
-    "downloads": 40,
+    "downloads": 94,
     "name": "SHA256SUMS.txt",
     "size": 960,
     "url": "https://github.com/APOTHEKKER/GrandTheftMenu/releases/download/v1.0.1/SHA256SUMS.txt"
@@ -7838,7 +7969,7 @@ export const RELEASES_FALLBACK = [
    },
    {
     "digest": "sha256:65afbf4464522604b7ac80f5d34d5af353da016dfc0fb205dcb8634b95363813",
-    "downloads": 2,
+    "downloads": 3,
     "name": "SHA256SUMS.txt",
     "size": 865,
     "url": "https://github.com/APOTHEKKER/GrandTheftMenu/releases/download/v1.0.0/SHA256SUMS.txt"
@@ -7868,7 +7999,7 @@ export const RELEASES_FALLBACK = [
    },
    {
     "digest": "sha256:ad23d1eca6418615afc6e1429887e0847e5e680e9022e55380707c271b2a8a0b",
-    "downloads": 556,
+    "downloads": 557,
     "name": "GTM_1003_Loader.elf",
     "size": 43521840,
     "url": "https://github.com/APOTHEKKER/GrandTheftMenu/releases/download/v0.9.10/GTM_1003_Loader.elf"
@@ -8139,21 +8270,21 @@ export const RELEASES_FALLBACK = [
   "assets": [
    {
     "digest": "sha256:e6c2cf469c6905a990431bede2cc990d4593c153176787622280877425d8788f",
-    "downloads": 560,
+    "downloads": 568,
     "name": "GTM+VT_Loader.elf",
     "size": 43882880,
     "url": "https://github.com/APOTHEKKER/GrandTheftMenu/releases/download/v0.9.0/GTM%2BVT_Loader.elf"
    },
    {
     "digest": "sha256:a2a79e368acd31378f15f1d1a272750cb6a713b61d73e75f1e490bef0ec78503",
-    "downloads": 281,
+    "downloads": 283,
     "name": "GTM.elf",
     "size": 43248200,
     "url": "https://github.com/APOTHEKKER/GrandTheftMenu/releases/download/v0.9.0/GTM.elf"
    },
    {
     "digest": "sha256:ebef47e80f4861ebb0b1aa918d870c47f4dc93992f12a4213811c90c95eebbdb",
-    "downloads": 421,
+    "downloads": 426,
     "name": "GTM_Loader.elf",
     "size": 43374512,
     "url": "https://github.com/APOTHEKKER/GrandTheftMenu/releases/download/v0.9.0/GTM_Loader.elf"
@@ -8167,21 +8298,21 @@ export const RELEASES_FALLBACK = [
    },
    {
     "digest": "sha256:ac16afbbe27014c533717a880bba69be3a95baa8cf3e51930f9407f0a8209711",
-    "downloads": 3188,
+    "downloads": 3189,
     "name": "GTM_v0.9.0_PC-XBOX.zip",
     "size": 34101478,
     "url": "https://github.com/APOTHEKKER/GrandTheftMenu/releases/download/v0.9.0/GTM_v0.9.0_PC-XBOX.zip"
    },
    {
     "digest": "sha256:ff353d01756a16d48188d108cb9608d04f7bd043699b74899572e3cb209067d6",
-    "downloads": 675,
+    "downloads": 694,
     "name": "GTM_v0.9.0_PS5.zip",
     "size": 101036131,
     "url": "https://github.com/APOTHEKKER/GrandTheftMenu/releases/download/v0.9.0/GTM_v0.9.0_PS5.zip"
    },
    {
     "digest": "sha256:64636ac4a0df1a21d6711a78b694ce58eacd8831212fb7a5d32f1e8e8a757e82",
-    "downloads": 1294,
+    "downloads": 1295,
     "name": "SHA256SUMS.txt",
     "size": 500,
     "url": "https://github.com/APOTHEKKER/GrandTheftMenu/releases/download/v0.9.0/SHA256SUMS.txt"
@@ -8220,42 +8351,42 @@ export const RELEASES_FALLBACK = [
   "assets": [
    {
     "digest": "sha256:2634bbd2b9aad345bb0d29eb60c9055bb91d2e46e00a3e3f09a8a362fee7d2b6",
-    "downloads": 467,
+    "downloads": 470,
     "name": "GTM.elf",
     "size": 28522280,
     "url": "https://github.com/APOTHEKKER/GrandTheftMenu/releases/download/v0.8.6/GTM.elf"
    },
    {
     "digest": "sha256:94c59ed7c562acf9b0fcb337ff00677ed5ba90200eb0346d7b8273cfa67c0f33",
-    "downloads": 462,
+    "downloads": 464,
     "name": "GTM_Loader.elf",
     "size": 29153528,
     "url": "https://github.com/APOTHEKKER/GrandTheftMenu/releases/download/v0.8.6/GTM_Loader.elf"
    },
    {
     "digest": "sha256:fd844b804fe7ee28e745d3b2912afd16f7802634cc6795baf743259b888caef8",
-    "downloads": 1611,
+    "downloads": 1626,
     "name": "GTM_PC_Installer.bat",
     "size": 30058,
     "url": "https://github.com/APOTHEKKER/GrandTheftMenu/releases/download/v0.8.6/GTM_PC_Installer.bat"
    },
    {
     "digest": "sha256:b15e9d8f4da4e4841f5695d96a362da9e2f033dfc9754eaeb533001e0e8800fb",
-    "downloads": 4368,
+    "downloads": 4388,
     "name": "GTM_v0.8.6_PC-XBOX.zip",
     "size": 20042321,
     "url": "https://github.com/APOTHEKKER/GrandTheftMenu/releases/download/v0.8.6/GTM_v0.8.6_PC-XBOX.zip"
    },
    {
     "digest": "sha256:20534634cadc1eb08f4cc3c7be9ddbaa24655abd898a75d229a6b5c41f798aa3",
-    "downloads": 399,
+    "downloads": 402,
     "name": "GTM_v0.8.6_PS5.zip",
     "size": 39540785,
     "url": "https://github.com/APOTHEKKER/GrandTheftMenu/releases/download/v0.8.6/GTM_v0.8.6_PS5.zip"
    },
    {
     "digest": "sha256:f3271b27ae3eb6935ac81e557615cf10a8794e6b94496eba75938112828edfea",
-    "downloads": 1021,
+    "downloads": 1023,
     "name": "SHA256SUMS.txt",
     "size": 416,
     "url": "https://github.com/APOTHEKKER/GrandTheftMenu/releases/download/v0.8.6/SHA256SUMS.txt"
@@ -8292,14 +8423,14 @@ export const RELEASES_FALLBACK = [
    },
    {
     "digest": "sha256:7cc356975c2dbe08b63157ad5146f9435eaf6d2e4df0d59fbad04bb10f7033fa",
-    "downloads": 218,
+    "downloads": 219,
     "name": "GTM_v0.8.5_PC-XBOX.zip",
     "size": 20755032,
     "url": "https://github.com/APOTHEKKER/GrandTheftMenu/releases/download/v0.8.5/GTM_v0.8.5_PC-XBOX.zip"
    },
    {
     "digest": "sha256:cbf3440e629f04595e25aa76da9ca849d625902118c69e8cd424252003ac426f",
-    "downloads": 47,
+    "downloads": 48,
     "name": "GTM_v0.8.5_PS5.zip",
     "size": 40944194,
     "url": "https://github.com/APOTHEKKER/GrandTheftMenu/releases/download/v0.8.5/GTM_v0.8.5_PS5.zip"
@@ -8350,7 +8481,7 @@ export const RELEASES_FALLBACK = [
    },
    {
     "digest": "sha256:e815036c5691583459a21135cdb01a47fb65345f18bfa4f72c002b73ca2a8a73",
-    "downloads": 1230,
+    "downloads": 1231,
     "name": "GTM_v0.8.2_PC-XBOX.zip",
     "size": 19644682,
     "url": "https://github.com/APOTHEKKER/GrandTheftMenu/releases/download/v0.8.2/GTM_v0.8.2_PC-XBOX.zip"
@@ -8408,7 +8539,7 @@ export const RELEASES_FALLBACK = [
    },
    {
     "digest": "sha256:ceb69dbb7129cc21da080f338922b4d4da518f760864c04dc46c17eab7ae056a",
-    "downloads": 2410,
+    "downloads": 2412,
     "name": "GTM_v0.8.0_PC-XBOX.zip",
     "size": 19158692,
     "url": "https://github.com/APOTHEKKER/GrandTheftMenu/releases/download/v0.8.0/GTM_v0.8.0_PC-XBOX.zip"
@@ -8496,7 +8627,7 @@ export const RELEASES_FALLBACK = [
   "assets": [
    {
     "digest": "sha256:b5213761eeef63a264842f751e748600672846a7426a243dd45b9f741d1f4470",
-    "downloads": 2962,
+    "downloads": 2966,
     "name": "GTM.elf",
     "size": 24608872,
     "url": "https://github.com/APOTHEKKER/GrandTheftMenu/releases/download/v0.7.0/GTM.elf"

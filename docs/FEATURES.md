@@ -2,7 +2,7 @@
 
 # 📋 All Menu Features
 
-Complete list of every entry in **GrandTheftMenu** (as of **v1.0.0**).
+Complete list of every entry in **GrandTheftMenu** (as of **v1.0.3**).
 
 **12** categories · **325** vehicles · **111** weapons · **1,071** characters & animals · **111** missions · **377** visual effects · **15,105** objects · **565** interiors
 
@@ -10,7 +10,7 @@ Complete list of every entry in **GrandTheftMenu** (as of **v1.0.0**).
 
 </div>
 
-> 💻 **PC version:** Player, Weapons, Money, Vehicles, Characters, Spawn Model, Bodyguards, Police, World and Missions are the same on PC. Patches are PS5 only; on PC, Info & Display includes language selection (English, Chinese and Turkish built in) and [hotkeys](PC.md#hotkeys). On PC the Vehicle Spawner lists the vehicles of the Xbox build (no Annihilator or Jetmax, plus Voyager) and is a submenu instead of unfolding, and Characters also has *Animal jump* and *Underwater vision*. PC also has *Extreme mass*, *Mass multiplier* and *Power volume %* under Superpowers, and *Quit Game* in the pause menu of the game. Details: **[PC.md](PC.md)**
+> 💻 **PC version:** Player, Weapons, Money, Vehicles, Characters, Spawn Model, Bodyguards, Police, World and Missions are the same on PC. Patches are PS5 only; on PC, Info & Display includes language selection (English, German, Chinese and Turkish built in) and [hotkeys](PC.md#hotkeys). On PC the Vehicle Spawner lists the vehicles of the Xbox build (no Annihilator or Jetmax, plus Voyager) and is a submenu instead of unfolding, and Characters also has *Animal jump* and *Underwater vision*. PC also has *Extreme mass* and *Mass multiplier* under Superpowers, and *Quit Game* in the pause menu of the game. Details: **[PC.md](PC.md)**
 
 ---
 
@@ -94,6 +94,7 @@ Complete list of every entry in **GrandTheftMenu** (as of **v1.0.0**).
 | **Super speed %** | 🔢 Value | Running speed in real time: 100 is normal, up to 2000. Each step adds 50. *(range 100 to 2000)* |
 | **Slow motion** | 🔘 Toggle | Slows the world down. Also works in a vehicle. |
 | **Slow motion %** | 🔢 Value | World speed while slow motion is on: 5 is very slow, 100 is normal. *(range 5 to 100)* |
+| **Power volume %** | 🔢 Value | Volume of the superpower sounds. 0 is silent. *(range 0 to 100)* |
 | **Speed HUD** | 🔘 Toggle | Show your speed in km/h during super speed or slow motion. |
 | **Extreme mass (PC only)** | 🔘 Toggle | More mass in slow motion. Your normal mass comes back when you switch it off. |
 | **Mass multiplier (PC only)** | 🔢 Value | How many times your normal mass. *(range 1 to 1000)* |
